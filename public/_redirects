@@ -1,4 +1,18 @@
-# SPA fallback for Netlify / Cloudflare Pages — serve index.html for every
-# client-routed path (e.g. /salary/50000-after-tax-uk) so deep links and
-# crawlers get a 200 instead of a 404.
-/*    /index.html    200
+# Retired programmatic pages. Until late 2026 each calculator had a family of
+# "template + number" URLs (/mortgage/300000, /salary/60000-after-tax-uk ...)
+# that differed only by the figure. They were removed as thin content; anything
+# that still points at them is sent to the calculator that replaced them, so
+# existing links and any remaining search equity land on a useful page instead
+# of a dead end. Single-segment placeholders only match a non-empty slug, so
+# the real pages (/mortgage/) can never be caught in a loop.
+/mortgage/:slug            /mortgage/            301
+/salary/:slug              /salary/              301
+/stamp-duty/:slug          /stamp-duty/          301
+/capital-gains/:slug       /capital-gains/       301
+/auto-loan/:slug           /auto-loan/           301
+/credit-card-payoff/:slug  /credit-card-payoff/  301
+
+# Embeddable widgets are client-routed and not prerendered, so they keep an
+# explicit rewrite. This replaces the old catch-all (/* /index.html 200), which
+# made every unknown URL return 200.
+/embed/*                   /index.html           200

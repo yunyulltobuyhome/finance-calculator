@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { SALARY_TAX_DATA } from '../data/salaryTaxRates'
 import { bracketTax, usStateTax } from '../lib/usTax'
+import { ukTakeHome } from '../lib/ukTax'
 
 // Pay frequencies people actually get paid on, with the number of periods a
 // year — this is what "biweekly paycheck calculator" and friends look for.
@@ -59,33 +60,8 @@ export default function SalaryCalc() {
         break
       }
       case 'UK': {
-        // Salary sacrifice reduces gross for income tax, NI and student loan
-        // alike, so everything here works off incomeBase, not gross.
-        const taper = Math.max(0, (incomeBase - data.taperThreshold) / 2)
-        const allowance = Math.max(0, data.personalAllowance - taper)
-        const taxable = Math.max(0, incomeBase - allowance)
-
-        // Bands are measured on taxable income: 20% on the first £37,700,
-        // 40% up to £125,140, 45% above.
-        const basicBand = data.nationalInsuranceCap - data.personalAllowance
-        const additionalFrom = 125140
-        federalTax =
-          Math.min(taxable, basicBand) * 0.2 +
-          Math.max(0, Math.min(taxable, additionalFrom) - basicBand) * 0.4 +
-          Math.max(0, taxable - additionalFrom) * 0.45
-
-        // Class 1 NI: 8% between the thresholds, then 2% on everything above.
-        const niMain = Math.max(0, Math.min(incomeBase, data.nationalInsuranceCap) - data.nationalInsuranceThreshold)
-        const niUpper = Math.max(0, incomeBase - data.nationalInsuranceCap)
-
-        const plan = data.studentLoanPlans.find(p => p.name === loanPlan) || data.studentLoanPlans[0]
-        deductions = {
-          incomeTax: Math.round(federalTax),
-          nationalInsurance: Math.round(niMain * data.nationalInsurance + niUpper * data.nationalInsuranceUpperRate),
-        }
-        if (plan.rate > 0) {
-          deductions.studentLoan = Math.round(Math.max(0, incomeBase - plan.threshold) * plan.rate)
-        }
+        // Shared, unit-tested engine (src/lib/ukTax.js).
+        deductions = ukTakeHome(gross, contribution, loanPlan)
         break
       }
       case 'CA': {

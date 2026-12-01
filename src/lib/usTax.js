@@ -1,4 +1,4 @@
-import { SALARY_TAX_DATA } from '../data/salaryTaxRates'
+import { SALARY_TAX_DATA } from '../data/salaryTaxRates.js'
 
 // Shared US tax engine. Previously duplicated inside SalaryCalc and
 // StateTaxComparison; keeping one copy means the salary calculator, the state

@@ -63,4 +63,23 @@ for (const route of routes) {
   ok++
 }
 
+// A real 404.html. Without one the host falls back to SPA mode and answers
+// every unknown URL with the home shell and a 200 — a soft 404, which is how
+// deleted pages stay in Search Console as "crawled, not indexed". With this
+// file present, unmatched paths get a genuine 404 status; the client router
+// still shows the NotFound page, which sets noindex.
+{
+  const appHtml = render('/page-not-found')
+  const firstDiv = appHtml.indexOf('<div')
+  const metaBlock = appHtml.slice(0, firstDiv)
+  const body = appHtml.slice(firstDiv)
+  const t = metaBlock.match(/<title>([\s\S]*?)<\/title>/)
+  let page = sub(template, '<div id="root"></div>', `<div id="root">${body}</div>`)
+  if (t) page = sub(page, /<title>[\s\S]*?<\/title>/, `<title>${t[1]}</title>`)
+  page = sub(page, '</head>', `${metaBlock.replace(/<title>[\s\S]*?<\/title>/, '')}</head>`)
+  page = page.replace(/href="(\/[a-zA-Z0-9-]+(?:\/[a-zA-Z0-9-]+)*)"/g, 'href="$1/"')
+  fs.writeFileSync(path.join(dist, '404.html'), page)
+  console.log('Wrote 404.html')
+}
+
 console.log(`Prerendered ${ok}/${routes.length} routes.`)
