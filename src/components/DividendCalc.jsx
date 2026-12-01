@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import useShareableState from '../hooks/useShareableState'
 import { GrowthChart } from './ResultChart'
+import { ukDividendTax, UK_DIVIDEND_RATES, UK_DIVIDEND_ALLOWANCE } from '../lib/dividendTax'
 
 const US_STATES = [
   { name: 'California', stateTax: 13.3 },
@@ -27,30 +28,32 @@ const EU_COUNTRIES = [
   { name: 'Denmark', withholding: 27 },
   { name: 'Belgium', withholding: 30 },
   { name: 'Switzerland', withholding: 35 },
-  { name: 'United Kingdom', withholding: 0 },
   { name: 'Ireland', withholding: 25 },
   { name: 'Portugal', withholding: 28 },
 ]
 
-const FEDERAL_TAX = 15
+const SYMBOL = { UK: '£', US: '$', Europe: '€' }
 
 export default function DividendCalc() {
-  const [region, setRegion] = useState('US')
+  const [region, setRegion] = useState('UK')
+  const [ukBand, setUkBand] = useState('basic')
+  const [fedRate, setFedRate] = useState(15)
   const [state, setState] = useState(US_STATES[0])
   const [country, setCountry] = useState(EU_COUNTRIES[0])
   const [form, setForm] = useShareableState({ principal: 10000, yield: 4, years: 20, drip: true })
   const [result, setResult] = useState(null)
 
-  const getTaxRate = () => {
-    if (region === 'US') return (FEDERAL_TAX + state.stateTax) / 100
-    return country.withholding / 100
+  // Tax on one year's dividends. UK has a flat allowance, so it is not a pure rate.
+  const taxOn = (annual) => {
+    if (region === 'UK') return ukDividendTax(annual, ukBand)
+    if (region === 'US') return annual * (fedRate + state.stateTax) / 100
+    return annual * country.withholding / 100
   }
 
   const calc = () => {
     const p = +form.principal
     const y = +form.yield / 100
     const yrs = +form.years
-    const taxRate = getTaxRate()
     let total = p
     const data = []
     // Portfolio value year by year — with DRIP on, this is the compounding
@@ -60,7 +63,7 @@ export default function DividendCalc() {
 
     for (let i = 1; i <= yrs; i++) {
       const annual = total * y
-      const afterTax = annual * (1 - taxRate)
+      const afterTax = annual - taxOn(annual)
       if (form.drip) total += afterTax
       if (i % Math.ceil(yrs / 5) === 0 || i === yrs) {
         data.push({ yr: i, gross: Math.round(annual), net: Math.round(afterTax) })
@@ -71,7 +74,8 @@ export default function DividendCalc() {
     }
 
     const grossAnnual = Math.round(total * y)
-    const netAnnual = Math.round(grossAnnual * (1 - taxRate))
+    const netAnnual = Math.round(grossAnnual - taxOn(total * y))
+    const taxRate = grossAnnual > 0 ? (grossAnnual - netAnnual) / grossAnnual : 0
 
     setResult({
       total: Math.round(total),
@@ -84,46 +88,77 @@ export default function DividendCalc() {
     })
   }
 
-  const fmt = (n) => '$' + n.toLocaleString()
+  const sym = SYMBOL[region]
+  const fmt = (n) => sym + n.toLocaleString()
 
   return (
     <div>
       <h1 className="text-base font-semibold text-gray-700 mb-4">Dividend Reinvestment Calculator</h1>
 
       <div className="flex gap-2 mb-4">
-        {['US', 'Europe'].map(r => (
+        {['UK', 'US', 'Europe'].map(r => (
           <button key={r} onClick={() => setRegion(r)}
             className={`flex-1 py-1.5 rounded-lg text-sm font-medium border transition-all ${
               region === r ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-gray-600 border-gray-200 hover:bg-gray-50'
             }`}>
-            {r === 'US' ? '🇺🇸 United States' : '🇪🇺 Europe'}
+            {r === 'UK' ? '🇬🇧 United Kingdom' : r === 'US' ? '🇺🇸 United States' : '🇪🇺 Europe'}
           </button>
         ))}
       </div>
 
-      <div className="mb-4">
-        <label className="text-xs text-gray-500 block mb-1">
-          {region === 'US' ? 'State (affects state income tax)' : 'Country (withholding tax)'}
-        </label>
-        <select onChange={e => {
-          if (region === 'US') setState(US_STATES.find(s => s.name === e.target.value))
-          else setCountry(EU_COUNTRIES.find(c => c.name === e.target.value))
-        }}
-          className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300">
-          {(region === 'US' ? US_STATES : EU_COUNTRIES).map(item => (
-            <option key={item.name}>{item.name}</option>
-          ))}
-        </select>
-        <p className="text-xs text-gray-400 mt-1">
-          {region === 'US'
-            ? `Federal: ${FEDERAL_TAX}% + State: ${state.stateTax}% = Total: ${FEDERAL_TAX + state.stateTax}%`
-            : `Withholding tax: ${country.withholding}%`}
-        </p>
-      </div>
+      {region === 'UK' && (
+        <div className="mb-4">
+          <label className="text-xs text-gray-500 block mb-1">Your income tax band</label>
+          <select value={ukBand} onChange={e => setUkBand(e.target.value)}
+            className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300">
+            <option value="basic">Basic rate (dividends taxed at 8.75%)</option>
+            <option value="higher">Higher rate (33.75%)</option>
+            <option value="additional">Additional rate (39.35%)</option>
+          </select>
+          <p className="text-xs text-gray-400 mt-1">
+            First {fmt(UK_DIVIDEND_ALLOWANCE)} of dividends each year is tax-free, then {(UK_DIVIDEND_RATES[ukBand] * 100).toFixed(2)}%.
+            Assumes dividends held outside an ISA or pension.
+          </p>
+        </div>
+      )}
+      {region === 'US' && (
+        <div className="mb-4 grid grid-cols-2 gap-3">
+          <div>
+            <label className="text-xs text-gray-500 block mb-1">Federal qualified-dividend rate</label>
+            <select value={fedRate} onChange={e => setFedRate(+e.target.value)}
+              className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300">
+              <option value={0}>0% (low income)</option>
+              <option value={15}>15% (most investors)</option>
+              <option value={20}>20% (high income)</option>
+            </select>
+          </div>
+          <div>
+            <label className="text-xs text-gray-500 block mb-1">State</label>
+            <select onChange={e => setState(US_STATES.find(s => s.name === e.target.value))}
+              className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300">
+              {US_STATES.map(item => <option key={item.name}>{item.name}</option>)}
+            </select>
+          </div>
+          <p className="col-span-2 text-xs text-gray-400">
+            State figure is the state's top income-tax rate ({state.stateTax}%), so it overstates the bill for most earners.
+            Federal {fedRate}% + state {state.stateTax}% applied to dividends.
+          </p>
+        </div>
+      )}
+      {region === 'Europe' && (
+        <div className="mb-4">
+          <label className="text-xs text-gray-500 block mb-1">Country (withholding tax)</label>
+          <select onChange={e => setCountry(EU_COUNTRIES.find(c => c.name === e.target.value))}
+            className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300">
+            {EU_COUNTRIES.map(item => <option key={item.name}>{item.name}</option>)}
+          </select>
+          <p className="text-xs text-gray-400 mt-1">Withholding tax: {country.withholding}%</p>
+        </div>
+      )}
 
       <div className="grid grid-cols-2 gap-3 mb-4">
         {[
-          { label: 'Initial Investment ($)', key: 'principal' },
+          { label: `Initial Investment (${sym})`, key: 'principal' },
           { label: 'Annual Dividend Yield (%)', key: 'yield' },
           { label: 'Investment Period (years)', key: 'years' },
         ].map(({ label, key }) => (

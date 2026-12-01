@@ -1,9 +1,6 @@
 import { useState } from 'react'
+import { ukIHT } from '../lib/iht'
 
-const UK_NRB = 325000
-const UK_RNRB = 175000
-const UK_IHT_RATE = 0.40
-const UK_CHARITY_RATE = 0.36
 const US_EXEMPTION = 15000000
 const US_ESTATE_RATE = 0.40
 
@@ -27,28 +24,15 @@ export default function InheritanceTaxCalc() {
   const fmt = (n) => (country === 'uk' ? '£' : '$') + Math.round(n).toLocaleString()
 
   const calculateUK = () => {
-    const estate = parseFloat(estateValue) || 0
-    const debt = parseFloat(debts) || 0
-    const charity = parseFloat(charityGift) || 0
-    const gifts = parseFloat(gifts7yr) || 0
-    const netEstate = Math.max(0, estate - debt)
-    let totalNRB = UK_NRB
-    if (spouseUnusedNRB) totalNRB += UK_NRB
-    let rnrb = 0
-    if (hasProperty && propertyToDescendants) {
-      rnrb = UK_RNRB
-      if (spouseUnusedNRB) rnrb += UK_RNRB
-      if (netEstate > 2000000) {
-        const taper = Math.floor((netEstate - 2000000) / 2)
-        rnrb = Math.max(0, rnrb - taper)
-      }
-    }
-    const charityDeductible = Math.min(charity, netEstate)
-    const taxableEstate = Math.max(0, netEstate - totalNRB - rnrb - charityDeductible - gifts)
-    const charityPercent = netEstate > 0 ? charity / netEstate : 0
-    const rate = charityPercent >= 0.10 ? UK_CHARITY_RATE : UK_IHT_RATE
-    const tax = taxableEstate > 0 ? taxableEstate * rate : 0
-    setResult({ country: 'uk', netEstate, totalNRB, rnrb, charityDeductible, gifts, taxableEstate, rate, tax, netToHeirs: netEstate - tax, charityPercent })
+    const r = ukIHT({
+      estate: parseFloat(estateValue) || 0,
+      debt: parseFloat(debts) || 0,
+      charity: parseFloat(charityGift) || 0,
+      gifts: parseFloat(gifts7yr) || 0,
+      spouseUnusedNRB,
+      rnrbEligible: hasProperty && propertyToDescendants,
+    })
+    setResult({ country: 'uk', ...r, totalNRB: r.nrbLeft, gifts: parseFloat(gifts7yr) || 0, netToHeirs: r.netEstate - r.tax })
   }
 
   const calculateUS = () => {
@@ -116,7 +100,7 @@ export default function InheritanceTaxCalc() {
           </div>
           <div>
             <label className="block text-sm font-semibold text-gray-700 mb-1">Charitable Gifts in Will</label>
-            <p className="text-xs text-gray-400 mb-1">Donating 10%+ of estate reduces rate to 36%</p>
+            <p className="text-xs text-gray-400 mb-1">Giving 10%+ of the taxable part of the estate to charity reduces the rate to 36%</p>
             <div className="relative">
               <span className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-500">£</span>
               <input type="number" value={charityGift} onChange={e => setCharityGift(e.target.value)} placeholder="0"
@@ -206,10 +190,10 @@ export default function InheritanceTaxCalc() {
           {result.country === 'uk' && (
             <div className="bg-gray-50 rounded-xl p-4 space-y-2 text-sm">
               <div className="flex justify-between"><span className="text-gray-500">Net Estate (after debts)</span><span className="font-semibold">{fmt(result.netEstate)}</span></div>
-              <div className="flex justify-between"><span className="text-gray-500">Nil-Rate Band</span><span className="font-semibold text-green-600">- {fmt(result.totalNRB)}</span></div>
+              <div className="flex justify-between"><span className="text-gray-500">Nil-Rate Band{result.gifts > 0 ? ' remaining' : ''}</span><span className="font-semibold text-green-600">- {fmt(result.totalNRB)}</span></div>
               {result.rnrb > 0 && <div className="flex justify-between"><span className="text-gray-500">Residence NRB</span><span className="font-semibold text-green-600">- {fmt(result.rnrb)}</span></div>}
               {result.charityDeductible > 0 && <div className="flex justify-between"><span className="text-gray-500">Charitable Gift</span><span className="font-semibold text-green-600">- {fmt(result.charityDeductible)}</span></div>}
-              {result.gifts > 0 && <div className="flex justify-between"><span className="text-gray-500">7-Year Gifts</span><span className="font-semibold text-green-600">- {fmt(result.gifts)}</span></div>}
+              {result.gifts > 0 && <p className="text-xs text-gray-400">Your {fmt(result.gifts)} of gifts in the last 7 years uses up that much of the nil-rate band first. Tax on any gift value above the whole band, and taper relief, are not included.</p>}
               <div className="border-t border-gray-200 pt-2 flex justify-between font-bold"><span>Taxable Estate</span><span>{fmt(Math.max(0, result.taxableEstate))}</span></div>
               <div className="flex justify-between"><span className="text-gray-500">IHT Rate</span><span className="font-semibold">{(result.rate * 100).toFixed(0)}%{result.charityPercent >= 0.10 && <span className="text-xs text-green-600 ml-1">(charity discount)</span>}</span></div>
               <div className="flex justify-between font-bold text-red-500"><span>Tax Due</span><span>{fmt(result.tax)}</span></div>
@@ -323,7 +307,7 @@ export default function InheritanceTaxCalc() {
             Two details make a large practical difference. First, giving away an asset while continuing to
             benefit from it, most commonly signing over a house but still living in it rent-free, is treated as
             a gift with reservation of benefit, and it stays in the estate no matter how many years pass.
-            Second, leaving 10% or more of the net estate to charity reduces the rate on the remainder from 40%
+            Second, leaving 10% or more of the taxable part of the estate (the amount above your allowances) to charity reduces the rate on the remainder from 40%
             to 36%, which can mean the charity receives a substantial sum at a much smaller cost to the other
             beneficiaries than the headline suggests.
           </p>

@@ -190,3 +190,36 @@ test('US CGT: 3.8% NIIT applies to the part of the gain above the threshold, onc
   // below the threshold there is none
   assert.equal(calcUSCGT(10000, 100000, 'long', 'single', 116100).niit, 0)
 })
+
+import { ukIHT } from '../src/lib/iht.js'
+test('IHT: nil-rate band, residence band and 40%', () => {
+  assert.equal(ukIHT({ estate: 1000000 }).tax, 270000)                       // (1m - 325k) x 40%
+  assert.equal(ukIHT({ estate: 1000000, rnrbEligible: true }).tax, 200000)   // (1m - 500k) x 40%
+  assert.equal(ukIHT({ estate: 1000000, rnrbEligible: true, spouseUnusedNRB: true }).tax, 0.4 * (1000000 - 1000000))
+  assert.equal(ukIHT({ estate: 300000 }).tax, 0)
+})
+test('IHT: residence band is withdrawn £1 for every £2 over £2m', () => {
+  assert.equal(ukIHT({ estate: 2200000, rnrbEligible: true }).rnrb, 75000)
+  assert.equal(ukIHT({ estate: 2350000, rnrbEligible: true }).rnrb, 0)
+})
+test('IHT: lifetime gifts use up the nil-rate band rather than reducing the estate', () => {
+  // 1m estate, 100k gifted: only 225k band left -> (1m - 225k) x 40%
+  assert.equal(ukIHT({ estate: 1000000, gifts: 100000 }).tax, 310000)
+})
+test('IHT: 36% rate needs charity of 10% of the baseline amount, not of the estate', () => {
+  // baseline = 1m - 500k = 500k; 50k is exactly 10% of it though only 5% of the estate
+  const r = ukIHT({ estate: 1000000, rnrbEligible: true, charity: 50000 })
+  assert.equal(r.rate, 0.36)
+  assert.equal(r.tax, 0.36 * 450000)
+  const under = ukIHT({ estate: 1000000, rnrbEligible: true, charity: 49000 })
+  assert.equal(under.rate, 0.4)
+  assert.equal(under.tax, 0.4 * 451000)
+})
+
+import { ukDividendTax } from '../src/lib/dividendTax.js'
+test('UK dividends: £500 allowance, then 8.75 / 33.75 / 39.35%', () => {
+  assert.equal(ukDividendTax(500, 'basic'), 0)
+  assert.equal(ukDividendTax(10500, 'basic'), 875)       // 10,000 x 8.75%
+  assert.equal(ukDividendTax(10500, 'higher'), 3375)
+  assert.ok(Math.abs(ukDividendTax(10500, 'additional') - 3935) < 0.01)
+})
