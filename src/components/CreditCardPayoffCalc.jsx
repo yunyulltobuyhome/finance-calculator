@@ -234,9 +234,7 @@ export default function CreditCardPayoffCalc() {
           <div className="space-y-3">
             {[
               { q: 'How can I pay off credit card debt faster?', a: 'Pay more than the minimum, target the highest-APR card first (the avalanche method), stop adding new charges, and consider a 0% balance transfer card or a lower-rate personal loan to cut the interest you pay.' },
-              { q: 'What is a good monthly payment?', a: 'As much as your budget allows above the minimum. Even an extra $50–$100 a month dramatically shortens payoff time because more of each payment goes to principal instead of interest.' },
               { q: 'Should I use a balance transfer card?', a: 'A 0% introductory APR balance transfer can save a lot of interest if you clear the balance before the promo ends. Watch for the transfer fee (typically 3–5%) and the rate after the promo.' },
-              { q: 'Does paying off a credit card help my credit score?', a: 'Yes. Lowering your balance reduces your credit utilization ratio, which is a major factor in your score. Keeping the card open after payoff also helps your available credit and account age.' },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-lg p-4">
                 <p className="font-semibold text-gray-700 mb-1">{item.q}</p>

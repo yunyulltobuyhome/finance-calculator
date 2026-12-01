@@ -166,7 +166,6 @@ export default function AutoLoanCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-3">Frequently Asked Questions</h2>
           <div className="space-y-3">
             {[
-              { q: 'What credit score do I need for a good car loan rate?', a: 'Borrowers with scores above 720 usually get the lowest APRs. Below 660, rates rise sharply, so improving your score before applying, or getting pre-approved by a bank or credit union, can save thousands.' },
               { q: 'Is a longer loan term a good idea?', a: 'A 72- or 84-month term lowers the monthly payment but costs much more interest and keeps you in negative equity longer. Most experts suggest keeping car loans to 60 months or less.' },
               { q: 'How much should I put down on a car?', a: 'A common guideline is 20% down on a new car and 10% on a used one. A larger down payment lowers your payment, interest, and the risk of owing more than the car is worth.' },
               { q: 'Should I finance through the dealer or a bank?', a: 'Get pre-approved by a bank or credit union first, then let the dealer try to beat it. Dealer financing can be convenient but is not always the cheapest option.' },

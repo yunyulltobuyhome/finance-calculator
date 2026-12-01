@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { US, usTakeHome } from '../lib/usTax'
+import { usMaxHome } from '../lib/mortgage'
 
 export default function MortgageAffordabilityCalc() {
   const [country, setCountry] = useState('us')
@@ -10,6 +11,7 @@ export default function MortgageAffordabilityCalc() {
   const [interestRate, setInterestRate] = useState('6.52')
   const [loanTerm, setLoanTerm] = useState('30')
   const [partnerIncome, setPartnerIncome] = useState('')
+  const [taxInsPct, setTaxInsPct] = useState('1.5')
   const [result, setResult] = useState(null)
 
   const fmt = (n) => (country === 'uk' ? '£' : '$') + Math.round(n).toLocaleString()
@@ -29,12 +31,10 @@ export default function MortgageAffordabilityCalc() {
     const term = parseInt(loanTerm) || 30
     const monthlyIncome = income / 12
 
-    const calcMaxLoan = (maxPayment) => {
-      const r = rate / 100 / 12
-      const n = term * 12
-      if (r === 0) return maxPayment * n
-      return maxPayment * (Math.pow(1 + r, n) - 1) / (r * Math.pow(1 + r, n))
-    }
+    // Budget covers principal, interest, property tax and insurance, so only part
+    // of it can go to the loan.
+    const taxIns = parseFloat(taxInsPct)
+    const maxHomeFor = (maxPayment) => usMaxHome({ maxPayment, down, ratePct: rate, termYears: term, taxInsPct: isNaN(taxIns) ? 1.5 : taxIns })
 
     const scenarios = [
       {
@@ -57,8 +57,8 @@ export default function MortgageAffordabilityCalc() {
       },
     ].map(s => ({
       ...s,
-      maxLoan: Math.max(0, calcMaxLoan(s.maxPayment)),
-      maxHome: Math.max(0, calcMaxLoan(s.maxPayment)) + down,
+      maxLoan: maxHomeFor(s.maxPayment).loan,
+      maxHome: maxHomeFor(s.maxPayment).home,
     }))
 
     const dti = monthlyIncome > 0
@@ -81,8 +81,8 @@ export default function MortgageAffordabilityCalc() {
       lenderPayment: Math.round(lenderPayment),
       shareOfTakeHome,
       comfortablePayment: Math.round(comfortablePayment),
-      comfortableLoan: Math.round(calcMaxLoan(comfortablePayment)),
-      comfortableHome: Math.round(calcMaxLoan(comfortablePayment)) + down,
+      comfortableLoan: Math.round(maxHomeFor(comfortablePayment).loan),
+      comfortableHome: Math.round(maxHomeFor(comfortablePayment).home),
       lenderHome: Math.round(scenarios[1].maxHome),
     }
 
@@ -172,6 +172,15 @@ export default function MortgageAffordabilityCalc() {
               className="w-full px-3 py-3 border border-gray-200 rounded-xl text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-300">
               {US.states.map(s => <option key={s.name}>{s.name}</option>)}
             </select>
+          </div>
+        )}
+
+        {country === 'us' && (
+          <div>
+            <label className="block text-sm font-semibold text-gray-700 mb-1">Property tax + insurance (% of price a year)</label>
+            <p className="text-xs text-gray-400 mb-1">The 28/36 limits cover these too, so they come out of the budget before the loan</p>
+            <input type="number" step="0.1" value={taxInsPct} onChange={e => setTaxInsPct(e.target.value)}
+              className="w-full px-3 py-3 border border-gray-200 rounded-xl text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-300" />
           </div>
         )}
 

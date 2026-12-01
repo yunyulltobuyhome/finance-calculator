@@ -148,7 +148,6 @@ export default function DebtConsolidationCalc() {
           <div className="space-y-3">
             {[
               { q: 'Does debt consolidation hurt your credit score?', a: 'There is a small temporary dip from the hard inquiry and new account. Over time it usually helps: your credit-card utilization drops sharply once the cards are paid off, and an on-time installment loan builds positive history.' },
-              { q: 'What credit score do I need for a consolidation loan?', a: 'Most lenders want a score above about 640–660 for reasonable rates, with the best APRs going to 720+. Below that, the offered rate may not beat what you already pay, always compare the APR to your current average.' },
               { q: 'Which debts can I consolidate?', a: 'Credit cards, store cards, medical bills and other personal loans are the usual candidates. Secured debts like mortgages and auto loans are generally consolidated separately (or via refinancing), and federal student loans have their own consolidation programs.' },
               { q: 'Is debt consolidation the same as debt settlement?', a: 'No. Consolidation repays everything you owe at a lower rate and does not by itself damage your credit. Settlement negotiates to pay less than you owe, badly damages your credit for years, and often has tax consequences, it is a last resort.' },
             ].map((item, i) => (

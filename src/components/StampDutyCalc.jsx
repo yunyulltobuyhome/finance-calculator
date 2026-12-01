@@ -189,6 +189,41 @@ export default function StampDutyCalc() {
         </div>
 
         <div>
+          <h2 className="text-base font-bold text-gray-800 mb-2">Stamp Duty at Common Prices</h2>
+          <p className="leading-relaxed mb-3">
+            Worked out with the same calculator above, for England and Northern Ireland. Standard is a home mover or
+            anyone who has owned a property before; first-time buyer relief stops entirely above £500,000, which is
+            why the first two columns match from £550,000.
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full text-xs border-collapse">
+              <thead><tr className="bg-gray-50">
+                <th className="text-left p-2 border border-gray-200 font-semibold">Price</th>
+                <th className="text-right p-2 border border-gray-200 font-semibold">Standard</th>
+                <th className="text-right p-2 border border-gray-200 font-semibold">First-time buyer</th>
+                <th className="text-right p-2 border border-gray-200 font-semibold">Additional property</th>
+              </tr></thead>
+              <tbody>
+                {[125000, 150000, 200000, 250000, 270000, 300000, 350000, 400000, 450000, 500000, 550000, 600000, 750000, 900000, 1000000, 1500000, 2000000].map((p, i) => (
+                  <tr key={p} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
+                    <td className="p-2 border border-gray-200 font-medium">{fmt(p)}</td>
+                    <td className="p-2 border border-gray-200 text-right">{fmt(calcSDLT(p, 'standard').tax)}</td>
+                    <td className="p-2 border border-gray-200 text-right">{fmt(calcSDLT(p, 'first_time').tax)}</td>
+                    <td className="p-2 border border-gray-200 text-right">{fmt(calcSDLT(p, 'additional').tax)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="leading-relaxed mt-3">
+            Two things stand out in the table. First-time buyer relief saves exactly £5,000 at any price from £300,000
+            to £500,000, so it is the same saving on a £310,000 flat as on a £490,000 house. And at £500,001
+            a first-time buyer loses all of it at once, so the bill jumps from £10,000 at £500,000 to £15,000 at
+            £500,001 for a £1 increase in price.
+          </p>
+        </div>
+
+        <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">Things Buyers Often Get Wrong</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
             <li>Assuming one flat rate: Multiplying the whole price by a single percentage nearly always overstates the bill, each band is taxed separately.</li>

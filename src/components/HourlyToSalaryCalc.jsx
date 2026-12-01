@@ -135,7 +135,6 @@ export default function HourlyToSalaryCalc() {
           <div className="space-y-3">
             {[
               { q: '$25 an hour is how much a year?', a: 'At 40 hours a week for 52 weeks, $25/hour is $52,000 a year gross, about $4,333 a month or $1,000 a week before tax.' },
-              { q: '$20 an hour is how much a year?', a: '$20/hour at full time (2,080 hours) is $41,600 a year gross, roughly $3,467 a month. With two weeks of unpaid leave (50 weeks) it is $40,000.' },
               { q: 'How many working hours are in a year?', a: 'The standard figure is 2,080 hours (40 × 52). Accounting for typical US public holidays and two weeks of leave, most full-time employees actually work about 1,900–2,000 hours.' },
               { q: 'How do I convert salary back to hourly?', a: 'Divide the annual salary by 2,080. A $60,000 salary is about $28.85/hour; £30,000 is about £14.42/hour at 40 hours a week.' },
             ].map((item, i) => (

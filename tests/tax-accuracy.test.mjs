@@ -223,3 +223,22 @@ test('UK dividends: £500 allowance, then 8.75 / 33.75 / 39.35%', () => {
   assert.equal(ukDividendTax(10500, 'higher'), 3375)
   assert.ok(Math.abs(ukDividendTax(10500, 'additional') - 3935) < 0.01)
 })
+
+import { usMaxHome } from '../src/lib/mortgage.js'
+test('US affordability: tax and insurance come out of the housing budget', () => {
+  // 300,000 at 6.5% over 30y costs 1,896.20/mo; 1.5% of a 400,000 price adds 500/mo
+  const r = usMaxHome({ maxPayment: 1896.2 + 500, down: 100000, ratePct: 6.5, termYears: 30, taxInsPct: 1.5 })
+  assert.ok(Math.abs(r.home - 400000) < 50, `home ${r.home}`)
+  assert.ok(Math.abs(r.loan - 300000) < 50)
+  // with no tax/insurance the whole budget is loan
+  const r0 = usMaxHome({ maxPayment: 1896.2, down: 100000, ratePct: 6.5, termYears: 30, taxInsPct: 0 })
+  assert.ok(Math.abs(r0.loan - 300000) < 50)
+  // zero-rate loans do not divide by zero
+  assert.equal(usMaxHome({ maxPayment: 1000, down: 0, ratePct: 0, termYears: 10, taxInsPct: 0 }).home, 120000)
+})
+
+test('SDLT: first-time relief is worth a flat £5,000 between £300k and £500k', () => {
+  for (const p of [300000, 350000, 400000, 450000, 500000]) {
+    assert.ok(Math.abs(calcSDLT(p, 'standard').tax - calcSDLT(p, 'first_time').tax - 5000) < 0.01, `price ${p}`)
+  }
+})

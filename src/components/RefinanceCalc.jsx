@@ -132,7 +132,6 @@ export default function RefinanceCalc() {
             {[
               { q: 'How much does it cost to refinance?', a: 'Closing costs are typically 2–5% of the loan amount: covering appraisal, origination, title and other fees. On a $300,000 loan that\'s roughly $6,000–$15,000, though some lenders offer "no-closing-cost" refinances in exchange for a higher rate.' },
               { q: 'What is a refinance break-even point?', a: 'It\'s the number of months it takes for your monthly savings to repay the closing costs. If costs are $4,000 and you save $400/month, you break even in 10 months. Refinancing pays off only if you keep the loan beyond that.' },
-              { q: 'Does refinancing hurt my credit?', a: 'There\'s a small temporary dip from the hard inquiry and the new account, but it typically recovers within a few months. Rate-shopping within a short window usually counts as a single inquiry.' },
               { q: 'Should I refinance to a longer term?', a: 'A longer term lowers your monthly payment but can increase total interest, even at a lower rate. Compare the lifetime interest of both loans (including closing costs) before deciding.' },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-lg p-4">

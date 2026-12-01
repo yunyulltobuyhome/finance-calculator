@@ -290,9 +290,7 @@ export default function BuyVsRentCalc() {
           <div className="space-y-3">
             {[
               { q: 'How long do you need to stay to make buying worth it?', a: 'Most financial experts suggest you need to stay at least 5 years for buying to be financially better than renting. This is because buying involves significant upfront costs (down payment, closing costs, stamp duty) that take years to recoup through equity building and appreciation.' },
-              { q: 'Is it better to buy or rent in 2026?', a: 'In most major cities in 2026, high mortgage rates (6.5% in the US, 4.5–5.5% in the UK) and elevated property prices make renting more cost-effective in the short term. However, if you plan to stay 7+ years and can afford the down payment, buying typically wins long-term due to equity building and inflation protection.' },
               { q: 'What is the price-to-rent ratio?', a: 'The price-to-rent ratio divides the home price by annual rent. A ratio above 20 generally favours renting; below 15 generally favours buying. In most major US and UK cities in 2026, ratios are above 20, suggesting renting has short-term financial advantages.' },
-              { q: 'Does renting mean throwing money away?', a: 'Not exactly. While rent doesn\'t build equity, it also frees you from maintenance costs, property taxes, and market risk. The money saved on these costs (and the down payment not tied up in property) could potentially be invested for similar or better returns than property appreciation.' },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-lg p-4">
                 <p className="font-semibold text-gray-700 mb-1">{item.q}</p>
