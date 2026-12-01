@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { projectLoan } from '../lib/studentLoan'
 
 const PLANS = {
   plan1: {
@@ -70,17 +71,11 @@ export default function StudentLoanCalc() {
     const netAnnualChange = annualRepayment - annualInterest
     const balanceGrowing = netAnnualChange < 0 && b > 0
 
-    // Rough payoff estimate (simplified — real calculation is complex)
-    let yearsToPayoff = null
-    let projectedTotal = null
-    if (annualRepayment > annualInterest && b > 0) {
-      // Simple estimate — actual depends on salary growth
-      yearsToPayoff = Math.ceil(b / netAnnualChange)
-      projectedTotal = annualRepayment * Math.min(yearsToPayoff, p.writeOffYears)
-    } else if (b > 0) {
-      yearsToPayoff = p.writeOffYears
-      projectedTotal = annualRepayment * p.writeOffYears
-    }
+    const proj = b > 0
+      ? projectLoan({ balance: b, salary: s, threshold: p.threshold, rate: p.rate, interestRate: p.interestRate, writeOffYears: p.writeOffYears })
+      : null
+    const yearsToPayoff = proj ? (proj.cleared ? Math.ceil(proj.years) : null) : null
+    const projectedTotal = proj ? proj.totalPaid : null
 
     setResult({
       plan: p,
@@ -92,9 +87,10 @@ export default function StudentLoanCalc() {
       monthlyInterest: Math.round(monthlyInterest),
       netAnnualChange: Math.round(netAnnualChange),
       balanceGrowing,
-      yearsToPayoff: yearsToPayoff ? Math.min(yearsToPayoff, p.writeOffYears) : null,
+      yearsToPayoff,
       projectedTotal: projectedTotal ? Math.round(projectedTotal) : null,
-      writtenOff: yearsToPayoff === null || yearsToPayoff >= p.writeOffYears,
+      writtenOff: proj ? !proj.cleared : false,
+      writtenOffAmount: proj && !proj.cleared ? Math.round(proj.writtenOff) : 0,
     })
   }
 
@@ -262,13 +258,14 @@ export default function StudentLoanCalc() {
                   <p className="font-bold mb-1">📋 Write-Off Projection (illustrative)</p>
                   <p>
                     Based on your current salary, your remaining balance is estimated to be written off
-                    after {result.plan.writeOffYears} years rather than repaid in full.
+                    after {result.plan.writeOffYears} years rather than repaid in full
+                    {result.writtenOffAmount > 0 ? `, with about ${fmt(result.writtenOffAmount)} still outstanding at that point` : ''}.
                     This is very common on {result.plan.label}, many borrowers pay a graduate-style
                     contribution throughout their career and have the remainder cancelled.
                   </p>
                   <p className="mt-1 text-blue-500">
                     Estimated total repaid: approximately {fmt(result.projectedTotal || 0)} over {result.plan.writeOffYears} years
-                    (illustrative only, salary growth not modelled).
+                    (illustrative only, salary growth not modelled; interest assumed at {(result.plan.interestRate * 100).toFixed(1)}% a year, which changes annually, so check the current rate on gov.uk).
                   </p>
                 </div>
               )}

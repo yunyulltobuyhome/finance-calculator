@@ -1,55 +1,6 @@
 import { useState } from 'react'
+import { calcSDLT } from '../lib/sdlt'
 
-
-const RATES = {
-  uk_standard: [
-    { min: 0,       max: 125000,  rate: 0 },
-    { min: 125000,  max: 250000,  rate: 0.02 },
-    { min: 250000,  max: 925000,  rate: 0.05 },
-    { min: 925000,  max: 1500000, rate: 0.10 },
-    { min: 1500000, max: Infinity,rate: 0.12 },
-  ],
-  uk_first_time: [
-    { min: 0,       max: 300000,  rate: 0 },
-    { min: 300000,  max: 500000,  rate: 0.05 },
-  ],
-  uk_additional: [
-    { min: 0,       max: 125000,  rate: 0.05 },
-    { min: 125000,  max: 250000,  rate: 0.07 },
-    { min: 250000,  max: 925000,  rate: 0.10 },
-    { min: 925000,  max: 1500000, rate: 0.15 },
-    { min: 1500000, max: Infinity,rate: 0.17 },
-  ],
-}
-
-function calcSDLT(price, buyerType) {
-  let bands = []
-  if (buyerType === 'first_time') {
-    if (price <= 300000) return { tax: 0, bands: [{ label: '£0 – £300,000 (0%)', tax: 0 }] }
-    else if (price <= 500000) bands = RATES.uk_first_time
-    else bands = RATES.uk_standard
-  } else if (buyerType === 'additional') {
-    bands = RATES.uk_additional
-  } else {
-    bands = RATES.uk_standard
-  }
-
-  let total = 0
-  const breakdown = []
-  for (const band of bands) {
-    if (price <= band.min) break
-    const taxable = Math.min(price, band.max) - band.min
-    const tax = taxable * band.rate
-    if (taxable > 0) {
-      breakdown.push({
-        label: `£${band.min.toLocaleString()} – ${band.max === Infinity ? 'above' : '£' + band.max.toLocaleString()} (${band.rate * 100}%)`,
-        taxable, tax,
-      })
-    }
-    total += tax
-  }
-  return { tax: total, bands: breakdown }
-}
 
 export default function StampDutyCalc() {
   const [price, setPrice] = useState('')
@@ -72,7 +23,7 @@ export default function StampDutyCalc() {
     <div>
       <div className="mb-6">
         <h1 className="text-xl font-bold text-gray-800 mb-1">UK Stamp Duty Calculator 2026</h1>
-        <p className="text-sm text-gray-500">Calculate your Stamp Duty Land Tax (SDLT) based on the latest 2026 rates (updated April 2025).</p>
+        <p className="text-sm text-gray-500">Calculate your Stamp Duty Land Tax (SDLT) based on the latest 2026 rates.</p>
       </div>
 
       <div className="mb-4">

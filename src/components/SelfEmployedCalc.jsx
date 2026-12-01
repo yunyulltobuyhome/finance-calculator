@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { ukTakeHome } from '../lib/ukTax'
 
 // 2026/27 rates
 const RATES = {
@@ -18,24 +19,11 @@ const RATES = {
   smallProfitsThreshold: 6725,
 }
 
-function calcIncomeTax(profit) {
-  // Personal allowance taper above £100,000
-  let pa = RATES.personalAllowance
-  if (profit > 100000) {
-    pa = Math.max(0, pa - Math.floor((profit - 100000) / 2))
-  }
-  const taxable = Math.max(0, profit - pa)
-  let tax = 0
-  if (taxable > 0) {
-    tax += Math.min(taxable, RATES.basicRateLimit - pa) * RATES.basicRate
-    if (taxable > RATES.basicRateLimit - pa) {
-      tax += Math.min(taxable - (RATES.basicRateLimit - pa), RATES.higherRateLimit - RATES.basicRateLimit) * RATES.higherRate
-    }
-    if (taxable > RATES.higherRateLimit - pa) {
-      tax += (taxable - (RATES.higherRateLimit - pa)) * RATES.additionalRate
-    }
-  }
-  return Math.max(0, Math.round(tax))
+// Income tax uses the shared UK engine, which applies the personal allowance
+// taper to the full band structure. The old local version widened the basic-rate
+// band as the allowance shrank, under-taxing profits between £100k and £125k.
+function calcIncomeTax(adjustedNetIncome) {
+  return ukTakeHome(adjustedNetIncome).incomeTax
 }
 
 function calcClass4NI(profit) {
@@ -67,18 +55,20 @@ export default function SelfEmployedCalc() {
     const incomeTax = calcIncomeTax(adjustedNetIncome)
 
     // Class 4 NI
-    const class4NI = calcClass4NI(adjustedNetIncome)
+    // Class 4 NI and student loan are charged on profit; pension and Gift Aid
+    // reduce income tax (and the allowance taper) but not these.
+    const class4NI = calcClass4NI(p)
 
     // Student Loan
     let studentLoanRepayment = 0
     if (studentLoan === 'plan1') {
-      studentLoanRepayment = adjustedNetIncome > 24990 ? Math.round((adjustedNetIncome - 24990) * 0.09) : 0
+      studentLoanRepayment = p > 24990 ? Math.round((p - 24990) * 0.09) : 0
     } else if (studentLoan === 'plan2') {
-      studentLoanRepayment = adjustedNetIncome > 29385 ? Math.round((adjustedNetIncome - 29385) * 0.09) : 0
+      studentLoanRepayment = p > 29385 ? Math.round((p - 29385) * 0.09) : 0
     } else if (studentLoan === 'plan4') {
-      studentLoanRepayment = adjustedNetIncome > 32745 ? Math.round((adjustedNetIncome - 32745) * 0.09) : 0
+      studentLoanRepayment = p > 32745 ? Math.round((p - 32745) * 0.09) : 0
     } else if (studentLoan === 'plan5') {
-      studentLoanRepayment = adjustedNetIncome > 25000 ? Math.round((adjustedNetIncome - 25000) * 0.09) : 0
+      studentLoanRepayment = p > 25000 ? Math.round((p - 25000) * 0.09) : 0
     }
 
     const totalDeductions = incomeTax + class4NI + studentLoanRepayment

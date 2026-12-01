@@ -124,3 +124,69 @@ test('buy vs rent: transaction costs push the break-even year later', () => {
   const real = buyVsRent({ ...base, buyingCosts: 3, sellingCosts: 5 }).breakEvenYear
   assert.ok(real > none, `${real} should be later than ${none}`)
 })
+
+import { calcSDLT } from '../src/lib/sdlt.js'
+test('SDLT: standard bands worked by hand', () => {
+  assert.equal(calcSDLT(125000, 'standard').tax, 0)
+  assert.equal(calcSDLT(350000, 'standard').tax, 7500)       // 2,500 + 5,000
+  assert.equal(calcSDLT(600000, 'standard').tax, 20000)      // 2,500 + 17,500
+  assert.equal(calcSDLT(1100000, 'standard').tax, 53750)     // 2,500 + 33,750 + 17,500
+  assert.equal(calcSDLT(2000000, 'standard').tax, 2500 + 33750 + 57500 + 60000)
+})
+test('SDLT: first-time buyer relief and the £500,000 cliff', () => {
+  assert.equal(calcSDLT(300000, 'first_time').tax, 0)
+  assert.equal(calcSDLT(450000, 'first_time').tax, 7500)     // 5% of 150,000
+  assert.equal(calcSDLT(500000, 'first_time').tax, 10000)
+  assert.equal(calcSDLT(500001, 'first_time').tax, calcSDLT(500001, 'standard').tax)
+  assert.ok(Math.abs(calcSDLT(500001, 'first_time').tax - 15000.05) < 0.01)
+})
+test('SDLT: additional property is standard plus 5% of the whole price', () => {
+  for (const p of [200000, 350000, 1000000]) {
+    assert.ok(Math.abs(calcSDLT(p, 'additional').tax - (calcSDLT(p, 'standard').tax + p * 0.05)) < 0.01)
+  }
+  assert.equal(calcSDLT(350000, 'additional').tax, 25000)
+})
+
+import { projectLoan } from '../src/lib/studentLoan.js'
+test('student loan: payoff time matches the closed-form annuity solution', () => {
+  // repayment P = (40,000-29,385) x 9% / 12; n = ln(P / (P - iB)) / ln(1+i), i = 7.5%/12
+  const P = (40000 - 29385) * 0.09 / 12, i = 0.075 / 12, B = 10000
+  const n = Math.log(P / (P - i * B)) / Math.log(1 + i)
+  const r = projectLoan({ balance: B, salary: 40000, threshold: 29385, rate: 0.09, interestRate: 0.075, writeOffYears: 30 })
+  assert.equal(r.cleared, true)
+  assert.ok(Math.abs(r.months - n) <= 1, `${r.months} vs ${n.toFixed(1)}`)
+})
+test('student loan: repayment below monthly interest never clears and is written off', () => {
+  const r = projectLoan({ balance: 60000, salary: 40000, threshold: 29385, rate: 0.09, interestRate: 0.075, writeOffYears: 30 })
+  assert.equal(r.cleared, false)
+  assert.equal(r.months, 360)
+  assert.ok(r.writtenOff > 60000)
+})
+test('student loan: no repayment at or below the threshold', () => {
+  assert.equal(projectLoan({ balance: 5000, salary: 29385, threshold: 29385, rate: 0.09, interestRate: 0.075, writeOffYears: 30 }).totalPaid, 0)
+})
+
+import { calcUKCGT, calcUSCGT } from '../src/lib/cgt.js'
+test('UK CGT: gain stacks on income, 18% inside the basic band and 24% above', () => {
+  // income 40,000 -> taxable 27,430 -> 10,270 of the 37,700 band left
+  // gain 20,000 - 3,000 allowance = 17,000: 10,270 x 18% + 6,730 x 24%
+  assert.ok(Math.abs(calcUKCGT(20000, 40000).tax - (10270 * 0.18 + 6730 * 0.24)) < 0.01)
+  // higher-rate taxpayer pays 24% on everything above the allowance
+  assert.ok(Math.abs(calcUKCGT(20000, 80000).tax - 17000 * 0.24) < 0.01)
+  // gain inside the allowance is untaxed
+  assert.equal(calcUKCGT(3000, 40000).tax, 0)
+})
+test('US CGT: 0% band, then 15%, using taxable income', () => {
+  // taxable income 40,000, gain 20,000: first 9,450 at 0%, remaining 10,550 at 15%
+  assert.ok(Math.abs(calcUSCGT(20000, 40000, 'long', 'single').tax - 10550 * 0.15) < 0.01)
+  // taxable income 60,000: whole gain at 15%
+  assert.ok(Math.abs(calcUSCGT(20000, 60000, 'long', 'single').tax - 3000) < 0.01)
+})
+
+test('US CGT: 3.8% NIIT applies to the part of the gain above the threshold, once', () => {
+  // single, total income 190,000 + gain 50,000 = 240,000; NIIT on 40,000 above 200,000
+  const r = calcUSCGT(50000, 190000 - 16100, 'long', 'single', 190000)
+  assert.ok(Math.abs(r.niit - 40000 * 0.038) < 0.01, `niit ${r.niit}`)
+  // below the threshold there is none
+  assert.equal(calcUSCGT(10000, 100000, 'long', 'single', 116100).niit, 0)
+})

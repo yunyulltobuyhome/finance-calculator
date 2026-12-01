@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { ukTakeHome } from '../lib/ukTax'
 
 // 2026/27 Class 1 Employee NI
 const NI_RATES = {
@@ -36,17 +37,10 @@ function calcNI(salary) {
   }
 }
 
+// Income tax comes from the shared UK engine so this page agrees with the
+// salary calculator, including the personal allowance taper above £100,000.
 function calcIncomeTax(salary) {
-  const personal = 12570
-  const basic = 50270
-  const higher = 125140
-  let tax = 0
-  if (salary > personal) {
-    tax += (Math.min(salary, basic) - personal) * 0.20
-    if (salary > basic) tax += (Math.min(salary, higher) - basic) * 0.40
-    if (salary > higher) tax += (salary - higher) * 0.45
-  }
-  return Math.round(tax)
+  return ukTakeHome(salary).incomeTax
 }
 
 export default function NICalc() {

@@ -1,94 +1,5 @@
 import { useState } from 'react'
-
-const US_LT_SINGLE = [
-  { max: 49450,    rate: 0 },
-  { max: 545500,   rate: 0.15 },
-  { max: Infinity, rate: 0.20 },
-]
-const US_LT_MFJ = [
-  { max: 98900,    rate: 0 },
-  { max: 613700,   rate: 0.15 },
-  { max: Infinity, rate: 0.20 },
-]
-const US_ST_SINGLE = [
-  { max: 11925,    rate: 0.10 },
-  { max: 48475,    rate: 0.12 },
-  { max: 103350,   rate: 0.22 },
-  { max: 197300,   rate: 0.24 },
-  { max: 250525,   rate: 0.32 },
-  { max: 626350,   rate: 0.35 },
-  { max: Infinity, rate: 0.37 },
-]
-const US_ST_MFJ = [
-  { max: 23850,    rate: 0.10 },
-  { max: 96950,    rate: 0.12 },
-  { max: 206700,   rate: 0.22 },
-  { max: 394600,   rate: 0.24 },
-  { max: 501050,   rate: 0.32 },
-  { max: 751600,   rate: 0.35 },
-  { max: Infinity, rate: 0.37 },
-]
-
-const UK_BASIC_RATE_BAND = 50270
-const UK_PERSONAL_ALLOWANCE = 12570
-const UK_AEA = 3000
-const UK_BASIC_RATE = 0.18
-const UK_HIGHER_RATE = 0.24
-
-function calcUSCGT(gain, income, holdingType, filingStatus) {
-  const isLong = holdingType === 'long'
-  const brackets = isLong
-    ? (filingStatus === 'single' ? US_LT_SINGLE : US_LT_MFJ)
-    : (filingStatus === 'single' ? US_ST_SINGLE : US_ST_MFJ)
-
-  if (isLong) {
-    const totalIncome = income + gain
-    let tax = 0
-    let prevMax = 0
-    for (const bracket of brackets) {
-      const bandStart = Math.max(prevMax, income)
-      const bandEnd = bracket.max
-      if (bandStart >= bandEnd) { prevMax = bracket.max; continue }
-      const taxableInBand = Math.max(0, Math.min(totalIncome, bandEnd) - bandStart)
-      tax += taxableInBand * bracket.rate
-      prevMax = bracket.max
-      if (totalIncome <= bracket.max) break
-    }
-    const niitThreshold = filingStatus === 'single' ? 200000 : 250000
-    const niitBase = Math.max(0, Math.min(gain, income + gain - niitThreshold))
-    const niit = niitBase > 0 ? niitBase * 0.038 : 0
-    return { tax, niit, total: tax + niit }
-  } else {
-    let totalTax = 0, incomeTax = 0
-    let prevMax = 0
-    for (const bracket of brackets) {
-      const taxable = Math.min(income + gain, bracket.max) - Math.max(prevMax, 0)
-      if (taxable > 0) totalTax += taxable * bracket.rate
-      prevMax = bracket.max
-      if (income + gain <= bracket.max) break
-    }
-    prevMax = 0
-    for (const bracket of brackets) {
-      const taxable = Math.min(income, bracket.max) - Math.max(prevMax, 0)
-      if (taxable > 0) incomeTax += taxable * bracket.rate
-      prevMax = bracket.max
-      if (income <= bracket.max) break
-    }
-    const tax = totalTax - incomeTax
-    return { tax, niit: 0, total: tax }
-  }
-}
-
-function calcUKCGT(gain, income) {
-  const taxableIncome = Math.max(0, income - UK_PERSONAL_ALLOWANCE)
-  const taxableGain = Math.max(0, gain - UK_AEA)
-  if (taxableGain <= 0) return { tax: 0, basicPart: 0, higherPart: 0 }
-  const remainingBasic = Math.max(0, UK_BASIC_RATE_BAND - taxableIncome)
-  const basicPart = Math.min(taxableGain, remainingBasic)
-  const higherPart = Math.max(0, taxableGain - remainingBasic)
-  const tax = basicPart * UK_BASIC_RATE + higherPart * UK_HIGHER_RATE
-  return { tax, basicPart, higherPart }
-}
+import { calcUSCGT, calcUKCGT, US_STANDARD_DEDUCTION } from '../lib/cgt'
 
 export default function CapitalGainsCalc() {
   const [country, setCountry] = useState('us')
@@ -107,7 +18,9 @@ export default function CapitalGainsCalc() {
     const gain = sell - buy
     if (gain <= 0) { setResult({ gain, tax: 0, loss: true }); return }
     if (country === 'us') {
-      const { tax, niit, total } = calcUSCGT(gain, inc, holdingType, filingStatus)
+      // NIIT thresholds use total income, the brackets use taxable income
+      const taxableInc = Math.max(0, inc - US_STANDARD_DEDUCTION[filingStatus])
+      const { tax, niit, total } = calcUSCGT(gain, taxableInc, holdingType, filingStatus, inc)
       setResult({ gain, tax, niit, total, country: 'us' })
     } else {
       const { tax, basicPart, higherPart } = calcUKCGT(gain, inc)
