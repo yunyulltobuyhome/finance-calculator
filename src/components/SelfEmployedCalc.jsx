@@ -62,11 +62,11 @@ export default function SelfEmployedCalc() {
     // Student Loan
     let studentLoanRepayment = 0
     if (studentLoan === 'plan1') {
-      studentLoanRepayment = p > 24990 ? Math.round((p - 24990) * 0.09) : 0
+      studentLoanRepayment = p > 26900 ? Math.round((p - 26900) * 0.09) : 0
     } else if (studentLoan === 'plan2') {
       studentLoanRepayment = p > 29385 ? Math.round((p - 29385) * 0.09) : 0
     } else if (studentLoan === 'plan4') {
-      studentLoanRepayment = p > 32745 ? Math.round((p - 32745) * 0.09) : 0
+      studentLoanRepayment = p > 33795 ? Math.round((p - 33795) * 0.09) : 0
     } else if (studentLoan === 'plan5') {
       studentLoanRepayment = p > 25000 ? Math.round((p - 25000) * 0.09) : 0
     }

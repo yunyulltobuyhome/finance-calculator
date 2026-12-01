@@ -419,7 +419,7 @@ export default function MortgageAffordabilityCalc() {
           <p className="leading-relaxed mb-3">
             The gap is easiest to see in take-home terms. On a $95,000 US salary, gross monthly income is about
             $7,900, so a 36% housing ratio permits roughly $2,850 a month. But take-home after federal tax, FICA
-            and state tax is closer to $5,800, meaning that "approved" payment is nearly half of the money that
+            and state tax is closer to $5,900, meaning that "approved" payment is nearly half of the money that
             actually reaches your account, before a single utility bill. Underwriters do not see that; they see
             the gross figure.
           </p>

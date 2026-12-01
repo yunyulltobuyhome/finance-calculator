@@ -28,3 +28,13 @@ export function projectLoan({ balance, salary, threshold, rate, interestRate, wr
     monthlyRepay,
   }
 }
+
+// Plan 2 charges 4.1% at or below £29,385, 6% at £52,885 and above, and a rate
+// that rises with income in between (gov.uk, 2026/27, "RPI plus up to 3%" with a
+// 6% cap). Between the two thresholds the rate is taken as rising in a straight
+// line; gov.uk states the endpoints, not the interpolation.
+export function plan2Interest(salary) {
+  const low = 29385, high = 52885
+  const t = Math.min(1, Math.max(0, (salary - low) / (high - low)))
+  return 0.041 + t * (0.06 - 0.041)
+}

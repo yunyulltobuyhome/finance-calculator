@@ -46,18 +46,18 @@ test('UK: pension sacrifice back under £100k costs £380 per £1,000 at £105,0
 })
 
 test('UK: student loan plan thresholds match the published table', () => {
-  assert.equal(ukTakeHome(40000, 0, 'Plan 1').studentLoan, Math.round((40000 - 24990) * 0.09))
+  assert.equal(ukTakeHome(40000, 0, 'Plan 1').studentLoan, Math.round((40000 - 26900) * 0.09))
   assert.equal(ukTakeHome(40000, 0, 'Plan 2').studentLoan, Math.round((40000 - 29385) * 0.09))
   assert.equal(ukTakeHome(40000, 0, 'Postgraduate').studentLoan, Math.round((40000 - 21000) * 0.06))
   assert.equal('studentLoan' in ukTakeHome(40000), false)
 })
 
 test('US: federal brackets after the $16,100 standard deduction', () => {
-  // $75,000 -> taxable 58,900 = 1,192.50 + 4,386 + 2,293.50
+  // $75,000 -> taxable 58,900 = 12,400 x 10% + 38,000 x 12% + 8,500 x 22% = 1,240 + 4,560 + 1,870
   const t = usTakeHome(75000, 'Texas')
-  assert.equal(t.federal, 7872)
+  assert.equal(t.federal, 7670)
   assert.equal(t.fica, 5738)
-  assert.equal(usTakeHome(45000, 'Texas').federal, 3230)
+  assert.equal(usTakeHome(45000, 'Texas').federal, 3220)   // 1,240 + 16,500 x 12%
   assert.equal(usTakeHome(16100, 'Texas').federal, 0)
 })
 
@@ -217,10 +217,10 @@ test('IHT: 36% rate needs charity of 10% of the baseline amount, not of the esta
 })
 
 import { ukDividendTax } from '../src/lib/dividendTax.js'
-test('UK dividends: £500 allowance, then 8.75 / 33.75 / 39.35%', () => {
+test('UK dividends: £500 allowance, then 10.75 / 35.75 / 39.35%', () => {
   assert.equal(ukDividendTax(500, 'basic'), 0)
-  assert.equal(ukDividendTax(10500, 'basic'), 875)       // 10,000 x 8.75%
-  assert.equal(ukDividendTax(10500, 'higher'), 3375)
+  assert.equal(ukDividendTax(10500, 'basic'), 1075)      // 10,000 x 10.75%
+  assert.equal(ukDividendTax(10500, 'higher'), 3575)
   assert.ok(Math.abs(ukDividendTax(10500, 'additional') - 3935) < 0.01)
 })
 
@@ -241,4 +241,27 @@ test('SDLT: first-time relief is worth a flat £5,000 between £300k and £500k'
   for (const p of [300000, 350000, 400000, 450000, 500000]) {
     assert.ok(Math.abs(calcSDLT(p, 'standard').tax - calcSDLT(p, 'first_time').tax - 5000) < 0.01, `price ${p}`)
   }
+})
+
+import { plan2Interest } from '../src/lib/studentLoan.js'
+test('student loan Plan 2 interest follows gov.uk: 4.1% to £29,385, 6% from £52,885', () => {
+  assert.equal(plan2Interest(25000), 0.041)
+  assert.equal(plan2Interest(29385), 0.041)
+  assert.equal(plan2Interest(52885), 0.06)
+  assert.equal(plan2Interest(90000), 0.06)
+  const mid = plan2Interest(41135)   // halfway between the thresholds
+  assert.ok(Math.abs(mid - 0.0505) < 1e-9)
+})
+
+test('US 2026 brackets match the IRS release (single, top of each band)', () => {
+  const edges = US.brackets.map(b => b.max).slice(0, -1)
+  assert.deepEqual(edges, [12400, 50400, 105700, 201775, 256225, 640600])
+  assert.equal(US.standardDeduction, 16100)
+  assert.equal(US.socialSecurityCap, 184500)   // SSA page not reachable from this environment; unverified
+})
+test('UK 2026/27 constants match gov.uk', async () => {
+  const { UK } = await import('../src/lib/ukTax.js')
+  assert.equal(UK.personalAllowance, 12570)
+  assert.deepEqual(UK.studentLoanPlans.map(p => [p.name, p.threshold]).filter(x => x[0] !== 'None'),
+    [['Plan 1', 26900], ['Plan 2', 29385], ['Plan 4 (Scotland)', 33795], ['Plan 5', 25000], ['Postgraduate', 21000]])
 })

@@ -111,8 +111,8 @@ export default function DividendCalc() {
           <label className="text-xs text-gray-500 block mb-1">Your income tax band</label>
           <select value={ukBand} onChange={e => setUkBand(e.target.value)}
             className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300">
-            <option value="basic">Basic rate (dividends taxed at 8.75%)</option>
-            <option value="higher">Higher rate (33.75%)</option>
+            <option value="basic">Basic rate (dividends taxed at 10.75%)</option>
+            <option value="higher">Higher rate (35.75%)</option>
             <option value="additional">Additional rate (39.35%)</option>
           </select>
           <p className="text-xs text-gray-400 mt-1">
@@ -258,7 +258,7 @@ export default function DividendCalc() {
               <tbody>
                 {[
                   ['🇺🇸 US (qualified dividends)', '15% federal + state', 'Held 60+ days; lower rate than ordinary income'],
-                  ['🇬🇧 United Kingdom', '0–39.35%', '£500 dividend allowance; 8.75% / 33.75% / 39.35% by bracket'],
+                  ['🇬🇧 United Kingdom', '0–39.35%', '£500 dividend allowance; 10.75% / 35.75% / 39.35% by bracket'],
                   ['🇩🇪 Germany', '25% + solidarity', 'Flat withholding tax (Abgeltungsteuer)'],
                   ['🇫🇷 France', '30% flat', 'PFU (Prélèvement Forfaitaire Unique) flat tax'],
                   ['🇳🇱 Netherlands', '15%', 'One of the lowest in Europe'],
@@ -303,8 +303,8 @@ export default function DividendCalc() {
               { q: 'What is a good dividend yield?', a: 'A dividend yield of 2–4% is generally considered healthy for quality companies. Yields above 5–6% can indicate higher risk or a falling share price. The best dividend stocks combine a reasonable yield (3–4%) with consistent dividend growth, which compounds powerfully over time.' },
               { q: 'What is DRIP investing?', a: 'DRIP stands for Dividend Reinvestment Plan. Instead of receiving dividends as cash, they are automatically used to buy more shares. Over 20–30 years, reinvesting dividends typically accounts for 40–50% of total investment returns, making it one of the most powerful wealth-building strategies available.' },
               { q: 'How much do I need to live off dividends?', a: 'At a 4% dividend yield, you need 25x your annual expenses invested. To generate $40,000/year in dividend income, you\'d need approximately $1,000,000 invested. At a more conservative 3% yield, you\'d need $1,333,000. Reinvesting dividends during your working years dramatically accelerates reaching this goal.' },
-              { q: 'Are dividends taxed differently to salary?', a: 'Yes, and usually more lightly. In the UK the first £500 of dividends each year is tax-free, then the rate is 8.75% for basic-rate taxpayers, 33.75% for higher-rate and 39.35% for additional-rate, with no National Insurance on top. Dividends held inside an ISA or pension pay none. In the US, qualified dividends are taxed at 0%, 15% or 20% depending on income, compared with up to 37% on salary, plus state tax in most states.' },
-              { q: 'At what yield does the UK dividend allowance stop mattering?', a: 'The £500 allowance is a fixed amount, so it matters most on small portfolios. At a 4% yield a £12,500 portfolio produces exactly £500 and pays no tax. A £100,000 portfolio at the same yield produces £4,000, so the allowance only saves about £44 (8.75% of £500) for a basic-rate taxpayer. It saves £169 at the higher rate.' },
+              { q: 'Are dividends taxed differently to salary?', a: 'Yes, and usually more lightly. In the UK the first £500 of dividends each year is tax-free, then the rate is 10.75% for basic-rate taxpayers, 35.75% for higher-rate and 39.35% for additional-rate, with no National Insurance on top. Dividends held inside an ISA or pension pay none. In the US, qualified dividends are taxed at 0%, 15% or 20% depending on income, compared with up to 37% on salary, plus state tax in most states.' },
+              { q: 'At what yield does the UK dividend allowance stop mattering?', a: 'The £500 allowance is a fixed amount, so it matters most on small portfolios. At a 4% yield a £12,500 portfolio produces exactly £500 and pays no tax. A £100,000 portfolio at the same yield produces £4,000, so the allowance only saves about £54 (10.75% of £500) for a basic-rate taxpayer. It saves £179 at the higher rate.' },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-lg p-4">
                 <p className="font-semibold text-gray-700 mb-1">{item.q}</p>

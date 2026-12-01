@@ -10,21 +10,21 @@ const US_LT_MFJ = [
   { max: Infinity, rate: 0.20 },
 ]
 const US_ST_SINGLE = [
-  { max: 11925,    rate: 0.10 },
-  { max: 48475,    rate: 0.12 },
-  { max: 103350,   rate: 0.22 },
-  { max: 197300,   rate: 0.24 },
-  { max: 250525,   rate: 0.32 },
-  { max: 626350,   rate: 0.35 },
+  { max: 12400,    rate: 0.10 },
+  { max: 50400,    rate: 0.12 },
+  { max: 105700,   rate: 0.22 },
+  { max: 201775,   rate: 0.24 },
+  { max: 256225,   rate: 0.32 },
+  { max: 640600,   rate: 0.35 },
   { max: Infinity, rate: 0.37 },
 ]
 const US_ST_MFJ = [
-  { max: 23850,    rate: 0.10 },
-  { max: 96950,    rate: 0.12 },
-  { max: 206700,   rate: 0.22 },
-  { max: 394600,   rate: 0.24 },
-  { max: 501050,   rate: 0.32 },
-  { max: 751600,   rate: 0.35 },
+  { max: 24800,    rate: 0.10 },
+  { max: 100800,   rate: 0.12 },
+  { max: 211400,   rate: 0.22 },
+  { max: 403550,   rate: 0.24 },
+  { max: 512450,   rate: 0.32 },
+  { max: 768700,   rate: 0.35 },
   { max: Infinity, rate: 0.37 },
 ]
 

@@ -145,8 +145,8 @@ export default function TaxTablesUK() {
         note="The first £500 of dividends is tax-free (dividend allowance). Rates apply by your overall income band.">
         <T headers={['Band', 'Rate on dividends']} rows={[
           ['Dividend allowance', '£500 at 0%'],
-          ['Basic rate', '8.75%'],
-          ['Higher rate', '33.75%'],
+          ['Basic rate', '10.75%'],
+          ['Higher rate', '35.75%'],
           ['Additional rate', '39.35%'],
         ]} />
       </Section>
@@ -201,9 +201,9 @@ export default function TaxTablesUK() {
       <Section title="Student loan repayment thresholds" calc={{ path: '/student-loan', label: 'Student loan calculator' }}
         note="You repay 9% of income above your threshold (6% for Postgraduate loans).">
         <T headers={['Plan', 'Annual threshold', 'Rate']} rows={[
-          ['Plan 1', '£24,990', '9%'],
+          ['Plan 1', '£26,900', '9%'],
           ['Plan 2', '£29,385', '9%'],
-          ['Plan 4 (Scotland)', '£32,745', '9%'],
+          ['Plan 4 (Scotland)', '£33,795', '9%'],
           ['Plan 5', '£25,000', '9%'],
           ['Postgraduate', '£21,000', '6%'],
         ]} />
@@ -221,8 +221,8 @@ export default function TaxTablesUK() {
       <Section title="Pensions & other allowances" calc={{ path: '/retirement', label: 'Pension calculator' }}>
         <T headers={['Item', 'Amount']} rows={[
           ['Pension annual allowance', '£60,000'],
-          ['Pension Credit minimum guarantee (single)', '£227.10 / week'],
-          ['Pension Credit minimum guarantee (couple)', '£346.60 / week'],
+          ['Pension Credit minimum guarantee (single)', '£238.00 / week'],
+          ['Pension Credit minimum guarantee (couple)', '£363.25 / week'],
           ['Statutory holiday entitlement', '5.6 weeks (28-day cap)'],
         ]} />
       </Section>
@@ -239,7 +239,7 @@ export default function TaxTablesUK() {
         </p>
         <p>
           <strong>Dividends are taxed far more lightly than salary.</strong> After the £500 allowance the rates
-          are 8.75%, 33.75% and 39.35%, and dividends carry no National Insurance at all. That gap is the whole
+          are 10.75%, 35.75% and 39.35%, and dividends carry no National Insurance at all. That gap is the whole
           reason company directors take a small salary and the rest as dividends, though the profit has already
           borne Corporation Tax on the way out.
         </p>

@@ -2,20 +2,20 @@ import { useState } from 'react'
 
 // 2026 IRS limits
 const ROTH_LIMITS = {
-  under50: 7000,
-  over50: 8000,
+  under50: 7500,
+  over50: 8600,
 }
 const INCOME_LIMITS = {
-  single: { phaseOutStart: 150000, phaseOutEnd: 165000 },
-  mfj: { phaseOutStart: 236000, phaseOutEnd: 246000 },
+  single: { phaseOutStart: 153000, phaseOutEnd: 168000 },
+  mfj: { phaseOutStart: 242000, phaseOutEnd: 252000 },
   mfs: { phaseOutStart: 0, phaseOutEnd: 10000 },
 }
 const TRADITIONAL_DEDUCTIBILITY = {
   // Covered by workplace plan
-  single_covered: { phaseOutStart: 79000, phaseOutEnd: 89000 },
-  mfj_covered: { phaseOutStart: 126000, phaseOutEnd: 146000 },
+  single_covered: { phaseOutStart: 81000, phaseOutEnd: 91000 },
+  mfj_covered: { phaseOutStart: 129000, phaseOutEnd: 149000 },
   // Spouse covered but not you
-  mfj_spouse_covered: { phaseOutStart: 236000, phaseOutEnd: 246000 },
+  mfj_spouse_covered: { phaseOutStart: 242000, phaseOutEnd: 252000 },
 }
 
 function calcRothEligibility(income, filingStatus) {
@@ -123,7 +123,7 @@ export default function RothIRACalc() {
           Compare Roth and Traditional IRA projected values based on your tax situation and timeline.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ 2026 IRS limits, $7,000 (under 50) | $8,000 (age 50+)
+          ✓ 2026 IRS limits, $7,500 (under 50) | $8,600 (age 50+)
         </p>
       </div>
 
@@ -190,7 +190,7 @@ export default function RothIRACalc() {
           <div className="relative">
             <span className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-500">$</span>
             <input type="number" value={contribution} onChange={e => setContribution(e.target.value)}
-              placeholder={`e.g. ${age >= 50 ? '8,000' : '7,000'}`}
+              placeholder={`e.g. ${age >= 50 ? '8,600' : '7,500'}`}
               className="w-full pl-7 pr-3 py-3 border border-gray-200 rounded-xl text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-300" />
           </div>
         </div>
@@ -323,9 +323,9 @@ export default function RothIRACalc() {
 
           <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 text-xs text-blue-700 space-y-1">
             <p className="font-bold">ℹ️ 2026 IRA Limits & Key Facts</p>
-            <p>• Annual contribution limit: $7,000 (under 50) | $8,000 (age 50+)</p>
-            <p>• Roth income phase-out (single): $150,000 – $165,000</p>
-            <p>• Roth income phase-out (MFJ): $236,000 – $246,000</p>
+            <p>• Annual contribution limit: $7,500 (under 50) | $8,600 (age 50+)</p>
+            <p>• Roth income phase-out (single): $153,000 – $168,000</p>
+            <p>• Roth income phase-out (MFJ): $242,000 – $252,000</p>
             <p>• Roth withdrawals: tax-free after age 59½ (5-year rule applies)</p>
             <p>• Traditional: RMDs required from age 73</p>
             <p>• You can contribute to both IRA types, total cannot exceed annual limit</p>
@@ -371,8 +371,8 @@ export default function RothIRACalc() {
               </thead>
               <tbody>
                 {[
-                  ['2026 Limit (under 50)', '$7,000', '$7,000'],
-                  ['2026 Limit (age 50+)', '$8,000', '$8,000'],
+                  ['2026 Limit (under 50)', '$7,500', '$7,500'],
+                  ['2026 Limit (age 50+)', '$8,600', '$8,600'],
                   ['Tax on contributions', 'After-tax (no deduction)', 'May be deductible'],
                   ['Tax on growth', 'Tax-free', 'Tax-deferred'],
                   ['Tax on withdrawal', 'None (qualified)', 'Ordinary income tax'],
@@ -402,11 +402,11 @@ export default function RothIRACalc() {
               },
               {
                 q: 'What is the 2026 Roth IRA income limit?',
-                a: 'For 2026, single filers can contribute to a Roth IRA if their MAGI is below $150,000 (phase-out begins). The ability to contribute phases out completely at $165,000. For married filing jointly, the phase-out range is $236,000 to $246,000. If your income exceeds these limits, a backdoor Roth IRA conversion may be an option, consult a tax adviser.',
+                a: 'For 2026, single filers can contribute to a Roth IRA if their MAGI is below $153,000 (phase-out begins). The ability to contribute phases out completely at $168,000. For married filing jointly, the phase-out range is $242,000 to $252,000. If your income exceeds these limits, a backdoor Roth IRA conversion may be an option, consult a tax adviser.',
               },
               {
                 q: 'Can I contribute to both a Roth and Traditional IRA?',
-                a: 'Yes, you can contribute to both in the same year, but your total combined contributions cannot exceed the annual limit ($7,000 under 50 / $8,000 age 50+ in 2026). For example, you could contribute $3,500 to each.',
+                a: 'Yes, you can contribute to both in the same year, but your total combined contributions cannot exceed the annual limit ($7,500 under 50 / $8,600 age 50+ in 2026). For example, you could contribute $3,750 to each.',
               },
               {
                 q: 'What is a backdoor Roth IRA?',

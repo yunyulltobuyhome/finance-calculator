@@ -5,13 +5,13 @@ export const SALARY_TAX_DATA = {
     // 2026 single-filer brackets, applied to income after the standard
     // deduction. Mirrors the figures published on /us-tax-rates-2026/.
     brackets: [
-      { min: 0, max: 11925, rate: 0.1 },
-      { min: 11925, max: 48475, rate: 0.12 },
-      { min: 48475, max: 103350, rate: 0.22 },
-      { min: 103350, max: 197300, rate: 0.24 },
-      { min: 197300, max: 250525, rate: 0.32 },
-      { min: 250525, max: 626350, rate: 0.35 },
-      { min: 626350, max: Infinity, rate: 0.37 },
+      { min: 0, max: 12400, rate: 0.1 },
+      { min: 12400, max: 50400, rate: 0.12 },
+      { min: 50400, max: 105700, rate: 0.22 },
+      { min: 105700, max: 201775, rate: 0.24 },
+      { min: 201775, max: 256225, rate: 0.32 },
+      { min: 256225, max: 640600, rate: 0.35 },
+      { min: 640600, max: Infinity, rate: 0.37 },
     ],
     standardDeduction: 16100,
     socialSecurity: 0.062,
@@ -84,9 +84,9 @@ export const SALARY_TAX_DATA = {
     // overstates the deductions for everybody who does not.
     studentLoanPlans: [
       { name: 'None', threshold: 0, rate: 0 },
-      { name: 'Plan 1', threshold: 24990, rate: 0.09 },
+      { name: 'Plan 1', threshold: 26900, rate: 0.09 },
       { name: 'Plan 2', threshold: 29385, rate: 0.09 },
-      { name: 'Plan 4 (Scotland)', threshold: 32745, rate: 0.09 },
+      { name: 'Plan 4 (Scotland)', threshold: 33795, rate: 0.09 },
       { name: 'Plan 5', threshold: 25000, rate: 0.09 },
       { name: 'Postgraduate', threshold: 21000, rate: 0.06 },
     ],

@@ -425,9 +425,9 @@ export const GUIDES = [
         table: {
           headers: ['Plan', 'Annual threshold', 'Rate'],
           rows: [
-            ['Plan 1', '£24,990', '9%'],
+            ['Plan 1', '£26,900', '9%'],
             ['Plan 2', '£29,385', '9%'],
-            ['Plan 4 (Scotland)', '£32,745', '9%'],
+            ['Plan 4 (Scotland)', '£33,795', '9%'],
             ['Plan 5', '£25,000', '9%'],
             ['Postgraduate', '£21,000', '6%'],
           ],
@@ -894,8 +894,8 @@ export const GUIDES = [
           headers: ['Band', 'Rate on dividends'],
           rows: [
             ['Dividend allowance', '£500 tax-free'],
-            ['Basic rate', '8.75%'],
-            ['Higher rate', '33.75%'],
+            ['Basic rate', '10.75%'],
+            ['Higher rate', '35.75%'],
             ['Additional rate', '39.35%'],
           ],
           note: 'Which rate applies depends on your total income (salary + dividends), stacked with your other income first.',
@@ -943,9 +943,9 @@ export const GUIDES = [
         table: {
           headers: ['Plan', 'Threshold', 'Rate'],
           rows: [
-            ['Plan 1', '£24,990', '9%'],
+            ['Plan 1', '£26,900', '9%'],
             ['Plan 2', '£29,385', '9%'],
-            ['Plan 4 (Scotland)', '£32,745', '9%'],
+            ['Plan 4 (Scotland)', '£33,795', '9%'],
             ['Plan 5', '£25,000', '9%'],
             ['Postgraduate', '£21,000', '6%'],
           ],

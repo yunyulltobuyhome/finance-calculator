@@ -3,13 +3,13 @@ import { useState } from 'react'
 // 2026/27 Pension Credit rates
 const PC_RATES = {
   // Guarantee Credit
-  singleStandardMinimum: 227.10,
-  coupleStandardMinimum: 346.60,
+  singleStandardMinimum: 238.00,
+  coupleStandardMinimum: 363.25,
   // Savings Credit (transitional — for those who reached state pension age before 6 April 2016)
-  savingsCreditSingleThreshold: 174.49,
-  savingsCreditCoupleThreshold: 277.12,
-  savingsCreditMaxSingle: 17.29,
-  savingsCreditMaxCouple: 19.36,
+  savingsCreditSingleThreshold: 208.07,
+  savingsCreditCoupleThreshold: 329.75,
+  savingsCreditMaxSingle: 17.96,
+  savingsCreditMaxCouple: 20.10,
   // Additional amounts
   severeDisabilitySingle: 76.40,
   severeDisabilityCouple: 76.40, // per qualifying person
@@ -92,7 +92,7 @@ export default function PensionCreditCalc() {
           Estimate your Pension Credit entitlement: Guarantee Credit and Savings Credit.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ 2026/27 rates, Single £227.10/wk | Couple £346.60/wk standard minimum
+          ✓ 2026/27 rates, Single £238.00/wk | Couple £363.25/wk standard minimum
         </p>
       </div>
 
@@ -219,7 +219,7 @@ export default function PensionCreditCalc() {
           <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 text-xs text-blue-700 space-y-1">
             <p className="font-bold">ℹ️ Pension Credit 2026/27 Key Facts</p>
             <p>• You must have reached State Pension age (currently 66) to claim</p>
-            <p>• Single standard minimum: £227.10/week | Couple: £346.60/week</p>
+            <p>• Single standard minimum: £238.00/week | Couple: £363.25/week</p>
             <p>• Savings Credit: only available if you reached State Pension age before 6 April 2016</p>
             <p>• Claiming Pension Credit may also entitle you to free TV licence, Council Tax Reduction, and Housing Benefit</p>
             <p>• You can backdate claims up to 3 months</p>
@@ -260,8 +260,8 @@ export default function PensionCreditCalc() {
                 {[
                   ['Who can get it', 'Anyone over State Pension age', 'Must have reached pension age before 6 April 2016'],
                   ['Purpose', 'Top up income to minimum level', 'Reward for saving toward retirement'],
-                  ['2026/27 (single)', 'Up to £227.10/wk', 'Up to £17.29/wk'],
-                  ['2026/27 (couple)', 'Up to £346.60/wk', 'Up to £19.36/wk'],
+                  ['2026/27 (single)', 'Up to £238.00/wk', 'Up to £17.96/wk'],
+                  ['2026/27 (couple)', 'Up to £363.25/wk', 'Up to £20.10/wk'],
                   ['Income threshold', 'Below standard minimum', 'Above savings threshold'],
                 ].map(([feat, gc, sc], i) => (
                   <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>

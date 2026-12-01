@@ -1,13 +1,13 @@
 import { useState } from 'react'
-import { projectLoan } from '../lib/studentLoan'
+import { projectLoan, plan2Interest } from '../lib/studentLoan'
 
 const PLANS = {
   plan1: {
     label: 'Plan 1',
     desc: 'Started before Sep 2012 (England/Wales) or Northern Ireland',
-    threshold: 24990,
+    threshold: 26900,
     rate: 0.09,
-    interestRate: 0.043,
+    interestRate: 0.041,
     writeOffYears: 25,
     writeOffNote: '25 years from April after first repayment, or age 65',
   },
@@ -16,16 +16,17 @@ const PLANS = {
     desc: 'Started Sep 2012 – Jul 2023 (England/Wales)',
     threshold: 29385,
     rate: 0.09,
-    interestRate: 0.075,
+    variableInterest: true,
+    interestRate: 0.041,
     writeOffYears: 30,
     writeOffNote: '30 years from April after first repayment',
   },
   plan4: {
     label: 'Plan 4',
     desc: 'Scottish undergraduate loans',
-    threshold: 32745,
+    threshold: 33795,
     rate: 0.09,
-    interestRate: 0.043,
+    interestRate: 0.041,
     writeOffYears: 30,
     writeOffNote: '30 years from April after first repayment, or age 65',
   },
@@ -34,7 +35,7 @@ const PLANS = {
     desc: 'Started Aug 2023 onwards (England)',
     threshold: 25000,
     rate: 0.09,
-    interestRate: 0.075,
+    interestRate: 0.041,
     writeOffYears: 40,
     writeOffNote: '40 years from April after first repayment',
   },
@@ -43,7 +44,7 @@ const PLANS = {
     desc: "Master's or PhD loan (England/Wales)",
     threshold: 21000,
     rate: 0.06,
-    interestRate: 0.075,
+    interestRate: 0.06,
     writeOffYears: 30,
     writeOffNote: '30 years from April after first repayment',
   },
@@ -66,13 +67,15 @@ export default function StudentLoanCalc() {
       ? (s - p.threshold) * p.rate
       : 0
     const monthlyRepayment = annualRepayment / 12
-    const annualInterest = b * p.interestRate
+    // Plan 2 interest depends on income; the other plans have one rate.
+    const interestRate = p.variableInterest ? plan2Interest(s) : p.interestRate
+    const annualInterest = b * interestRate
     const monthlyInterest = annualInterest / 12
     const netAnnualChange = annualRepayment - annualInterest
     const balanceGrowing = netAnnualChange < 0 && b > 0
 
     const proj = b > 0
-      ? projectLoan({ balance: b, salary: s, threshold: p.threshold, rate: p.rate, interestRate: p.interestRate, writeOffYears: p.writeOffYears })
+      ? projectLoan({ balance: b, salary: s, threshold: p.threshold, rate: p.rate, interestRate, writeOffYears: p.writeOffYears })
       : null
     const yearsToPayoff = proj ? (proj.cleared ? Math.ceil(proj.years) : null) : null
     const projectedTotal = proj ? proj.totalPaid : null
@@ -81,6 +84,7 @@ export default function StudentLoanCalc() {
       plan: p,
       salary: s,
       balance: b,
+      interestRate,
       annualRepayment: Math.round(annualRepayment),
       monthlyRepayment: Math.round(monthlyRepayment),
       annualInterest: Math.round(annualInterest),
@@ -204,7 +208,7 @@ export default function StudentLoanCalc() {
                       <p className={`text-xl font-bold ${result.balanceGrowing ? 'text-red-500' : 'text-orange-500'}`}>
                         {fmt(result.monthlyInterest)}
                       </p>
-                      <p className="text-xs text-gray-400">{(result.plan.interestRate * 100).toFixed(1)}%/yr</p>
+                      <p className="text-xs text-gray-400">{(result.interestRate * 100).toFixed(1)}%/yr</p>
                     </div>
                   )}
                 </div>
@@ -265,7 +269,7 @@ export default function StudentLoanCalc() {
                   </p>
                   <p className="mt-1 text-blue-500">
                     Estimated total repaid: approximately {fmt(result.projectedTotal || 0)} over {result.plan.writeOffYears} years
-                    (illustrative only, salary growth not modelled; interest assumed at {(result.plan.interestRate * 100).toFixed(1)}% a year, which changes annually, so check the current rate on gov.uk).
+                    (illustrative only, salary growth not modelled; interest at {(result.interestRate * 100).toFixed(1)}% a year{result.plan.variableInterest ? ' (Plan 2 rate for your income)' : ''}; rates are reset each year, so check the current figure on gov.uk).
                   </p>
                 </div>
               )}
@@ -324,9 +328,9 @@ export default function StudentLoanCalc() {
               </thead>
               <tbody>
                 {[
-                  ['Plan 1', '£24,990/yr', '9%', '25 yrs / age 65'],
+                  ['Plan 1', '£26,900/yr', '9%', '25 yrs / age 65'],
                   ['Plan 2', '£29,385/yr', '9%', '30 years'],
-                  ['Plan 4', '£32,745/yr', '9%', '30 yrs / age 65'],
+                  ['Plan 4', '£33,795/yr', '9%', '30 yrs / age 65'],
                   ['Plan 5', '£25,000/yr', '9%', '40 years'],
                   ['Postgrad', '£21,000/yr', '6%', '30 years'],
                 ].map(([p, threshold, rate, writeoff], i) => (

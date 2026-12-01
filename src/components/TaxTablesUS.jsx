@@ -82,9 +82,9 @@ export default function TaxTablesUS() {
         <p>
           The brackets are <strong>marginal</strong>, which is the single most misunderstood thing about US tax.
           Landing in the 22% bracket does not mean 22% of your income disappears. Each slice of income is taxed
-          only at the rate for the band it falls in. On that $58,900 of taxable income the first $11,925 is taxed
-          at 10%, the next $36,550 at 12%, and only the final $10,425 at 22%, a total federal income tax of about
-          $7,872. That is <strong>10.5% of the $75,000 salary</strong>, even though the person is "in the 22%
+          only at the rate for the band it falls in. On that $58,900 of taxable income the first $12,400 is taxed
+          at 10%, the next $38,000 at 12%, and only the final $8,500 at 22%, a total federal income tax of about
+          $7,670. That is <strong>10.2% of the $75,000 salary</strong>, even though the person is "in the 22%
           bracket". Your <em>effective</em> rate is what you actually pay; your <em>marginal</em> rate only tells
           you what the next dollar costs.
         </p>
@@ -94,9 +94,9 @@ export default function TaxTablesUS() {
         </p>
         <div className="overflow-x-auto">
           <T headers={['Salary (single)', 'Taxable income', 'Federal income tax', 'Effective rate', 'Marginal rate']} rows={[
-            ['$45,000', '$28,900', '$3,230', '7.2%', '12%'],
-            ['$75,000', '$58,900', '$7,872', '10.5%', '22%'],
-            ['$120,000', '$103,900', '$17,783', '14.8%', '24%'],
+            ['$45,000', '$28,900', '$3,220', '7.2%', '12%'],
+            ['$75,000', '$58,900', '$7,670', '10.2%', '22%'],
+            ['$120,000', '$103,900', '$17,570', '14.6%', '22%'],
           ]} />
         </div>
         <p className="text-xs text-gray-400">
@@ -115,25 +115,25 @@ export default function TaxTablesUS() {
       <Section title="Federal income tax brackets: Single" calc={{ path: '/salary', label: 'Take-home calculator' }}
         note="Applied to taxable income (after the standard deduction). Only the slice inside each bracket is taxed at that rate.">
         <T headers={['Taxable income', 'Rate']} rows={[
-          ['Up to $11,925', '10%'],
-          ['$11,925 – $48,475', '12%'],
-          ['$48,475 – $103,350', '22%'],
-          ['$103,350 – $197,300', '24%'],
-          ['$197,300 – $250,525', '32%'],
-          ['$250,525 – $626,350', '35%'],
-          ['Above $626,350', '37%'],
+          ['Up to $12,400', '10%'],
+          ['$12,400 – $50,400', '12%'],
+          ['$50,400 – $105,700', '22%'],
+          ['$105,700 – $201,775', '24%'],
+          ['$201,775 – $256,225', '32%'],
+          ['$256,225 – $640,600', '35%'],
+          ['Above $640,600', '37%'],
         ]} />
       </Section>
 
       <Section title="Federal income tax brackets: Married filing jointly">
         <T headers={['Taxable income', 'Rate']} rows={[
-          ['Up to $23,850', '10%'],
-          ['$23,850 – $96,950', '12%'],
-          ['$96,950 – $206,700', '22%'],
-          ['$206,700 – $394,600', '24%'],
-          ['$394,600 – $501,050', '32%'],
-          ['$501,050 – $751,600', '35%'],
-          ['Above $751,600', '37%'],
+          ['Up to $24,800', '10%'],
+          ['$24,800 – $100,800', '12%'],
+          ['$100,800 – $211,400', '22%'],
+          ['$211,400 – $403,550', '24%'],
+          ['$403,550 – $512,450', '32%'],
+          ['$512,450 – $768,700', '35%'],
+          ['Above $768,700', '37%'],
         ]} />
       </Section>
 
@@ -212,7 +212,7 @@ export default function TaxTablesUS() {
           { q: 'Are these the rates for my 2026 paychecks or my 2026 tax return?', a: 'These are the 2026 tax-year figures, they apply to income earned during calendar year 2026, which you report on the return filed in early 2027.' },
           { q: 'Do tax brackets change every year?', a: 'Yes. The IRS adjusts bracket thresholds, the standard deduction and contribution limits for inflation each fall, effective the following January.' },
           { q: 'Does moving into a higher bracket raise tax on all my income?', a: 'No, the US system is marginal. Only the dollars inside each bracket are taxed at that bracket’s rate, so a raise can never leave you with less after-tax income from the brackets alone.' },
-          { q: 'What is the difference between my effective and marginal tax rate?', a: 'Your marginal rate is the rate on your next dollar, the bracket you are sitting in. Your effective rate is the total tax divided by your whole income, and it is always lower because the earlier slices were taxed at lower rates. On a $75,000 salary the marginal rate is 22% but the effective federal rate is about 10.5%.' },
+          { q: 'What is the difference between my effective and marginal tax rate?', a: 'Your marginal rate is the rate on your next dollar, the bracket you are sitting in. Your effective rate is the total tax divided by your whole income, and it is always lower because the earlier slices were taxed at lower rates. On a $75,000 salary the marginal rate is 22% but the effective federal rate is about 10.2%.' },
           { q: 'Should I itemise instead of taking the standard deduction?', a: 'Only if your itemised deductions add up to more than $16,100 (single). For most people with no mortgage interest and modest state taxes, the standard deduction is larger, which is why the great majority of filers take it.' },
           { q: 'Do these federal rates include state income tax?', a: 'No. State income tax is charged separately and varies enormously, Texas, Florida, Nevada and Washington levy none, while California runs a progressive schedule up to 12.3%. Our take-home calculator applies the real state brackets on top of these federal figures.' },
           { q: 'Why is tax taken from my paycheck different from these tables?', a: 'Payroll withholding is an estimate based on the W-4 you filed, not a final calculation. It also includes FICA, which sits outside the income tax brackets entirely. The tables here determine what you actually owe; the difference is settled as a refund or a balance due when you file.' },
