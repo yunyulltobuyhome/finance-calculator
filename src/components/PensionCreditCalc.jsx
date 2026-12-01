@@ -89,10 +89,10 @@ export default function PensionCreditCalc() {
           UK Pension Credit Calculator 2026/27
         </h1>
         <p className="text-sm text-gray-500">
-          Estimate your Pension Credit entitlement — Guarantee Credit and Savings Credit.
+          Estimate your Pension Credit entitlement: Guarantee Credit and Savings Credit.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ 2026/27 rates — Single £227.10/wk | Couple £346.60/wk standard minimum
+          ✓ 2026/27 rates, Single £227.10/wk | Couple £346.60/wk standard minimum
         </p>
       </div>
 
@@ -241,7 +241,7 @@ export default function PensionCreditCalc() {
             on a low income. It tops up your weekly income to a guaranteed minimum level and can also
             unlock other benefits including free NHS dental treatment, Housing Benefit, and Council
             Tax Reduction. It is estimated that around 800,000 eligible households do not claim
-            Pension Credit — always check your entitlement.
+            Pension Credit: always check your entitlement.
           </p>
         </div>
 
@@ -285,7 +285,7 @@ export default function PensionCreditCalc() {
               },
               {
                 q: 'What income counts toward Pension Credit?',
-                a: 'Most income counts, including State Pension, private and occupational pensions, most earnings, and some benefits. However, certain payments are disregarded — including Attendance Allowance, Disability Living Allowance, and Personal Independence Payment. Savings above £10,000 are assumed to generate a notional income of £1/week per £500 above that threshold.',
+                a: 'Most income counts, including State Pension, private and occupational pensions, most earnings, and some benefits. However, certain payments are disregarded, including Attendance Allowance, Disability Living Allowance, and Personal Independence Payment. Savings above £10,000 are assumed to generate a notional income of £1/week per £500 above that threshold.',
               },
               {
                 q: 'Can I claim if I have savings or own my home?',
@@ -307,9 +307,9 @@ export default function PensionCreditCalc() {
         <div className="bg-gray-50 rounded-xl p-4 text-xs text-gray-500 space-y-1">
           <p className="font-semibold text-gray-600">Official Sources</p>
           <a href="https://www.gov.uk/pension-credit" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ GOV.UK — Pension Credit</a>
+            className="block text-indigo-500 hover:underline">↗ GOV.UK, Pension Credit</a>
           <a href="https://www.gov.uk/pension-credit/eligibility" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ GOV.UK — Pension Credit eligibility</a>
+            className="block text-indigo-500 hover:underline">↗ GOV.UK, Pension Credit eligibility</a>
         </div>
       </div>
     </div>

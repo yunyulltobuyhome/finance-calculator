@@ -49,19 +49,19 @@ export default function TaxCliffs() {
   return (
     <div className="max-w-2xl">
       <Helmet>
-        <title>Tax Cliffs &amp; Quirks — Original UK Tax Analysis | JoinCalc</title>
+        <title>Tax Cliffs &amp; Quirks: Original UK Tax Analysis | JoinCalc</title>
         <meta name="description" content="Original analysis from our own tax engine: the UK salary where you keep only 29p of the next pound, the US income where a raise lowers your marginal rate, and the exact point California overtakes Illinois." />
         <meta name="keywords" content="60% tax trap uk, worst salary to earn uk, does a pay rise lower take home, marginal tax rate cliff, social security wage cap raise, california vs illinois tax crossover" />
         <link rel="canonical" href="https://joincalc.com/tax-cliffs/" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
-        <meta property="og:title" content="Tax Cliffs & Quirks — Original UK Tax Analysis | JoinCalc" />
-        <meta property="og:description" content="Five things the tax rules do that almost nobody expects, computed from published rates — with the exact figures." />
+        <meta property="og:title" content="Tax Cliffs & Quirks: Original UK Tax Analysis | JoinCalc" />
+        <meta property="og:description" content="Five things the tax rules do that almost nobody expects, computed from published rates, with the exact figures." />
         <meta property="og:url" content="https://joincalc.com/tax-cliffs/" />
       </Helmet>
 
       <h1 className="text-2xl font-black text-gray-800 mb-2">Tax Cliffs &amp; Quirks</h1>
       <p className="text-sm text-gray-500 mb-4">
-        Five things the tax rules actually do that almost nobody expects — found by running our own calculators
+        Five things the tax rules actually do that almost nobody expects, found by running our own calculators
         across every income level rather than by reading about them.
       </p>
 
@@ -69,7 +69,7 @@ export default function TaxCliffs() {
         <p className="font-semibold text-gray-700 mb-1">How these were produced</p>
         <p>
           Each finding below comes from sweeping a calculator across a range of incomes and recording where the
-          result changes direction — not from a source we are summarising. The method is simple enough to
+          result changes direction, not from a source we are summarising. The method is simple enough to
           reproduce: compute the outcome at income <em>X</em> and at <em>X</em> + 1,000, and the difference is
           the marginal effect at that point. Every figure uses the 2026 rates published by HMRC and the IRS, and
           every finding links to the calculator you can verify it with.
@@ -79,7 +79,7 @@ export default function TaxCliffs() {
       <Finding
         n="01"
         title="The UK salary where you keep only 29p of the next pound"
-        headline="A graduate on £101,000 with a Plan 2 student loan loses 71% of their next £1,000 — a higher marginal rate than someone earning £130,000, who loses 56%."
+        headline="A graduate on £101,000 with a Plan 2 student loan loses 71% of their next £1,000, a higher marginal rate than someone earning £130,000, who loses 56%."
         calc={{ path: '/salary', label: 'Paycheck & salary calculator' }}
       >
         <p>
@@ -111,14 +111,14 @@ export default function TaxCliffs() {
       <Finding
         n="02"
         title="Pension relief is worth most in the middle, not at the top"
-        headline="£1,000 into a pension costs £580 of take-home at £55,000, only £380 at £105,000 — then rises back to £530 at £130,000."
+        headline="£1,000 into a pension costs £580 of take-home at £55,000, only £380 at £105,000, then rises back to £530 at £130,000."
         calc={{ path: '/salary', label: 'Try a contribution percentage' }}
       >
         <p>
           Pension contributions are usually described as being worth your marginal rate, which implies the
           benefit rises steadily with income. It does not. Because salary sacrifice reduces the income the
           personal-allowance taper is measured against, a contribution inside the £100,000–£125,140 band buys
-          back allowance as well as relief — and then loses that extra benefit once you are above the band.
+          back allowance as well as relief, and then loses that extra benefit once you are above the band.
         </p>
         <T
           headers={['Salary', 'What £1,000 into a pension costs your take-home']}
@@ -192,19 +192,19 @@ export default function TaxCliffs() {
         <p>
           We found the crossover by stepping through salaries in $10 increments until the sign of the difference
           changed. The practical consequence is that a headline top rate tells you very little about your own
-          bill — flat taxes fall hardest on lower earners, and that is measurable rather than rhetorical.
+          bill, flat taxes fall hardest on lower earners, and that is measurable rather than rhetorical.
         </p>
       </Finding>
 
       <Finding
         n="05"
         title="$5 a month decides whether a credit card takes 11 years or 3"
-        headline="On a $5,000 balance at 22% APR, paying $95 a month costs $12,517 in interest. Paying $100 costs $8,678 — a $5 difference worth $3,839 and four years."
+        headline="On a $5,000 balance at 22% APR, paying $95 a month costs $12,517 in interest. Paying $100 costs $8,678, a $5 difference worth $3,839 and four years."
         calc={{ path: '/credit-card-payoff', label: 'Credit card payoff calculator' }}
       >
         <p>
           The monthly interest on that balance is about $92. Any payment near that figure is almost entirely
-          interest, so the small remainder that reaches the principal is what decides everything — and doubling
+          interest, so the small remainder that reaches the principal is what decides everything, and doubling
           a tiny remainder has an enormous effect on how long the debt survives.
         </p>
         <T

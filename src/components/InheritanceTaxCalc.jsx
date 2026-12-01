@@ -242,7 +242,7 @@ export default function InheritanceTaxCalc() {
                 <p>• Federal exemption: $15,000,000 per person (OBBBA 2025)</p>
                 <p>• Rate: flat 40% above exemption</p>
                 <p>• Annual gift exclusion: $19,000 per recipient</p>
-                <p>• State estate taxes vary — not included</p>
+                <p>• State estate taxes vary, not included</p>
               </>
             )}
           </div>
@@ -256,7 +256,7 @@ export default function InheritanceTaxCalc() {
           <p className="leading-relaxed">
             Inheritance tax is charged on the estate of someone who has died. In the UK it's called Inheritance Tax (IHT),
             charged at 40% above the nil-rate threshold. In the US it's called Estate Tax, with a very high federal exemption
-            of $15 million per person in 2026 — meaning most Americans pay nothing.
+            of $15 million per person in 2026, meaning most Americans pay nothing.
           </p>
         </div>
 
@@ -295,13 +295,13 @@ export default function InheritanceTaxCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-2">Why Most Estates Pay Nothing</h2>
           <p className="leading-relaxed mb-3">
             Inheritance tax generates more anxiety than bills. In the US the federal estate tax exemption is
-            $15,000,000 per person, so the overwhelming majority of estates never come close — the tax applies to
+            $15,000,000 per person, so the overwhelming majority of estates never come close, the tax applies to
             a very small fraction of deaths. In the UK the thresholds are far lower, but they still combine into
             a larger allowance than most people assume.
           </p>
           <p className="leading-relaxed mb-3">
-            A UK individual has a £325,000 nil-rate band. If a home passes to direct descendants — children,
-            grandchildren, including step and adopted — the residence nil-rate band adds a further £175,000,
+            A UK individual has a £325,000 nil-rate band. If a home passes to direct descendants, children,
+            grandchildren, including step and adopted, the residence nil-rate band adds a further £175,000,
             giving £500,000. Crucially, anything unused passes to a surviving spouse, so a married couple can
             reach <strong>£1,000,000</strong> between them before 40% applies to the excess.
           </p>
@@ -321,7 +321,7 @@ export default function InheritanceTaxCalc() {
           </p>
           <p className="leading-relaxed mb-3">
             Two details make a large practical difference. First, giving away an asset while continuing to
-            benefit from it — most commonly signing over a house but still living in it rent-free — is treated as
+            benefit from it, most commonly signing over a house but still living in it rent-free, is treated as
             a gift with reservation of benefit, and it stays in the estate no matter how many years pass.
             Second, leaving 10% or more of the net estate to charity reduces the rate on the remainder from 40%
             to 36%, which can mean the charity receives a substantial sum at a much smaller cost to the other
@@ -341,12 +341,12 @@ export default function InheritanceTaxCalc() {
             assets in both, or hold citizenship in one and live in the other:
           </p>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed mb-3">
-            <li><strong>Who pays.</strong> UK inheritance tax is charged on the estate before distribution. US federal estate tax is also on the estate, but several US states levy a separate inheritance tax on the recipient.</li>
-            <li><strong>Capital gains treatment.</strong> This is the biggest divergence. US heirs generally receive a "stepped-up basis" — the asset is revalued at the date of death, wiping out the accumulated gain. UK beneficiaries receive assets at probate value for CGT, so a later sale is measured from there rather than from the original purchase.</li>
-            <li><strong>Scale.</strong> The US exemption is roughly thirty times the UK nil-rate band, which is why estate planning is a mainstream concern in the UK and a high-net-worth concern in the US.</li>
+            <li>Who pays: UK inheritance tax is charged on the estate before distribution. US federal estate tax is also on the estate, but several US states levy a separate inheritance tax on the recipient.</li>
+            <li>Capital gains treatment: This is the biggest divergence. US heirs generally receive a "stepped-up basis", the asset is revalued at the date of death, wiping out the accumulated gain. UK beneficiaries receive assets at probate value for CGT, so a later sale is measured from there rather than from the original purchase.</li>
+            <li>Scale: The US exemption is roughly thirty times the UK nil-rate band, which is why estate planning is a mainstream concern in the UK and a high-net-worth concern in the US.</li>
           </ul>
           <p className="leading-relaxed">
-            Cross-border estates are genuinely complicated — domicile, not just residence, determines UK
+            Cross-border estates are genuinely complicated, domicile, not just residence, determines UK
             exposure, and it can persist for years after leaving. If assets sit in more than one country, this
             is a point to take proper advice on rather than an estimate.
           </p>

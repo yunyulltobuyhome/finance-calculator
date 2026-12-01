@@ -47,21 +47,21 @@ export default function TaxTablesUS() {
   return (
     <div className="max-w-2xl">
       <Helmet>
-        <title>US Tax Brackets & Limits 2026 — All Tables | JoinCalc</title>
+        <title>US Tax Brackets & Limits 2026: All Tables | JoinCalc</title>
         <meta name="description" content="Every headline US federal tax figure for 2026 on one page: income tax brackets (single & married), standard deduction, FICA, capital gains, 401(k) limits and estate tax." />
         <meta name="keywords" content="2026 tax brackets, us tax rates 2026, standard deduction 2026, 401k limit 2026, capital gains brackets 2026, fica rates 2026" />
         <link rel="canonical" href="https://joincalc.com/us-tax-rates-2026/" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
-        <meta property="og:title" content="US Tax Brackets & Limits 2026 — All Tables | JoinCalc" />
+        <meta property="og:title" content="US Tax Brackets & Limits 2026: All Tables | JoinCalc" />
         <meta property="og:description" content="Every headline US federal tax figure for 2026 on one page: income tax brackets (single & married), standard deduction, FICA, capital gains, 401(k) limits and estate tax." />
         <meta property="og:url" content="https://joincalc.com/us-tax-rates-2026/" />
-        <meta name="twitter:title" content="US Tax Brackets & Limits 2026 — All Tables | JoinCalc" />
+        <meta name="twitter:title" content="US Tax Brackets & Limits 2026: All Tables | JoinCalc" />
         <meta name="twitter:description" content="Every headline US federal tax figure for 2026 on one page: income tax brackets (single & married), standard deduction, FICA, capital gains, 401(k) limits and estate tax." />
       </Helmet>
 
       <h1 className="text-2xl font-black text-gray-800 mb-2">US Tax Brackets &amp; Limits 2026</h1>
       <p className="text-sm text-gray-500 mb-1">
-        The headline federal figures for 2026 in one place — the same numbers our calculators use, checked
+        The headline federal figures for 2026 in one place, the same numbers our calculators use, checked
         against IRS publications. Looking for the UK?{' '}
         <Link to="/uk-tax-rates-2026" className="text-indigo-600 hover:underline font-medium">UK tax tables →</Link>
       </p>
@@ -75,7 +75,7 @@ export default function TaxTablesUS() {
         <h2 className="text-base font-bold text-gray-800">How to read these tables</h2>
         <p>
           Almost every number below applies to <strong>taxable income</strong>, not the salary on your offer
-          letter. Taxable income is what is left after subtracting the standard deduction — $16,100 for a single
+          letter. Taxable income is what is left after subtracting the standard deduction, $16,100 for a single
           filer in 2026. Someone earning $75,000 therefore has $58,900 of taxable income, and the brackets are
           applied to that smaller figure, not to $75,000.
         </p>
@@ -83,7 +83,7 @@ export default function TaxTablesUS() {
           The brackets are <strong>marginal</strong>, which is the single most misunderstood thing about US tax.
           Landing in the 22% bracket does not mean 22% of your income disappears. Each slice of income is taxed
           only at the rate for the band it falls in. On that $58,900 of taxable income the first $11,925 is taxed
-          at 10%, the next $36,550 at 12%, and only the final $10,425 at 22% — a total federal income tax of about
+          at 10%, the next $36,550 at 12%, and only the final $10,425 at 22%, a total federal income tax of about
           $7,872. That is <strong>10.5% of the $75,000 salary</strong>, even though the person is "in the 22%
           bracket". Your <em>effective</em> rate is what you actually pay; your <em>marginal</em> rate only tells
           you what the next dollar costs.
@@ -106,13 +106,13 @@ export default function TaxTablesUS() {
         <p>
           Two costs sit outside these brackets and catch people out. <strong>FICA</strong> (Social Security and
           Medicare) is charged on your gross wages, not your taxable income, so it applies from the first dollar
-          with no deduction — that is another $5,738 on a $75,000 salary. And <strong>state income tax</strong> is
+          with no deduction, that is another $5,738 on a $75,000 salary. And <strong>state income tax</strong> is
           entirely separate: it can be nothing at all in Texas or Florida, or several thousand dollars in
           California or New York on the same salary.
         </p>
       </section>
 
-      <Section title="Federal income tax brackets — Single" calc={{ path: '/salary', label: 'Take-home calculator' }}
+      <Section title="Federal income tax brackets: Single" calc={{ path: '/salary', label: 'Take-home calculator' }}
         note="Applied to taxable income (after the standard deduction). Only the slice inside each bracket is taxed at that rate.">
         <T headers={['Taxable income', 'Rate']} rows={[
           ['Up to $11,925', '10%'],
@@ -125,7 +125,7 @@ export default function TaxTablesUS() {
         ]} />
       </Section>
 
-      <Section title="Federal income tax brackets — Married filing jointly">
+      <Section title="Federal income tax brackets: Married filing jointly">
         <T headers={['Taxable income', 'Rate']} rows={[
           ['Up to $23,850', '10%'],
           ['$23,850 – $96,950', '12%'],
@@ -146,7 +146,7 @@ export default function TaxTablesUS() {
         ]} />
       </Section>
 
-      <Section title="Long-term capital gains — Single" calc={{ path: '/capital-gains', label: 'CGT calculator' }}
+      <Section title="Long-term capital gains: Single" calc={{ path: '/capital-gains', label: 'CGT calculator' }}
         note="Assets held over one year. Short-term gains are taxed as ordinary income. High earners may owe an extra 3.8% NIIT above $200,000 (single) / $250,000 (married).">
         <T headers={['Taxable income', 'LTCG rate']} rows={[
           ['Up to $49,450', '0%'],
@@ -155,7 +155,7 @@ export default function TaxTablesUS() {
         ]} />
       </Section>
 
-      <Section title="Long-term capital gains — Married filing jointly">
+      <Section title="Long-term capital gains: Married filing jointly">
         <T headers={['Taxable income', 'LTCG rate']} rows={[
           ['Up to $98,900', '0%'],
           ['$98,900 – $613,700', '15%'],
@@ -185,7 +185,7 @@ export default function TaxTablesUS() {
           <strong>The 0% capital gains band is the most valuable line on this page</strong> and the most
           overlooked. A single filer with taxable income up to $49,450 pays <em>nothing</em> on long-term gains.
           Gains stack on top of your income, so with $60,000 of income a $20,000 long-term gain sits entirely
-          above that ceiling and is taxed at 15% — about $3,000. Realising gains in a low-income year, or
+          above that ceiling and is taxed at 15%, about $3,000. Realising gains in a low-income year, or
           spreading a large sale across two tax years, is what turns that band into real money.
         </p>
         <p>
@@ -195,7 +195,7 @@ export default function TaxTablesUS() {
         </p>
         <p>
           <strong>The Social Security wage cap creates a mid-year pay rise.</strong> Social Security stops at
-          $184,500 of wages, so anyone earning above that sees their take-home jump once they cross it — the 6.2%
+          $184,500 of wages, so anyone earning above that sees their take-home jump once they cross it, the 6.2%
           simply stops. Medicare has no cap and continues on every dollar.
         </p>
         <p>
@@ -209,12 +209,12 @@ export default function TaxTablesUS() {
       <div className="mt-10 space-y-3 text-sm text-gray-600 border-t border-gray-100 pt-6">
         <h2 className="text-base font-bold text-gray-800">Frequently Asked Questions</h2>
         {[
-          { q: 'Are these the rates for my 2026 paychecks or my 2026 tax return?', a: 'These are the 2026 tax-year figures — they apply to income earned during calendar year 2026, which you report on the return filed in early 2027.' },
+          { q: 'Are these the rates for my 2026 paychecks or my 2026 tax return?', a: 'These are the 2026 tax-year figures, they apply to income earned during calendar year 2026, which you report on the return filed in early 2027.' },
           { q: 'Do tax brackets change every year?', a: 'Yes. The IRS adjusts bracket thresholds, the standard deduction and contribution limits for inflation each fall, effective the following January.' },
-          { q: 'Does moving into a higher bracket raise tax on all my income?', a: 'No — the US system is marginal. Only the dollars inside each bracket are taxed at that bracket’s rate, so a raise can never leave you with less after-tax income from the brackets alone.' },
-          { q: 'What is the difference between my effective and marginal tax rate?', a: 'Your marginal rate is the rate on your next dollar — the bracket you are sitting in. Your effective rate is the total tax divided by your whole income, and it is always lower because the earlier slices were taxed at lower rates. On a $75,000 salary the marginal rate is 22% but the effective federal rate is about 10.5%.' },
+          { q: 'Does moving into a higher bracket raise tax on all my income?', a: 'No, the US system is marginal. Only the dollars inside each bracket are taxed at that bracket’s rate, so a raise can never leave you with less after-tax income from the brackets alone.' },
+          { q: 'What is the difference between my effective and marginal tax rate?', a: 'Your marginal rate is the rate on your next dollar, the bracket you are sitting in. Your effective rate is the total tax divided by your whole income, and it is always lower because the earlier slices were taxed at lower rates. On a $75,000 salary the marginal rate is 22% but the effective federal rate is about 10.5%.' },
           { q: 'Should I itemise instead of taking the standard deduction?', a: 'Only if your itemised deductions add up to more than $16,100 (single). For most people with no mortgage interest and modest state taxes, the standard deduction is larger, which is why the great majority of filers take it.' },
-          { q: 'Do these federal rates include state income tax?', a: 'No. State income tax is charged separately and varies enormously — Texas, Florida, Nevada and Washington levy none, while California runs a progressive schedule up to 12.3%. Our take-home calculator applies the real state brackets on top of these federal figures.' },
+          { q: 'Do these federal rates include state income tax?', a: 'No. State income tax is charged separately and varies enormously, Texas, Florida, Nevada and Washington levy none, while California runs a progressive schedule up to 12.3%. Our take-home calculator applies the real state brackets on top of these federal figures.' },
           { q: 'Why is tax taken from my paycheck different from these tables?', a: 'Payroll withholding is an estimate based on the W-4 you filed, not a final calculation. It also includes FICA, which sits outside the income tax brackets entirely. The tables here determine what you actually owe; the difference is settled as a refund or a balance due when you file.' },
         ].map((f, i) => (
           <div key={i} className="bg-gray-50 rounded-lg p-4">
@@ -224,7 +224,7 @@ export default function TaxTablesUS() {
         ))}
         <p className="text-xs text-gray-400">
           Figures mirror the constants used by our calculators, checked against IRS publications.
-          State taxes vary — confirm with the IRS or a tax professional before acting.
+          State taxes vary, confirm with the IRS or a tax professional before acting.
         </p>
       </div>
     </div>

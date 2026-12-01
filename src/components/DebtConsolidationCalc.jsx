@@ -34,7 +34,7 @@ export default function DebtConsolidationCalc() {
     <div>
       <div className="mb-6">
         <h1 className="text-xl font-bold text-gray-800 mb-1">Debt Consolidation Calculator</h1>
-        <p className="text-sm text-gray-500">See whether rolling your debts into one lower-rate loan actually saves money — monthly payment, total interest and payoff time compared.</p>
+        <p className="text-sm text-gray-500">See whether rolling your debts into one lower-rate loan actually saves money, monthly payment, total interest and payoff time compared.</p>
       </div>
 
       <p className="text-xs font-semibold text-gray-400 uppercase mb-2">Your current debt</p>
@@ -75,7 +75,7 @@ export default function DebtConsolidationCalc() {
         <div className="mt-5 space-y-3">
           {result.current.never ? (
             <div className="bg-red-50 border border-red-200 rounded-xl p-4 text-sm text-red-700">
-              ⚠️ Your current monthly payment doesn&apos;t cover the interest on this balance, so it would never be repaid on the current path — consolidation (or a higher payment) is essential here.
+              ⚠️ Your current monthly payment doesn&apos;t cover the interest on this balance, so it would never be repaid on the current path, consolidation (or a higher payment) is essential here.
             </div>
           ) : (
             <div className={`rounded-xl p-5 border ${result.totalSavings > 0 ? 'bg-emerald-50 border-emerald-200' : 'bg-amber-50 border-amber-200'}`}>
@@ -114,7 +114,7 @@ export default function DebtConsolidationCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-2">How Debt Consolidation Works</h2>
           <p className="leading-relaxed">
-            Debt consolidation replaces several high-interest debts — typically credit cards at 20%+ APR — with a
+            Debt consolidation replaces several high-interest debts, typically credit cards at 20%+ APR, with a
             single personal loan at a lower fixed rate. You keep one payment, one due date, and a firm payoff date
             instead of open-ended revolving debt. Whether it saves money comes down to three numbers: the new APR,
             the loan term, and any origination fee (often 1–8% of the loan). A lower rate helps; a longer term and
@@ -127,7 +127,7 @@ export default function DebtConsolidationCalc() {
           <p className="leading-relaxed">
             Say you owe $15,000 across cards at an average 22% APR and pay $450 a month. On that path you&apos;d be
             debt-free in about 4 years and pay roughly $6,800 in interest. Consolidating into a 48-month loan at 11%
-            with a 3% fee gives a payment of about $399 a month and around $4,200 in interest and fees — saving
+            with a 3% fee gives a payment of about $399 a month and around $4,200 in interest and fees, saving
             roughly $2,600 <em>and</em> $50 a month. Stretch the same loan to 72 months, though, and the "cheaper"
             payment quietly erases most of that saving.
           </p>
@@ -136,10 +136,10 @@ export default function DebtConsolidationCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">Consolidation Mistakes to Avoid</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>Judging by the monthly payment.</strong> A longer term nearly always lowers the payment while raising the total cost — compare total interest + fees, not the monthly figure.</li>
-            <li><strong>Ignoring the origination fee.</strong> A 5% fee on $15,000 is $750 added to your debt on day one; it can wipe out the benefit of a modest rate drop.</li>
-            <li><strong>Running the cards back up.</strong> Consolidation frees your card limits — new spending on top of the loan is how people end up with double the debt.</li>
-            <li><strong>Overlooking a 0% balance transfer.</strong> For smaller balances you can clear within 12–21 months, a 0% transfer card (typical 3–5% fee) often beats a loan.</li>
+            <li>Judging by the monthly payment: A longer term nearly always lowers the payment while raising the total cost, compare total interest + fees, not the monthly figure.</li>
+            <li>Ignoring the origination fee: A 5% fee on $15,000 is $750 added to your debt on day one; it can wipe out the benefit of a modest rate drop.</li>
+            <li>Running the cards back up: Consolidation frees your card limits, new spending on top of the loan is how people end up with double the debt.</li>
+            <li>Overlooking a 0% balance transfer: For smaller balances you can clear within 12–21 months, a 0% transfer card (typical 3–5% fee) often beats a loan.</li>
           </ul>
         </div>
 
@@ -148,9 +148,9 @@ export default function DebtConsolidationCalc() {
           <div className="space-y-3">
             {[
               { q: 'Does debt consolidation hurt your credit score?', a: 'There is a small temporary dip from the hard inquiry and new account. Over time it usually helps: your credit-card utilization drops sharply once the cards are paid off, and an on-time installment loan builds positive history.' },
-              { q: 'What credit score do I need for a consolidation loan?', a: 'Most lenders want a score above about 640–660 for reasonable rates, with the best APRs going to 720+. Below that, the offered rate may not beat what you already pay — always compare the APR to your current average.' },
+              { q: 'What credit score do I need for a consolidation loan?', a: 'Most lenders want a score above about 640–660 for reasonable rates, with the best APRs going to 720+. Below that, the offered rate may not beat what you already pay, always compare the APR to your current average.' },
               { q: 'Which debts can I consolidate?', a: 'Credit cards, store cards, medical bills and other personal loans are the usual candidates. Secured debts like mortgages and auto loans are generally consolidated separately (or via refinancing), and federal student loans have their own consolidation programs.' },
-              { q: 'Is debt consolidation the same as debt settlement?', a: 'No. Consolidation repays everything you owe at a lower rate and does not by itself damage your credit. Settlement negotiates to pay less than you owe, badly damages your credit for years, and often has tax consequences — it is a last resort.' },
+              { q: 'Is debt consolidation the same as debt settlement?', a: 'No. Consolidation repays everything you owe at a lower rate and does not by itself damage your credit. Settlement negotiates to pay less than you owe, badly damages your credit for years, and often has tax consequences, it is a last resort.' },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-lg p-4">
                 <p className="font-semibold text-gray-700 mb-1">{item.q}</p>

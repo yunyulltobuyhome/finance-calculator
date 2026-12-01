@@ -36,14 +36,14 @@ export default function EmbedCalc() {
   return (
     <div className="bg-white p-4">
       <Helmet>
-        <title>{entry.label} — JoinCalc</title>
+        <title>{entry.label}: JoinCalc</title>
         <meta name="robots" content="noindex, follow" />
       </Helmet>
       <C />
       <div className="mt-5 pt-3 border-t border-gray-100 text-center">
         <a href={`https://joincalc.com/${slug}`} target="_top" rel="noopener"
           className="text-xs text-gray-400 hover:text-indigo-600">
-          Powered by <span className="font-semibold text-indigo-600">JoinCalc</span> — free financial calculators
+          Powered by <span className="font-semibold text-indigo-600">JoinCalc</span>, free financial calculators
         </a>
       </div>
     </div>

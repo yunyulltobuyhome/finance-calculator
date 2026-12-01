@@ -312,10 +312,10 @@ export default function RetirementCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">Getting the Most From Your Pension or 401(k)</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>Increase contributions with every raise.</strong> Bumping your rate by 1% each time you get a pay rise barely dents take-home pay but hugely lifts your final pot.</li>
-            <li><strong>Mind the annual limits.</strong> The US 401(k) limit is $24,500 for 2026 (plus catch-up if over 50); the UK annual allowance is £60,000. Contributions above these lose the tax advantage.</li>
-            <li><strong>Keep fees low.</strong> Over decades, a 1% fee difference can cost tens of thousands — check your fund charges.</li>
-            <li><strong>Don&apos;t cash out when changing jobs.</strong> Roll over or transfer instead, so the balance keeps compounding.</li>
+            <li>Increase contributions with every raise: Bumping your rate by 1% each time you get a pay rise barely dents take-home pay but hugely lifts your final pot.</li>
+            <li>Mind the annual limits: The US 401(k) limit is $24,500 for 2026 (plus catch-up if over 50); the UK annual allowance is £60,000. Contributions above these lose the tax advantage.</li>
+            <li>Keep fees low: Over decades, a 1% fee difference can cost tens of thousands, check your fund charges.</li>
+            <li>Don&apos;t cash out when changing jobs: Roll over or transfer instead, so the balance keeps compounding.</li>
           </ul>
         </div>
 
@@ -323,7 +323,7 @@ export default function RetirementCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-3">Frequently Asked Questions</h2>
           <div className="space-y-3">
             {[
-              { q: 'How much should I contribute to my 401(k)?', a: "At minimum, contribute enough to get your full employer match — that's an instant 50–100% return on your money. Beyond that, aim for 15% of your income including employer contributions. The 2026 IRS limit is $24,500 (under 50) or $32,500 (50+)." },
+              { q: 'How much should I contribute to my 401(k)?', a: "At minimum, contribute enough to get your full employer match, that's an instant 50–100% return on your money. Beyond that, aim for 15% of your income including employer contributions. The 2026 IRS limit is $24,500 (under 50) or $32,500 (50+)." },
               { q: 'What is the UK pension annual allowance for 2026?', a: 'The annual allowance for 2026/27 is £60,000, covering all contributions from you, your employer, and tax relief. If your adjusted income exceeds £260,000, the allowance tapers down to a minimum of £10,000.' },
               { q: 'How much do I need to retire comfortably?', a: "A common rule is to multiply your desired annual retirement income by 25 (the 4% rule). To spend £30,000/year in the UK, you'd need a pot of £750,000. The UK State Pension (£11,973/yr in 2026) reduces how much you need to save." },
               { q: 'When can I access my 401(k) or pension?', a: 'In the US, you can access 401(k) funds without penalty from age 59½. In the UK, the minimum pension access age is currently 55, rising to 57 in April 2028.' },

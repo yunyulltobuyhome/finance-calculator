@@ -51,7 +51,7 @@ export default function RedundancyCalc() {
           Estimate your statutory redundancy entitlement based on age, service length, and weekly pay.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ Rates updated April 2026 — GB cap £751/wk | NI cap £749/wk
+          ✓ Rates updated April 2026, GB cap £751/wk | NI cap £749/wk
         </p>
       </div>
 
@@ -182,7 +182,7 @@ export default function RedundancyCalc() {
 
           {/* Info box */}
           <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 text-xs text-blue-700 space-y-1">
-            <p className="font-bold">ℹ️ Key Facts — UK Statutory Redundancy 2026</p>
+            <p className="font-bold">ℹ️ Key Facts, UK Statutory Redundancy 2026</p>
             <p>• Minimum 2 years' continuous service required to qualify</p>
             <p>• Maximum 20 years of service used in the calculation</p>
             <p>• Weekly pay capped at £{region === 'ni' ? '749 (Northern Ireland)' : '751 (England, Scotland & Wales)'}</p>
@@ -251,13 +251,13 @@ export default function RedundancyCalc() {
             The age bands are what make it non-obvious. Each full year of service earns half a week's pay for
             years worked under 22, one week's pay for years worked between 22 and 40, and one and a half weeks'
             pay for years worked at 41 or over. Because the entitlement is assessed year by year, someone whose
-            employment spans a birthday accrues at different rates within the same job — which is why a simple
+            employment spans a birthday accrues at different rates within the same job, which is why a simple
             "years × weeks" estimate is usually wrong.
           </p>
           <p className="leading-relaxed">
             Two caps then apply. Weekly pay counts only up to £751 in England, Wales and Scotland (£749 in
             Northern Ireland), and only the most recent 20 years of service are counted. Anyone earning well
-            above the cap will find the statutory figure is far below a fifth of their actual salary — the cap,
+            above the cap will find the statutory figure is far below a fifth of their actual salary, the cap,
             not the length of service, is usually the binding constraint.
           </p>
         </div>
@@ -267,7 +267,7 @@ export default function RedundancyCalc() {
           <p className="leading-relaxed mb-3">
             Genuine redundancy payments are tax-free up to £30,000, and statutory redundancy pay is always
             treated as genuine. Above that threshold the excess is taxed as income at your marginal rate, and
-            since a large payment often lands in a single month, PAYE frequently over-deducts at first — that is
+            since a large payment often lands in a single month, PAYE frequently over-deducts at first, that is
             usually reclaimed later rather than lost.
           </p>
           <p className="leading-relaxed mb-3">
@@ -275,12 +275,12 @@ export default function RedundancyCalc() {
             money you were owed anyway. These are taxed in full as normal earnings:
           </p>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed mb-3">
-            <li><strong>Pay in lieu of notice.</strong> Since the PENP rules, notice pay is taxable whether or not your contract provides for it.</li>
-            <li><strong>Accrued holiday pay.</strong> Untaken leave is paid out as ordinary earnings and taxed normally.</li>
+            <li>Pay in lieu of notice: Since the PENP rules, notice pay is taxable whether or not your contract provides for it.</li>
+            <li>Accrued holiday pay: Untaken leave is paid out as ordinary earnings and taxed normally.</li>
             <li><strong>Outstanding salary and bonuses</strong> up to your leaving date.</li>
           </ul>
           <p className="leading-relaxed">
-            National Insurance is not charged on the redundancy element at all, even above £30,000 — only income
+            National Insurance is not charged on the redundancy element at all, even above £30,000, only income
             tax applies to the excess. One planning point worth knowing: redirecting part of a large payment into
             a pension can keep taxable income below a threshold such as £100,000, where the personal allowance
             begins to taper.
@@ -291,7 +291,7 @@ export default function RedundancyCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-2">Statutory Is a Floor, Not the Offer</h2>
           <p className="leading-relaxed mb-3">
             The figure this calculator produces is the legal minimum. Many employers pay enhanced redundancy —
-            through a contractual scheme, a collective agreement, or simply as part of a settlement — and those
+            through a contractual scheme, a collective agreement, or simply as part of a settlement, and those
             terms can be considerably more generous, sometimes a month's pay per year of service with no weekly
             cap. Always check your contract and staff handbook before assuming the statutory number is the offer.
           </p>
@@ -310,15 +310,15 @@ export default function RedundancyCalc() {
             {[
               {
                 q: 'Am I eligible for statutory redundancy pay?',
-                a: 'To be eligible, you generally need to be an employee (not self-employed or a worker), have at least 2 years of continuous service with your employer, and have been made redundant — meaning your role no longer exists. Some categories of worker may not qualify. Verify your eligibility at gov.uk or with ACAS.',
+                a: 'To be eligible, you generally need to be an employee (not self-employed or a worker), have at least 2 years of continuous service with your employer, and have been made redundant, meaning your role no longer exists. Some categories of worker may not qualify. Verify your eligibility at gov.uk or with ACAS.',
               },
               {
                 q: 'Is redundancy pay taxable?',
-                a: 'The first £30,000 of a genuine redundancy payment is generally tax-free. Amounts above £30,000 are taxed as income at your marginal rate. However, notice pay, holiday pay, and bonuses within a redundancy package are taxed as normal earnings. Your specific tax position may vary — an accountant or HMRC can advise on your situation.',
+                a: 'The first £30,000 of a genuine redundancy payment is generally tax-free. Amounts above £30,000 are taxed as income at your marginal rate. However, notice pay, holiday pay, and bonuses within a redundancy package are taxed as normal earnings. Your specific tax position may vary, an accountant or HMRC can advise on your situation.',
               },
               {
                 q: 'Can my employer pay more than the statutory amount?',
-                a: 'Yes. Statutory redundancy pay is the legal minimum. Many employers offer enhanced or contractual redundancy pay, which may be specified in your employment contract or staff handbook. This calculator shows the statutory minimum only — check your contract for any enhanced entitlement.',
+                a: 'Yes. Statutory redundancy pay is the legal minimum. Many employers offer enhanced or contractual redundancy pay, which may be specified in your employment contract or staff handbook. This calculator shows the statutory minimum only: check your contract for any enhanced entitlement.',
               },
               {
                 q: 'What if I think my redundancy was unfair?',
@@ -336,9 +336,9 @@ export default function RedundancyCalc() {
         <div className="bg-gray-50 rounded-xl p-4 text-xs text-gray-500 space-y-1">
           <p className="font-semibold text-gray-600">Official Sources</p>
           <a href="https://www.gov.uk/calculate-your-redundancy-pay" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ GOV.UK — Calculate your statutory redundancy pay</a>
+            className="block text-indigo-500 hover:underline">↗ GOV.UK, Calculate your statutory redundancy pay</a>
           <a href="https://www.acas.org.uk/redundancy-pay" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ ACAS — Redundancy pay guidance</a>
+            className="block text-indigo-500 hover:underline">↗ ACAS, Redundancy pay guidance</a>
         </div>
       </div>
     </div>

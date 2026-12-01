@@ -13,19 +13,19 @@ export const GUIDES = [
     slug: 'how-is-stamp-duty-calculated-uk',
     title: 'How Is Stamp Duty Calculated in the UK? 2026 | JoinCalc',
     h1: 'How Is Stamp Duty Calculated in the UK?',
-    description: 'A plain-English 2026 guide to how UK Stamp Duty Land Tax (SDLT) is worked out — the bands, first-time buyer relief, the second-home surcharge, and worked examples.',
+    description: 'A plain-English 2026 guide to how UK Stamp Duty Land Tax (SDLT) is worked out, the bands, first-time buyer relief, the second-home surcharge, and worked examples.',
     keywords: 'how is stamp duty calculated, stamp duty bands 2026, sdlt calculation, first time buyer stamp duty, second home stamp duty surcharge',
     updated: 'June 2026',
     source: "HMRC",
     readMins: 6,
     tool: { path: '/stamp-duty', label: 'Stamp Duty Calculator', cta: 'Calculate your exact stamp duty in seconds' },
-    intro: 'Stamp Duty Land Tax (SDLT) is the tax you pay when you buy a home or land in England or Northern Ireland above a certain price. It catches a lot of buyers by surprise because it is not a single flat percentage — it is charged in slices, like income tax. This guide explains exactly how it is calculated for the 2026 rates, with worked examples for first-time buyers, home movers and people buying an additional property.',
+    intro: 'Stamp Duty Land Tax (SDLT) is the tax you pay when you buy a home or land in England or Northern Ireland above a certain price. It catches a lot of buyers by surprise because it is not a single flat percentage, it is charged in slices, like income tax. This guide explains exactly how it is calculated for the 2026 rates, with worked examples for first-time buyers, home movers and people buying an additional property.',
     sections: [
       {
         h2: 'Stamp duty is charged in bands, not all at once',
         body: [
           'The single most important thing to understand is that SDLT is "progressive". You do not pay one rate on the whole purchase price. Instead, each slice of the price falls into a band, and you pay that band\'s rate only on the portion of the price inside it.',
-          'So if you buy a £300,000 home as a standard buyer, you pay 0% on the first £125,000, 2% on the next £125,000, and 5% only on the final £50,000 — not 5% on the whole £300,000. This is why a quick "price × rate" sum almost always overstates the bill.',
+          'So if you buy a £300,000 home as a standard buyer, you pay 0% on the first £125,000, 2% on the next £125,000, and 5% only on the final £50,000, not 5% on the whole £300,000. This is why a quick "price × rate" sum almost always overstates the bill.',
         ],
       },
       {
@@ -56,7 +56,7 @@ export const GUIDES = [
         h2: 'First-time buyer relief',
         body: [
           'First-time buyers pay no stamp duty on the first £300,000 and 5% on the portion between £300,000 and £500,000. If the property costs more than £500,000 you get no first-time buyer relief at all and pay the standard rates.',
-          'For example, a first-time buyer purchasing at £400,000 pays 0% on the first £300,000 and 5% on the remaining £100,000 — a total of £5,000.',
+          'For example, a first-time buyer purchasing at £400,000 pays 0% on the first £300,000 and 5% on the remaining £100,000, a total of £5,000.',
         ],
       },
       {
@@ -86,13 +86,13 @@ export const GUIDES = [
     source: "HMRC",
     readMins: 7,
     tool: { path: '/capital-gains', label: 'Capital Gains Tax Calculator', cta: 'Estimate your CGT bill for shares, property or crypto' },
-    intro: 'Capital Gains Tax (CGT) is the tax on the profit when you sell something that has gone up in value — shares, a second property, crypto, or a business. You are taxed on the gain, not the full sale price, and only after your tax-free allowance. This guide explains how the 2026 rates work and how your other income decides whether you pay the lower or higher rate.',
+    intro: 'Capital Gains Tax (CGT) is the tax on the profit when you sell something that has gone up in value, shares, a second property, crypto, or a business. You are taxed on the gain, not the full sale price, and only after your tax-free allowance. This guide explains how the 2026 rates work and how your other income decides whether you pay the lower or higher rate.',
     sections: [
       {
         h2: 'You are taxed on the gain, after an allowance',
         body: [
           'Your gain is the sale price minus what you paid, minus allowable costs such as buying and selling fees or qualifying improvement work. From that you subtract the annual exempt amount (AEA), which is £3,000 for 2026. Only what is left is taxable.',
-          'If your total gains for the year are below £3,000, you have no CGT to pay — though you may still need to report larger disposals to HMRC.',
+          'If your total gains for the year are below £3,000, you have no CGT to pay, though you may still need to report larger disposals to HMRC.',
         ],
       },
       {
@@ -159,7 +159,7 @@ export const GUIDES = [
         h2: 'National Insurance is banded, like income tax',
         body: [
           'You pay nothing on earnings below the primary threshold of £12,570 a year. Between £12,570 and the upper earnings limit of £50,270 you pay the main rate of 8%. On anything above £50,270 you pay 2%.',
-          'Like income tax, this is sliced: a higher earner pays 8% on the middle band and only 2% on the part above £50,270 — not 8% on everything.',
+          'Like income tax, this is sliced: a higher earner pays 8% on the middle band and only 2% on the part above £50,270, not 8% on everything.',
         ],
       },
       {
@@ -196,7 +196,7 @@ export const GUIDES = [
       },
     ],
     faq: [
-      { q: 'How much National Insurance do I pay on £30,000?', a: 'On a £30,000 salary you pay 8% on earnings between £12,570 and £30,000 — about £1,394 a year, or roughly £116 a month, for 2026/27.' },
+      { q: 'How much National Insurance do I pay on £30,000?', a: 'On a £30,000 salary you pay 8% on earnings between £12,570 and £30,000, about £1,394 a year, or roughly £116 a month, for 2026/27.' },
       { q: 'At what salary do you start paying National Insurance?', a: 'You start paying employee National Insurance once your earnings exceed the primary threshold of £12,570 a year (calculated per pay period in practice).' },
       { q: 'Do I pay National Insurance after State Pension age?', a: 'Generally no. Employees stop paying Class 1 NI once they reach State Pension age, even if they keep working, though their employer may still pay employer NI.' },
       { q: 'Does National Insurance count towards my pension?', a: 'Yes. Your NI record determines your entitlement to the State Pension. You typically need around 35 qualifying years for the full new State Pension and at least 10 to get any.' },
@@ -214,12 +214,12 @@ export const GUIDES = [
     source: "GOV.UK",
     readMins: 6,
     tool: { path: '/redundancy', label: 'Redundancy Pay Calculator', cta: 'Work out your statutory redundancy entitlement' },
-    intro: 'If you are made redundant after at least two years with an employer, you are usually entitled to statutory redundancy pay. The amount depends on your age, your length of service and your weekly pay — within set caps. This guide explains the 2026 formula and how the payment is taxed.',
+    intro: 'If you are made redundant after at least two years with an employer, you are usually entitled to statutory redundancy pay. The amount depends on your age, your length of service and your weekly pay: within set caps. This guide explains the 2026 formula and how the payment is taxed.',
     sections: [
       {
         h2: 'Who qualifies for statutory redundancy pay',
         body: [
-          'You generally qualify if you are an employee with at least two years\' continuous service and you are being genuinely made redundant — that is, your role is no longer needed. Agency workers, the genuinely self-employed and some other groups are treated differently.',
+          'You generally qualify if you are an employee with at least two years\' continuous service and you are being genuinely made redundant, that is, your role is no longer needed. Agency workers, the genuinely self-employed and some other groups are treated differently.',
         ],
       },
       {
@@ -238,7 +238,7 @@ export const GUIDES = [
       {
         h2: 'The weekly pay cap',
         body: [
-          'Your weekly pay is capped for the statutory calculation. For 2026 the cap is £751 a week in England, Wales and Scotland (£749 in Northern Ireland). If you earn more than the cap, the calculation still only uses the capped figure — although your employer may pay more under a contractual or enhanced scheme.',
+          'Your weekly pay is capped for the statutory calculation. For 2026 the cap is £751 a week in England, Wales and Scotland (£749 in Northern Ireland). If you earn more than the cap, the calculation still only uses the capped figure, although your employer may pay more under a contractual or enhanced scheme.',
         ],
       },
       {
@@ -260,7 +260,7 @@ export const GUIDES = [
     faq: [
       { q: 'How many years do I need to get redundancy pay?', a: 'You normally need at least two years of continuous employment with the same employer to qualify for statutory redundancy pay.' },
       { q: 'Is redundancy pay taxed in the UK?', a: 'Genuine redundancy payments are tax-free up to £30,000. Any amount above £30,000 is subject to income tax, and items like pay in lieu of notice are taxed separately.' },
-      { q: 'What is the maximum statutory redundancy pay?', a: 'With the 2026 cap of £751 a week, 20 years of service and the 1.5-week rate, statutory redundancy is capped at around £22,530 — though enhanced employer schemes can pay more.' },
+      { q: 'What is the maximum statutory redundancy pay?', a: 'With the 2026 cap of £751 a week, 20 years of service and the 1.5-week rate, statutory redundancy is capped at around £22,530, though enhanced employer schemes can pay more.' },
       { q: 'Does my employer have to pay enhanced redundancy?', a: 'No. Enhanced redundancy is only required if it is in your contract or an agreed policy. Otherwise the statutory minimum applies.' },
     ],
     related: ['how-is-national-insurance-calculated-uk', 'how-much-capital-gains-tax-uk'],
@@ -270,7 +270,7 @@ export const GUIDES = [
     slug: 'how-to-calculate-take-home-pay-uk',
     title: 'How to Calculate Your Take-Home Pay (UK 2026/27) | JoinCalc',
     h1: 'How to Calculate Your Take-Home Pay in the UK',
-    description: 'Work out your UK take-home pay for 2026/27 — income tax bands, the £12,570 personal allowance, National Insurance, and what actually lands in your bank account.',
+    description: 'Work out your UK take-home pay for 2026/27, income tax bands, the £12,570 personal allowance, National Insurance, and what actually lands in your bank account.',
     keywords: 'how to calculate take home pay, take home pay calculator uk, net salary uk 2026, after tax salary uk, what is my take home pay',
     updated: 'June 2026',
     source: "HMRC",
@@ -310,7 +310,7 @@ export const GUIDES = [
       },
     ],
     faq: [
-      { q: 'How much is £30,000 after tax in the UK?', a: 'A £30,000 salary gives roughly £24,900 take-home for 2026/27 after income tax (about £3,486) and National Insurance (about £1,394) — around £2,075 a month.' },
+      { q: 'How much is £30,000 after tax in the UK?', a: 'A £30,000 salary gives roughly £24,900 take-home for 2026/27 after income tax (about £3,486) and National Insurance (about £1,394), around £2,075 a month.' },
       { q: 'Does take-home pay include pension contributions?', a: 'If you contribute to a workplace pension, that comes out before you get your take-home pay, so it reduces your net figure but builds your retirement pot. This guide assumes no pension contribution.' },
       { q: 'Why is my take-home pay lower than expected?', a: 'Common reasons include pension contributions, student loan repayments, a non-standard tax code, or benefits in kind being taxed through your code.' },
     ],
@@ -319,7 +319,7 @@ export const GUIDES = [
 
   {
     slug: 'uk-vat-rates-explained',
-    title: 'UK VAT Rates 2026 — Standard, Reduced & Zero | JoinCalc',
+    title: 'UK VAT Rates 2026: Standard, Reduced & Zero | JoinCalc',
     h1: 'UK VAT Rates Explained',
     description: 'A simple guide to UK VAT in 2026: the 20% standard, 5% reduced and 0% zero rates, what each applies to, the £90,000 registration threshold, and how to add or remove VAT.',
     keywords: 'uk vat rate, what is the vat rate, vat rates explained, how to work out vat, vat registration threshold 2026',
@@ -348,11 +348,11 @@ export const GUIDES = [
       },
       {
         h2: 'How to remove VAT',
-        body: ['To find the VAT inside a gross (VAT-inclusive) price, divide by 1.20 — not subtract 20%. £120 gross ÷ 1.2 = £100 net, so the VAT is £20. Subtracting 20% would wrongly give £96.'],
+        body: ['To find the VAT inside a gross (VAT-inclusive) price, divide by 1.20, not subtract 20%. £120 gross ÷ 1.2 = £100 net, so the VAT is £20. Subtracting 20% would wrongly give £96.'],
       },
       {
         h2: 'When does a business have to register?',
-        body: ['A business must register for VAT once its VAT-taxable turnover passes the registration threshold — £90,000 as of 2024, the latest confirmed figure. Below that, registration is optional but can let a business reclaim VAT on its purchases.'],
+        body: ['A business must register for VAT once its VAT-taxable turnover passes the registration threshold, £90,000 as of 2024, the latest confirmed figure. Below that, registration is optional but can let a business reclaim VAT on its purchases.'],
       },
     ],
     faq: [
@@ -377,7 +377,7 @@ export const GUIDES = [
     sections: [
       {
         h2: 'Simple vs compound interest',
-        body: ['Simple interest is paid only on your original principal. Compound interest is paid on the principal plus all previously earned interest, so each year you earn a little more than the last. On £10,000 at 8% for 30 years, compounding turns it into about £100,000 — far more than simple interest would.'],
+        body: ['Simple interest is paid only on your original principal. Compound interest is paid on the principal plus all previously earned interest, so each year you earn a little more than the last. On £10,000 at 8% for 30 years, compounding turns it into about £100,000, far more than simple interest would.'],
       },
       {
         h2: 'The Rule of 72',
@@ -388,7 +388,7 @@ export const GUIDES = [
         list: [
           'Investing £200/month from age 25 to 65 at 7% grows to roughly £525,000.',
           'Waiting until 35 to start the same £200/month leaves you with about £245,000.',
-          'Ten extra years roughly doubles the result — time is the biggest lever.',
+          'Ten extra years roughly doubles the result, time is the biggest lever.',
         ],
       },
       {
@@ -406,7 +406,7 @@ export const GUIDES = [
 
   {
     slug: 'student-loan-repayments-explained',
-    title: 'UK Student Loan Repayments — Plans 1, 2, 4, 5 & PG | JoinCalc',
+    title: 'UK Student Loan Repayments: Plans 1, 2, 4, 5 & PG | JoinCalc',
     h1: 'UK Student Loan Repayments Explained',
     description: 'How UK student loan repayments work in 2026: the repayment thresholds for Plan 1, 2, 4, 5 and Postgraduate loans, the 9% rate, and when loans are written off.',
     keywords: 'student loan repayment uk, plan 2 student loan threshold, when do i repay student loan, student loan plan 5, postgraduate loan repayment',
@@ -414,7 +414,7 @@ export const GUIDES = [
     source: "GOV.UK",
     readMins: 6,
     tool: { path: '/student-loan', label: 'Student Loan Repayment Calculator', cta: 'Estimate your monthly student loan repayment' },
-    intro: 'UK student loan repayments are income-contingent: you only repay once you earn above your plan\'s threshold, and the amount is a percentage of income above it — not the size of your debt. This guide explains the thresholds for each plan and how repayments and write-off work.',
+    intro: 'UK student loan repayments are income-contingent: you only repay once you earn above your plan\'s threshold, and the amount is a percentage of income above it, not the size of your debt. This guide explains the thresholds for each plan and how repayments and write-off work.',
     sections: [
       {
         h2: 'You repay a percentage of income above a threshold',
@@ -444,11 +444,11 @@ export const GUIDES = [
       },
       {
         h2: 'When is the loan written off?',
-        body: ['Any remaining balance is written off after a set period — for example 30 years after you become eligible to repay on Plan 2, and 40 years on Plan 5. Many borrowers never repay the full amount, so it often behaves more like a graduate contribution than a typical loan.'],
+        body: ['Any remaining balance is written off after a set period, for example 30 years after you become eligible to repay on Plan 2, and 40 years on Plan 5. Many borrowers never repay the full amount, so it often behaves more like a graduate contribution than a typical loan.'],
       },
     ],
     faq: [
-      { q: 'How much do I repay on a £35,000 salary?', a: 'On Plan 2, you repay 9% of income above £29,385 — about £505 a year (£42 a month) at a £35,000 salary. Other plans use different thresholds.' },
+      { q: 'How much do I repay on a £35,000 salary?', a: 'On Plan 2, you repay 9% of income above £29,385, about £505 a year (£42 a month) at a £35,000 salary. Other plans use different thresholds.' },
       { q: 'Do student loan repayments stop automatically?', a: 'Repayments stop when your income drops below the threshold and when the loan is repaid or written off. They are collected through PAYE, so they adjust automatically with your pay.' },
       { q: 'Does my student loan affect my credit score?', a: 'No. UK student loans do not appear on your credit file and do not directly affect your credit score, though lenders may consider the repayment in affordability checks.' },
     ],
@@ -514,7 +514,7 @@ export const GUIDES = [
       },
       {
         h2: 'The 4% rule',
-        body: ['The 4% rule suggests that withdrawing about 4% of your pot in the first year of retirement, then adjusting for inflation, has historically had a high chance of lasting 30+ years. It is a guide, not a guarantee — some choose a more cautious 3–3.5%.'],
+        body: ['The 4% rule suggests that withdrawing about 4% of your pot in the first year of retirement, then adjusting for inflation, has historically had a high chance of lasting 30+ years. It is a guide, not a guarantee, some choose a more cautious 3–3.5%.'],
       },
       {
         h2: 'Worked example',
@@ -527,16 +527,16 @@ export const GUIDES = [
       {
         h2: 'Variations of FIRE',
         list: [
-          'Lean FIRE — a smaller pot funding a frugal lifestyle.',
-          'Fat FIRE — a larger pot for a more comfortable lifestyle.',
-          'Coast FIRE — investing enough early that growth alone reaches your number by retirement age.',
+          'Lean FIRE, a smaller pot funding a frugal lifestyle.',
+          'Fat FIRE, a larger pot for a more comfortable lifestyle.',
+          'Coast FIRE, investing enough early that growth alone reaches your number by retirement age.',
         ],
       },
     ],
     faq: [
       { q: 'How do I calculate my FIRE number?', a: 'Multiply your expected annual spending in retirement by 25 (the inverse of the 4% rule). For £30,000 a year that is £750,000.' },
       { q: 'Is the 4% rule safe?', a: 'It has historically worked for 30-year retirements in most scenarios, but it is not guaranteed. Longer retirements or poor early returns may call for a lower withdrawal rate such as 3–3.5%.' },
-      { q: 'Does my pension count towards FIRE?', a: 'Yes. Pensions, ISAs and other investments all count toward your FIRE number, though access ages differ — private pensions are usually locked until your late 50s.' },
+      { q: 'Does my pension count towards FIRE?', a: 'Yes. Pensions, ISAs and other investments all count toward your FIRE number, though access ages differ, private pensions are usually locked until your late 50s.' },
     ],
     related: ['how-compound-interest-works', 'how-to-calculate-take-home-pay-uk'],
   },
@@ -590,13 +590,13 @@ export const GUIDES = [
     slug: 'avalanche-vs-snowball-debt-payoff',
     title: 'Avalanche vs Snowball: The Best Way to Pay Off Debt | JoinCalc',
     h1: 'Avalanche vs Snowball: Which Debt Payoff Method Wins?',
-    description: 'Compare the debt avalanche and debt snowball methods — how each works, which saves the most money, which keeps you motivated, and how to choose.',
+    description: 'Compare the debt avalanche and debt snowball methods, how each works, which saves the most money, which keeps you motivated, and how to choose.',
     keywords: 'debt avalanche vs snowball, debt snowball method, debt avalanche method, best way to pay off debt, debt payoff strategy',
     updated: 'June 2026',
     source: "standard amortization formula",
     readMins: 6,
     tool: { path: '/credit-card-payoff', label: 'Credit Card Payoff Calculator', cta: 'Model your own payoff plan' },
-    intro: 'The two most popular debt payoff strategies are the avalanche and the snowball. Both have you pay the minimum on every debt and throw extra money at one target debt — they just disagree on which debt to attack first. Here is how they compare.',
+    intro: 'The two most popular debt payoff strategies are the avalanche and the snowball. Both have you pay the minimum on every debt and throw extra money at one target debt, they just disagree on which debt to attack first. Here is how they compare.',
     sections: [
       {
         h2: 'The avalanche method (lowest cost)',
@@ -616,13 +616,13 @@ export const GUIDES = [
       },
       {
         h2: 'A worked comparison',
-        body: ['For most people with a few cards, the difference in total interest between the two methods is modest — often a few hundred dollars — while the difference in completion rate can be huge. That is why many advisers suggest the snowball for anyone who has struggled to stay on track.'],
+        body: ['For most people with a few cards, the difference in total interest between the two methods is modest, often a few hundred dollars, while the difference in completion rate can be huge. That is why many advisers suggest the snowball for anyone who has struggled to stay on track.'],
       },
     ],
     faq: [
       { q: 'Does the avalanche or snowball save more money?', a: 'The avalanche method saves more interest because it tackles the highest-rate debt first. The snowball usually costs a little more but can be easier to stick with.' },
       { q: 'Can I combine the two methods?', a: 'Yes. Some people clear one tiny balance first for a quick win (snowball), then switch to attacking the highest rate (avalanche) for the rest.' },
-      { q: 'Do these methods work for any debt?', a: 'Yes — credit cards, personal loans, car loans and more. List every debt, pay minimums on all, and direct your extra payment at the chosen target.' },
+      { q: 'Do these methods work for any debt?', a: 'Yes, credit cards, personal loans, car loans and more. List every debt, pay minimums on all, and direct your extra payment at the chosen target.' },
     ],
     related: ['how-to-pay-off-credit-card-debt-fast', 'how-compound-interest-works'],
   },
@@ -631,7 +631,7 @@ export const GUIDES = [
     slug: 'how-much-car-can-i-afford',
     title: 'How Much Car Can I Afford? (2026 Guide) | JoinCalc',
     h1: 'How Much Car Can I Afford?',
-    description: 'How to work out a car budget you can actually afford in 2026 — the 20/4/10 rule, total cost of ownership, down payments, and loan term traps.',
+    description: 'How to work out a car budget you can actually afford in 2026, the 20/4/10 rule, total cost of ownership, down payments, and loan term traps.',
     keywords: 'how much car can i afford, car affordability, 20/4/10 rule, car budget, auto loan affordability',
     updated: 'June 2026',
     source: "standard lender affordability rules",
@@ -661,9 +661,9 @@ export const GUIDES = [
       },
     ],
     faq: [
-      { q: 'What car payment can I afford on $60,000 a year?', a: 'Using the 10% guideline, total car costs (payment plus insurance) of around $500 a month is a reasonable ceiling on a $60,000 salary — so a loan payment of roughly $350–$400 a month.' },
+      { q: 'What car payment can I afford on $60,000 a year?', a: 'Using the 10% guideline, total car costs (payment plus insurance) of around $500 a month is a reasonable ceiling on a $60,000 salary, so a loan payment of roughly $350–$400 a month.' },
       { q: 'How much should I spend on a car?', a: 'A common rule is to keep the total price under about half your annual income, with the loan kept short and the running costs comfortably within your monthly budget.' },
-      { q: 'Is it better to buy new or used?', a: 'Used cars avoid the steepest depreciation, which happens in the first few years, so they often offer better value — but newer cars may have lower maintenance costs and better finance rates.' },
+      { q: 'Is it better to buy new or used?', a: 'Used cars avoid the steepest depreciation, which happens in the first few years, so they often offer better value, but newer cars may have lower maintenance costs and better finance rates.' },
     ],
     related: ['how-much-can-i-borrow-for-a-mortgage', 'how-to-pay-off-credit-card-debt-fast'],
   },
@@ -682,7 +682,7 @@ export const GUIDES = [
     sections: [
       {
         h2: 'The break-even rule',
-        body: ['Refinancing has closing costs of roughly 2–5% of the loan. Divide those costs by your monthly saving to get the break-even point — the number of months until you come out ahead. If closing costs are $4,000 and you save $400 a month, you break even in 10 months. If you plan to keep the home past that, refinancing makes sense.'],
+        body: ['Refinancing has closing costs of roughly 2–5% of the loan. Divide those costs by your monthly saving to get the break-even point, the number of months until you come out ahead. If closing costs are $4,000 and you save $400 a month, you break even in 10 months. If you plan to keep the home past that, refinancing makes sense.'],
       },
       {
         h2: 'How big a rate drop do you need?',
@@ -723,33 +723,33 @@ export const GUIDES = [
     slug: 'do-i-pay-tax-on-a-bonus-uk',
     title: 'Do I Pay Tax on a Bonus in the UK? (2026) | JoinCalc',
     h1: 'Do I Pay Tax on a Bonus in the UK?',
-    description: 'Yes — bonuses are taxed exactly like salary in the UK. See how much tax and National Insurance comes off a bonus in 2026/27, with a worked example.',
+    description: 'Yes, bonuses are taxed exactly like salary in the UK. See how much tax and National Insurance comes off a bonus in 2026/27, with a worked example.',
     keywords: 'do i pay tax on a bonus uk, is bonus taxed the same as salary, bonus tax calculator uk, how much tax on bonus 2026',
     updated: 'July 2026',
     source: "HMRC",
     readMins: 4,
     tool: { path: '/salary', label: 'Salary Take-Home Calculator', cta: 'See exactly how much of your bonus you keep' },
-    intro: 'Yes — in the UK, a bonus is not taxed differently from your normal salary. HMRC treats it as extra earnings in the pay period you receive it, so it is taxed through PAYE at your normal Income Tax and National Insurance rates. The confusion usually comes from the size of the deduction, which can look higher than expected.',
+    intro: 'Yes, in the UK, a bonus is not taxed differently from your normal salary. HMRC treats it as extra earnings in the pay period you receive it, so it is taxed through PAYE at your normal Income Tax and National Insurance rates. The confusion usually comes from the size of the deduction, which can look higher than expected.',
     sections: [
       {
         h2: 'Why a bonus can feel "extra taxed"',
-        body: ['A £5,000 bonus paid on top of your normal monthly salary can push that single month\'s pay into a higher tax band, so PAYE deducts more that month than your usual payslip. Over the full tax year this evens out — you are not charged a special "bonus tax rate", it is just your normal marginal rate applied to a bigger paycheque that month.'],
+        body: ['A £5,000 bonus paid on top of your normal monthly salary can push that single month\'s pay into a higher tax band, so PAYE deducts more that month than your usual payslip. Over the full tax year this evens out, you are not charged a special "bonus tax rate", it is just your normal marginal rate applied to a bigger paycheque that month.'],
       },
       {
         h2: 'Worked example: a £5,000 bonus',
-        body: ['If you are a basic-rate taxpayer receiving a £5,000 bonus, it is taxed at 20% Income Tax and 8% National Insurance (assuming you are within the main NI band) — about £1,400 in deductions, leaving roughly £3,600. If the bonus pushes part of your income above £50,270, that portion is taxed at 40% instead, so a large bonus can be taxed at more than one rate across its own value.'],
+        body: ['If you are a basic-rate taxpayer receiving a £5,000 bonus, it is taxed at 20% Income Tax and 8% National Insurance (assuming you are within the main NI band), about £1,400 in deductions, leaving roughly £3,600. If the bonus pushes part of your income above £50,270, that portion is taxed at 40% instead, so a large bonus can be taxed at more than one rate across its own value.'],
       },
       {
         h2: 'What else can reduce the tax on a bonus',
         list: [
           'Paying some or all of the bonus into your pension via salary sacrifice avoids Income Tax and NI on that portion entirely.',
-          'If the bonus tips you over £100,000, you start losing your personal allowance, creating an effective rate near 60% on that slice — pension contributions are the main way to avoid this.',
-          'A bonus does not get a separate "bonus tax code" — any PAYE overpayment from a one-off large month is usually refunded automatically later in the tax year.',
+          'If the bonus tips you over £100,000, you start losing your personal allowance, creating an effective rate near 60% on that slice, pension contributions are the main way to avoid this.',
+          'A bonus does not get a separate "bonus tax code", any PAYE overpayment from a one-off large month is usually refunded automatically later in the tax year.',
         ],
       },
     ],
     faq: [
-      { q: 'Is a bonus taxed at a higher rate than salary?', a: 'No special bonus rate exists — it uses your normal Income Tax and NI bands. It can look like a higher rate because the bonus temporarily raises that month\'s income into a higher band, but this balances out across the tax year.' },
+      { q: 'Is a bonus taxed at a higher rate than salary?', a: 'No special bonus rate exists, it uses your normal Income Tax and NI bands. It can look like a higher rate because the bonus temporarily raises that month\'s income into a higher band, but this balances out across the tax year.' },
       { q: 'Can I avoid tax on a bonus?', a: 'Not entirely, but sacrificing some or all of it into a pension avoids Income Tax and NI on that portion, since pension contributions come out before tax.' },
       { q: 'Does a bonus count towards my student loan repayment?', a: 'Yes. A bonus is added to your income for that pay period, so if it pushes you above your student loan threshold, you repay 9% (or 6% for postgraduate loans) on the amount above it.' },
     ],
@@ -760,26 +760,26 @@ export const GUIDES = [
     slug: 'do-i-pay-national-insurance-on-my-pension',
     title: 'Do I Pay National Insurance on My Pension? | JoinCalc',
     h1: 'Do I Pay National Insurance on My Pension?',
-    description: 'No — pension income is not subject to National Insurance in the UK, though it is still taxed. See exactly what is and isn\'t deducted from your pension.',
+    description: 'No, pension income is not subject to National Insurance in the UK, though it is still taxed. See exactly what is and isn\'t deducted from your pension.',
     keywords: 'do i pay national insurance on my pension, is pension income taxed, ni on pension uk, tax on private pension 2026',
     updated: 'July 2026',
     source: "HMRC",
     readMins: 4,
     tool: { path: '/retirement', label: '401k & Pension Calculator', cta: 'Project your pension pot and income' },
-    intro: 'No. Once you start drawing your pension — whether it\'s the State Pension, a workplace pension or a private pension — you do not pay National Insurance on that income, regardless of your age. This is one of the few genuine tax advantages of retirement income over employment income.',
+    intro: 'No. Once you start drawing your pension, whether it\'s the State Pension, a workplace pension or a private pension, you do not pay National Insurance on that income, regardless of your age. This is one of the few genuine tax advantages of retirement income over employment income.',
     sections: [
       {
         h2: 'Why pension income is NI-free',
-        body: ['National Insurance is charged on earnings from work — employment or self-employment. Pension income is treated as "unearned" for NI purposes, so Class 1 (employee) and Class 4 (self-employed) National Insurance simply do not apply to it, even if you are under State Pension age when you start drawing a private pension.'],
+        body: ['National Insurance is charged on earnings from work, employment or self-employment. Pension income is treated as "unearned" for NI purposes, so Class 1 (employee) and Class 4 (self-employed) National Insurance simply do not apply to it, even if you are under State Pension age when you start drawing a private pension.'],
       },
       {
         h2: 'But Income Tax still applies',
-        body: ['Pension income is not NI-free of all deductions — it is still subject to Income Tax in the normal way, using your personal allowance (£12,570 for 2026/27) and the standard 20%/40%/45% bands. If your total income from the State Pension, a workplace pension and any part-time work exceeds your allowance, you pay tax on the excess.'],
+        body: ['Pension income is not NI-free of all deductions, it is still subject to Income Tax in the normal way, using your personal allowance (£12,570 for 2026/27) and the standard 20%/40%/45% bands. If your total income from the State Pension, a workplace pension and any part-time work exceeds your allowance, you pay tax on the excess.'],
       },
       {
         h2: 'What if I keep working after taking my pension?',
         list: [
-          'Employment income is still subject to NI, even while you are also drawing a pension — the two income types are assessed separately for NI purposes.',
+          'Employment income is still subject to NI, even while you are also drawing a pension, the two income types are assessed separately for NI purposes.',
           'Once you reach State Pension age, you stop paying employee NI on any earnings, whether or not you have also started your pension.',
           'The 25% pension tax-free lump sum, when taken, is not subject to Income Tax or NI.',
         ],
@@ -787,7 +787,7 @@ export const GUIDES = [
     ],
     faq: [
       { q: 'Do I pay NI on the State Pension?', a: 'No. The State Pension is never subject to National Insurance, and by the time you can claim it you have already reached State Pension age, at which point NI stops on any income.' },
-      { q: 'Is a workplace pension taxed when I draw it?', a: 'Yes, for Income Tax — it is added to your taxable income and taxed at your normal rate above the personal allowance. It is just exempt from National Insurance.' },
+      { q: 'Is a workplace pension taxed when I draw it?', a: 'Yes, for Income Tax, it is added to your taxable income and taxed at your normal rate above the personal allowance. It is just exempt from National Insurance.' },
       { q: 'Do employer pension contributions count towards NI?', a: 'Employer pension contributions are not subject to NI for either the employer or employee, which is one reason salary sacrifice into a pension is tax-efficient.' },
     ],
     related: ['how-is-national-insurance-calculated-uk', 'how-to-calculate-take-home-pay-uk'],
@@ -797,35 +797,35 @@ export const GUIDES = [
     slug: 'is-redundancy-pay-taxed-if-i-get-a-new-job',
     title: 'Is Redundancy Pay Taxed If I Start a New Job? | JoinCalc',
     h1: 'Is Redundancy Pay Taxed If I Get a New Job Straight Away?',
-    description: 'No — the £30,000 tax-free redundancy allowance applies regardless of whether you start a new job immediately. Here\'s exactly how it works.',
+    description: 'No, the £30,000 tax-free redundancy allowance applies regardless of whether you start a new job immediately. Here\'s exactly how it works.',
     keywords: 'is redundancy pay taxed if i get a new job, redundancy pay new job same year, tax free redundancy allowance, redundancy pay and new employment',
     updated: 'July 2026',
     source: "HMRC & GOV.UK",
     readMins: 4,
     tool: { path: '/redundancy', label: 'Redundancy Pay Calculator', cta: 'Work out your redundancy entitlement' },
-    intro: 'No — finding a new job straight away does not affect the tax treatment of your redundancy pay. The first £30,000 of a genuine redundancy payment is tax-free regardless of what you do next, including starting a new job the very next day.',
+    intro: 'No, finding a new job straight away does not affect the tax treatment of your redundancy pay. The first £30,000 of a genuine redundancy payment is tax-free regardless of what you do next, including starting a new job the very next day.',
     sections: [
       {
         h2: 'The £30,000 exemption is about the payment, not your employment status',
-        body: ['HMRC\'s £30,000 tax-free threshold applies to the redundancy payment itself, based on it being compensation for loss of employment — not on you remaining unemployed afterwards. Whether you are out of work for six months or start a new role on Monday, the same tax-free treatment applies to a genuine redundancy payment.'],
+        body: ['HMRC\'s £30,000 tax-free threshold applies to the redundancy payment itself, based on it being compensation for loss of employment, not on you remaining unemployed afterwards. Whether you are out of work for six months or start a new role on Monday, the same tax-free treatment applies to a genuine redundancy payment.'],
       },
       {
         h2: 'What this does NOT cover',
         list: [
           'Anything above £30,000 is still taxed as income at your normal rate, regardless of your new job status.',
           'Pay in lieu of notice (PILON), unpaid wages and accrued holiday pay are taxed as normal income and are separate from the £30,000 exemption.',
-          'If your new job starts in the same tax year, your redundancy payment and new salary are simply both added to your income for that tax year when working out your overall Income Tax — the redundancy exemption itself does not shrink because of the new job.',
+          'If your new job starts in the same tax year, your redundancy payment and new salary are simply both added to your income for that tax year when working out your overall Income Tax, the redundancy exemption itself does not shrink because of the new job.',
         ],
       },
       {
         h2: 'A common misconception',
-        body: ['Some people believe redundancy pay becomes taxable if you are re-employed quickly, perhaps confusing it with unemployment benefit rules. There is no such rule for redundancy pay — the £30,000 exemption is a fixed feature of a genuine redundancy payment and does not depend on your subsequent employment.'],
+        body: ['Some people believe redundancy pay becomes taxable if you are re-employed quickly, perhaps confusing it with unemployment benefit rules. There is no such rule for redundancy pay, the £30,000 exemption is a fixed feature of a genuine redundancy payment and does not depend on your subsequent employment.'],
       },
     ],
     faq: [
-      { q: 'Do I have to tell HMRC I got a new job after redundancy?', a: 'Your new employer will collect tax through PAYE using your tax code as normal. You do not need to inform HMRC specifically about the redundancy payment — your employer reports it, and the £30,000 exemption is applied automatically by your former employer\'s payroll.' },
+      { q: 'Do I have to tell HMRC I got a new job after redundancy?', a: 'Your new employer will collect tax through PAYE using your tax code as normal. You do not need to inform HMRC specifically about the redundancy payment, your employer reports it, and the £30,000 exemption is applied automatically by your former employer\'s payroll.' },
       { q: 'Does redundancy pay affect my tax code at my new job?', a: 'It can temporarily, if the redundancy payment and new salary land in the same tax month and push your income unusually high, similar to a large bonus. Any overpaid tax is generally corrected automatically over the rest of the tax year.' },
-      { q: 'Is redundancy pay taxed differently if I retire instead of getting a new job?', a: 'No — the tax treatment of the £30,000 exemption is the same whether you retire, take time off, or start a new job immediately. It depends on the nature of the payment, not what you do afterwards.' },
+      { q: 'Is redundancy pay taxed differently if I retire instead of getting a new job?', a: 'No, the tax treatment of the £30,000 exemption is the same whether you retire, take time off, or start a new job immediately. It depends on the nature of the payment, not what you do afterwards.' },
     ],
     related: ['how-much-redundancy-pay-uk', 'how-to-calculate-take-home-pay-uk'],
   },
@@ -840,7 +840,7 @@ export const GUIDES = [
     source: "HMRC",
     readMins: 4,
     tool: { path: '/salary', label: 'Salary Take-Home Calculator', cta: 'See exactly how much tax you pay at your salary' },
-    intro: 'For the 2026/27 tax year, you start paying the 40% higher rate once your taxable income exceeds £50,270 a year. Below that, income above your personal allowance is taxed at the 20% basic rate. Only the portion of income above £50,270 is taxed at 40% — not your whole salary.',
+    intro: 'For the 2026/27 tax year, you start paying the 40% higher rate once your taxable income exceeds £50,270 a year. Below that, income above your personal allowance is taxed at the 20% basic rate. Only the portion of income above £50,270 is taxed at 40%, not your whole salary.',
     sections: [
       {
         h2: 'The exact threshold',
@@ -857,7 +857,7 @@ export const GUIDES = [
       },
       {
         h2: 'Only the excess is taxed at 40%',
-        body: ['Crossing £50,270 does not mean your whole salary is suddenly taxed at 40%. Only the slice of income above that threshold is taxed at the higher rate — the first £50,270 is still taxed at 0% and 20% as before. Someone earning £55,000 pays 40% only on the £4,730 above the threshold.'],
+        body: ['Crossing £50,270 does not mean your whole salary is suddenly taxed at 40%. Only the slice of income above that threshold is taxed at the higher rate, the first £50,270 is still taxed at 0% and 20% as before. Someone earning £55,000 pays 40% only on the £4,730 above the threshold.'],
       },
       {
         h2: 'Things that can push you into the higher rate unexpectedly',
@@ -871,7 +871,7 @@ export const GUIDES = [
     faq: [
       { q: 'Does the 40% threshold change every year?', a: 'The government sets it in the Budget and it has been frozen at £50,270 for several years running (a "fiscal drag" freeze), meaning more people cross it each year purely through pay rises and inflation.' },
       { q: 'Can I avoid paying 40% tax?', a: 'You cannot avoid tax on income you keep, but pension contributions and salary sacrifice reduce your taxable income, which can keep you under the threshold or reduce how much falls into the higher band.' },
-      { q: 'Is the 40% threshold the same in Scotland?', a: 'No. Scotland sets its own income tax bands and rates, which differ from the rest of the UK — check the Scottish rates separately if you pay tax there.' },
+      { q: 'Is the 40% threshold the same in Scotland?', a: 'No. Scotland sets its own income tax bands and rates, which differ from the rest of the UK, check the Scottish rates separately if you pay tax there.' },
     ],
     related: ['how-to-calculate-take-home-pay-uk', 'do-i-pay-tax-on-a-bonus-uk'],
   },
@@ -880,13 +880,13 @@ export const GUIDES = [
     slug: 'do-i-pay-tax-on-dividends-from-my-own-company',
     title: 'Do I Pay Tax on Dividends From My Own Company? | JoinCalc',
     h1: 'Do I Pay Tax on Dividends From My Own Limited Company?',
-    description: 'Yes — dividends from your own limited company are taxed at dividend rates after a £500 allowance, separately from salary. Here\'s how it works for 2026/27.',
+    description: 'Yes, dividends from your own limited company are taxed at dividend rates after a £500 allowance, separately from salary. Here\'s how it works for 2026/27.',
     keywords: 'do i pay tax on dividends from my own company, director dividend tax uk, dividend allowance 2026, limited company dividend tax',
     updated: 'July 2026',
     source: "HMRC",
     readMins: 5,
     tool: { path: '/dividend', label: 'Dividend Income Calculator', cta: 'Estimate your dividend income and tax' },
-    intro: 'Yes — dividends you pay yourself from your own limited company are taxed as personal income, separately from any salary you draw. They use their own tax-free allowance and their own set of rates, which are lower than Income Tax rates on salary — a major reason many director-shareholders pay themselves a mix of a small salary plus dividends.',
+    intro: 'Yes, dividends you pay yourself from your own limited company are taxed as personal income, separately from any salary you draw. They use their own tax-free allowance and their own set of rates, which are lower than Income Tax rates on salary, a major reason many director-shareholders pay themselves a mix of a small salary plus dividends.',
     sections: [
       {
         h2: 'The dividend allowance and rates (2026/27)',
@@ -903,12 +903,12 @@ export const GUIDES = [
       },
       {
         h2: 'Why dividends are separate from your salary',
-        body: ['Your salary is taxed through PAYE with Income Tax and National Insurance. Dividends are paid from the company\'s post-tax profits (the company has already paid Corporation Tax on that profit) and are taxed on you personally at the lower dividend rates, with no National Insurance charged on dividends at all. This is why many director-shareholders draw a small salary — often around the NI threshold — and take the rest of their income as dividends.'],
+        body: ['Your salary is taxed through PAYE with Income Tax and National Insurance. Dividends are paid from the company\'s post-tax profits (the company has already paid Corporation Tax on that profit) and are taxed on you personally at the lower dividend rates, with no National Insurance charged on dividends at all. This is why many director-shareholders draw a small salary, often around the NI threshold, and take the rest of their income as dividends.'],
       },
       {
         h2: 'What to watch for',
         list: [
-          'You can only pay dividends from retained, post-tax profit — not from money the company hasn\'t actually earned.',
+          'You can only pay dividends from retained, post-tax profit, not from money the company hasn\'t actually earned.',
           'The £500 dividend allowance is separate from your £12,570 personal allowance, but dividend income still counts towards which tax band you are in overall.',
           'HMRC expects a dividend voucher and board minutes for each dividend payment as evidence it was properly declared.',
         ],
@@ -926,17 +926,17 @@ export const GUIDES = [
     slug: 'does-a-pay-rise-affect-my-student-loan-repayment',
     title: 'Does a Pay Rise Affect My Student Loan Repayment? | JoinCalc',
     h1: 'Does a Pay Rise Affect My Student Loan Repayment?',
-    description: 'Yes — student loan repayments are 9% of income above your plan\'s threshold, so a pay rise increases your monthly repayment. See exactly how much.',
+    description: 'Yes, student loan repayments are 9% of income above your plan\'s threshold, so a pay rise increases your monthly repayment. See exactly how much.',
     keywords: 'does a pay rise affect my student loan, student loan repayment goes up, pay rise student loan uk, how much more do i repay student loan',
     updated: 'July 2026',
     source: "GOV.UK",
     readMins: 4,
     tool: { path: '/student-loan', label: 'Student Loan Repayment Calculator', cta: 'See your new repayment after a pay rise' },
-    intro: 'Yes — because UK student loan repayments are calculated as 9% of your income above your plan\'s threshold (6% for Postgraduate loans), any pay rise that keeps you above the threshold increases your monthly repayment. The increase is smaller than you might expect, since only the amount above the threshold is used in the calculation.',
+    intro: 'Yes, because UK student loan repayments are calculated as 9% of your income above your plan\'s threshold (6% for Postgraduate loans), any pay rise that keeps you above the threshold increases your monthly repayment. The increase is smaller than you might expect, since only the amount above the threshold is used in the calculation.',
     sections: [
       {
         h2: 'How the increase is calculated',
-        body: ['A pay rise adds to your income, and if you are already above your plan\'s repayment threshold, 9% (or 6% for Postgraduate loans) of the full pay rise goes toward extra repayment. For example, on Plan 2 (threshold £29,385), a £2,000 pay rise for someone already earning £35,000 adds £180 a year (£15 a month) to their repayment — not 9% of your whole new salary.'],
+        body: ['A pay rise adds to your income, and if you are already above your plan\'s repayment threshold, 9% (or 6% for Postgraduate loans) of the full pay rise goes toward extra repayment. For example, on Plan 2 (threshold £29,385), a £2,000 pay rise for someone already earning £35,000 adds £180 a year (£15 a month) to their repayment, not 9% of your whole new salary.'],
       },
       {
         h2: 'Repayment thresholds by plan (2026)',
@@ -954,15 +954,15 @@ export const GUIDES = [
       {
         h2: 'What if the pay rise pushes me above the threshold for the first time?',
         list: [
-          'If you were earning below the threshold and a pay rise takes you above it, you only start repaying on the amount above the threshold — not the whole salary.',
+          'If you were earning below the threshold and a pay rise takes you above it, you only start repaying on the amount above the threshold, not the whole salary.',
           'If you have both a Plan and a Postgraduate loan simultaneously, both repayments (9% and 6%) apply on top of each other above their respective thresholds, which can add up to 15% combined.',
-          'A bonus is treated the same way as a pay rise for that pay period — it can temporarily increase that month\'s repayment.',
+          'A bonus is treated the same way as a pay rise for that pay period, it can temporarily increase that month\'s repayment.',
         ],
       },
     ],
     faq: [
-      { q: 'Will my student loan repayment go up every time I get a raise?', a: 'Only if the raise keeps your income above your plan\'s threshold. If you are already above it, yes — 9% (or 6% for Postgraduate) of the extra income goes to repayment automatically through PAYE.' },
-      { q: 'Can I choose to repay less after a pay rise?', a: 'No — the repayment percentage is fixed by law based on your plan and income; you cannot opt to repay less unless your income actually falls or you have finished repaying the loan.' },
+      { q: 'Will my student loan repayment go up every time I get a raise?', a: 'Only if the raise keeps your income above your plan\'s threshold. If you are already above it, yes, 9% (or 6% for Postgraduate) of the extra income goes to repayment automatically through PAYE.' },
+      { q: 'Can I choose to repay less after a pay rise?', a: 'No, the repayment percentage is fixed by law based on your plan and income; you cannot opt to repay less unless your income actually falls or you have finished repaying the loan.' },
       { q: 'Does overpaying my student loan voluntarily reduce future repayments?', a: 'Voluntary overpayments reduce your outstanding balance and can shorten how long you repay, but they do not change the 9%/6% rate applied to your income each month unless your balance is fully cleared.' },
     ],
     related: ['student-loan-repayments-explained', 'how-to-calculate-take-home-pay-uk'],

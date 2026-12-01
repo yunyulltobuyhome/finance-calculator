@@ -4,7 +4,7 @@ export default function Privacy() {
   return (
     <div className="max-w-2xl mx-auto px-4 py-8">
       <Helmet>
-        <title>Privacy Policy — JoinCalc</title>
+        <title>Privacy Policy: JoinCalc</title>
         <meta name="description" content="How JoinCalc handles data, cookies, and advertising. We use Google AdSense; calculations run entirely in your browser and we collect no personal data." />
         <link rel="canonical" href="https://joincalc.com/privacy/" />
       </Helmet>
@@ -19,7 +19,7 @@ export default function Privacy() {
         },
         {
           title: '2. Information We Collect',
-          content: 'We do not ask you to create an account and we do not collect names, email addresses, or payment details. Every calculation you perform runs entirely inside your own browser — the figures you enter are never transmitted to or stored on our servers. We do not sell or share personal information, because we do not collect it.',
+          content: 'We do not ask you to create an account and we do not collect names, email addresses, or payment details. Every calculation you perform runs entirely inside your own browser, the figures you enter are never transmitted to or stored on our servers. We do not sell or share personal information, because we do not collect it.',
         },
         {
           title: '3. Cookies',

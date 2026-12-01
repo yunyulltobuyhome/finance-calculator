@@ -7,7 +7,7 @@ function ToolCTA({ tool }) {
     <div className="bg-indigo-50 border border-indigo-200 rounded-xl p-5 my-6">
       <p className="font-bold text-indigo-800 mb-1">{tool.cta}</p>
       <p className="text-indigo-700 text-xs mb-3">
-        Skip the maths — get an instant, up-to-date figure with our free calculator.
+        Skip the maths, get an instant, up-to-date figure with our free calculator.
       </p>
       <Link to={tool.path}
         className="inline-block bg-indigo-600 text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">
@@ -175,7 +175,7 @@ export default function ArticlePage() {
       <div className="mt-6 bg-amber-50 border border-amber-200 rounded-xl p-4">
         <p className="text-xs text-amber-800 leading-relaxed">
           ⚠️ <strong>Disclaimer:</strong> This guide is for general information only and does not
-          constitute financial, tax, or legal advice. Rates and thresholds can change — always check
+          constitute financial, tax, or legal advice. Rates and thresholds can change, always check
           the latest figures on GOV.UK and consult a qualified professional before making decisions.
         </p>
       </div>

@@ -74,7 +74,7 @@ export default function NICalc() {
           Estimate your Class 1 National Insurance contributions as an employee.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ Rates updated April 2026 — Employee 8% / 2% | Employer 15%
+          ✓ Rates updated April 2026, Employee 8% / 2% | Employer 15%
         </p>
       </div>
 
@@ -148,7 +148,7 @@ export default function NICalc() {
           <div className="bg-gray-50 rounded-xl p-4 text-xs text-gray-600">
             <p className="font-semibold text-gray-700 mb-2">2026/27 Employee NI Bands</p>
             {[
-              ['Up to £12,570/yr', '0%', 'Below Primary Threshold — no NI'],
+              ['Up to £12,570/yr', '0%', 'Below Primary Threshold, no NI'],
               ['£12,571 – £50,270/yr', '8%', 'Main rate'],
               ['Over £50,270/yr', '2%', 'Above Upper Earnings Limit'],
             ].map(([band, rate, note], i) => (
@@ -165,8 +165,8 @@ export default function NICalc() {
             <p>• Employee NI: 8% on earnings £12,570–£50,270 | 2% above £50,270</p>
             <p>• Employer NI: 15% on earnings above £5,000 (from April 2025)</p>
             <p>• Personal Allowance: £12,570 (income tax)</p>
-            <p>• Estimates assume standard tax code (1257L) — pension, student loan not included</p>
-            <p>• Self-employed NI (Class 2/4) uses different rates — not included here</p>
+            <p>• Estimates assume standard tax code (1257L), pension, student loan not included</p>
+            <p>• Self-employed NI (Class 2/4) uses different rates, not included here</p>
           </div>
         </div>
       )}
@@ -220,9 +220,9 @@ export default function NICalc() {
           <h2 className="text-base font-bold text-gray-800 mb-2">Worked Example: £35,000 Salary</h2>
           <p className="leading-relaxed">
             On a £35,000 salary for 2026/27, you pay no National Insurance on the first £12,570. The remaining
-            £22,430 falls in the main band, taxed at 8% — about £1,794 a year, or roughly £150 a month. Because the
+            £22,430 falls in the main band, taxed at 8%, about £1,794 a year, or roughly £150 a month. Because the
             main rate only applies between £12,570 and £50,270, someone earning £60,000 pays 8% on that middle band
-            and just 2% on earnings above £50,270 — so NI takes a <em>smaller</em> percentage of income as salaries
+            and just 2% on earnings above £50,270, so NI takes a <em>smaller</em> percentage of income as salaries
             rise into the higher band, unlike income tax which rises.
           </p>
         </div>
@@ -230,10 +230,10 @@ export default function NICalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">Key Things to Know About NI</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>It builds your State Pension.</strong> Your NI record decides your entitlement — you typically need about 35 qualifying years for the full new State Pension and at least 10 to get any.</li>
-            <li><strong>It stops at State Pension age.</strong> Employees stop paying Class 1 NI once they reach State Pension age, even if they keep working.</li>
-            <li><strong>It is separate from income tax.</strong> NI has its own thresholds, so your payslip shows two deductions that don&apos;t line up.</li>
-            <li><strong>Check for gaps.</strong> Missing years can sometimes be filled with voluntary Class 3 contributions to protect your pension.</li>
+            <li>It builds your State Pension: Your NI record decides your entitlement: you typically need about 35 qualifying years for the full new State Pension and at least 10 to get any.</li>
+            <li>It stops at State Pension age: Employees stop paying Class 1 NI once they reach State Pension age, even if they keep working.</li>
+            <li>It is separate from income tax: NI has its own thresholds, so your payslip shows two deductions that don&apos;t line up.</li>
+            <li>Check for gaps: Missing years can sometimes be filled with voluntary Class 3 contributions to protect your pension.</li>
           </ul>
         </div>
 
@@ -243,7 +243,7 @@ export default function NICalc() {
             {[
               {
                 q: 'What does National Insurance pay for?',
-                a: 'NI contributions go towards the State Pension, the NHS, Jobseeker\'s Allowance, Employment and Support Allowance, and other state benefits. Your NI record affects how much State Pension you receive — you generally need 35 qualifying years for the full new State Pension (£230.25/week in 2026).',
+                a: 'NI contributions go towards the State Pension, the NHS, Jobseeker\'s Allowance, Employment and Support Allowance, and other state benefits. Your NI record affects how much State Pension you receive, you generally need 35 qualifying years for the full new State Pension (£230.25/week in 2026).',
               },
               {
                 q: 'Do I pay NI on all my income?',
@@ -251,7 +251,7 @@ export default function NICalc() {
               },
               {
                 q: 'Is NI different if I\'m self-employed?',
-                a: 'Yes. Self-employed people pay Class 4 NI (6% on profits £12,570–£50,270, then 2%). Class 2 NI was abolished from April 2024 — self-employed people now build NI credits through Class 4 alone. This calculator covers employee (Class 1) NI only.',
+                a: 'Yes. Self-employed people pay Class 4 NI (6% on profits £12,570–£50,270, then 2%). Class 2 NI was abolished from April 2024, self-employed people now build NI credits through Class 4 alone. This calculator covers employee (Class 1) NI only.',
               },
               {
                 q: 'When do I stop paying National Insurance?',
@@ -269,9 +269,9 @@ export default function NICalc() {
         <div className="bg-gray-50 rounded-xl p-4 text-xs text-gray-500 space-y-1">
           <p className="font-semibold text-gray-600">Official Sources</p>
           <a href="https://www.gov.uk/national-insurance" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ GOV.UK — National Insurance rates and categories</a>
+            className="block text-indigo-500 hover:underline">↗ GOV.UK, National Insurance rates and categories</a>
           <a href="https://www.gov.uk/check-national-insurance-record" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ GOV.UK — Check your NI record</a>
+            className="block text-indigo-500 hover:underline">↗ GOV.UK, Check your NI record</a>
         </div>
       </div>
     </div>

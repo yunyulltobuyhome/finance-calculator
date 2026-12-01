@@ -128,7 +128,7 @@ export default function PayRiseCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-2">How Much of a Pay Rise Do You Actually Keep?</h2>
           <p className="leading-relaxed">
-            A pay rise is taxed at your <strong>marginal rate</strong> — the rate on your top slice of income — plus
+            A pay rise is taxed at your <strong>marginal rate</strong>, the rate on your top slice of income, plus
             National Insurance, so you never take home the full amount. A basic-rate taxpayer keeps 72% of a rise
             (after 20% tax and 8% NI), while a higher-rate taxpayer keeps 58% (40% tax and 2% NI). Crossing a
             threshold, such as £50,270, means part of the rise is taxed at the higher rate.
@@ -180,10 +180,10 @@ export default function PayRiseCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">How to Keep More of a Pay Rise</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>Salary sacrifice into your pension.</strong> Redirecting some or all of a rise into a pension can keep you below a threshold and get tax relief at your marginal rate.</li>
-            <li><strong>Use tax-efficient benefits.</strong> Cycle-to-work, EV schemes and additional pension contributions are taken before tax.</li>
-            <li><strong>Check your tax code.</strong> After a rise, make sure HMRC has updated your code so you are not over- or under-taxed.</li>
-            <li><strong>Remember the rise compounds.</strong> Even after tax, a higher base salary raises every future rise, bonus and pension contribution.</li>
+            <li>Salary sacrifice into your pension: Redirecting some or all of a rise into a pension can keep you below a threshold and get tax relief at your marginal rate.</li>
+            <li>Use tax-efficient benefits: Cycle-to-work, EV schemes and additional pension contributions are taken before tax.</li>
+            <li>Check your tax code: After a rise, make sure HMRC has updated your code so you are not over- or under-taxed.</li>
+            <li>Remember the rise compounds: Even after tax, a higher base salary raises every future rise, bonus and pension contribution.</li>
           </ul>
         </div>
 
@@ -191,7 +191,7 @@ export default function PayRiseCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-3">Frequently Asked Questions</h2>
           <div className="space-y-3">
             {[
-              { q: 'How much is a 5% pay rise on £35,000?', a: 'A 5% rise on £35,000 is £1,750, taking you to £36,750. After 20% tax and 8% NI you keep about 72% — roughly £1,260 a year, or £105 a month extra in take-home pay.' },
+              { q: 'How much is a 5% pay rise on £35,000?', a: 'A 5% rise on £35,000 is £1,750, taking you to £36,750. After 20% tax and 8% NI you keep about 72%, roughly £1,260 a year, or £105 a month extra in take-home pay.' },
               { q: 'Why do I keep so little of my pay rise?', a: 'Pay rises are taxed at your marginal rate plus National Insurance. If the rise pushes income past £50,270, part is taxed at 40%. Between £100,000 and £125,140 the personal allowance tapers away, creating an effective rate of around 60%.' },
               { q: 'Does a pay rise affect my student loan or pension?', a: 'Yes. If you repay a student loan, you pay 9% (6% for postgraduate) on the extra income above the threshold, reducing what you keep further. Pension contributions taken as a percentage of salary will also rise.' },
             ].map((item, i) => (

@@ -4,7 +4,7 @@ export default function TermsOfService() {
   return (
     <div className="prose prose-sm max-w-none text-gray-600">
       <Helmet>
-        <title>Terms of Service — JoinCalc</title>
+        <title>Terms of Service: JoinCalc</title>
         <meta name="description" content="The terms of service for using JoinCalc's free financial calculators. Estimates are for information only and not financial, tax, or legal advice." />
         <link rel="canonical" href="https://joincalc.com/terms/" />
       </Helmet>
@@ -29,14 +29,14 @@ export default function TermsOfService() {
         <section>
           <h3 className="font-bold text-gray-700 mb-2">3. Accuracy of Information</h3>
           <p className="text-sm leading-relaxed">
-            While we strive to keep tax rates and thresholds current, <strong>tax laws change frequently</strong>. We make no representations or warranties — express or implied — that the information on this site is accurate, complete, or up to date. Always verify rates with official government sources (IRS, HMRC, ATO, CRA) before making decisions.
+            While we strive to keep tax rates and thresholds current, <strong>tax laws change frequently</strong>. We make no representations or warranties, express or implied, that the information on this site is accurate, complete, or up to date. Always verify rates with official government sources (IRS, HMRC, ATO, CRA) before making decisions.
           </p>
         </section>
 
         <section>
           <h3 className="font-bold text-gray-700 mb-2">4. Limitation of Liability</h3>
           <p className="text-sm leading-relaxed">
-            To the fullest extent permitted by law, JoinCalc and its operators shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising from your use of — or reliance on — any information or calculation results provided on this website. <strong>You use this website entirely at your own risk.</strong>
+            To the fullest extent permitted by law, JoinCalc and its operators shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising from your use of, or reliance on, any information or calculation results provided on this website. <strong>You use this website entirely at your own risk.</strong>
           </p>
         </section>
 

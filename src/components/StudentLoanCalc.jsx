@@ -108,7 +108,7 @@ export default function StudentLoanCalc() {
           Estimate your monthly student loan repayments across Plan 1, 2, 4, 5 and Postgraduate loans.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ Updated for 2026/27 thresholds — Plan 5 PAYE deductions began April 2026
+          ✓ Updated for 2026/27 thresholds, Plan 5 PAYE deductions began April 2026
         </p>
       </div>
 
@@ -239,7 +239,7 @@ export default function StudentLoanCalc() {
                   </div>
                   {result.balanceGrowing && (
                     <p className="text-xs text-orange-600 mt-1">
-                      ⚠️ Your balance is estimated to be growing — this is common on Plan 2/5 at average salaries.
+                      ⚠️ Your balance is estimated to be growing, this is common on Plan 2/5 at average salaries.
                       The loan will still be written off after {result.plan.writeOffYears} years.
                     </p>
                   )}
@@ -263,12 +263,12 @@ export default function StudentLoanCalc() {
                   <p>
                     Based on your current salary, your remaining balance is estimated to be written off
                     after {result.plan.writeOffYears} years rather than repaid in full.
-                    This is very common on {result.plan.label} — many borrowers pay a graduate-style
+                    This is very common on {result.plan.label}, many borrowers pay a graduate-style
                     contribution throughout their career and have the remainder cancelled.
                   </p>
                   <p className="mt-1 text-blue-500">
                     Estimated total repaid: approximately {fmt(result.projectedTotal || 0)} over {result.plan.writeOffYears} years
-                    (illustrative only — salary growth not modelled).
+                    (illustrative only, salary growth not modelled).
                   </p>
                 </div>
               )}
@@ -304,7 +304,7 @@ export default function StudentLoanCalc() {
           <p className="leading-relaxed">
             UK student loans work differently from conventional debt. You only repay when your income
             exceeds a plan-specific threshold, and repayments are calculated as a percentage of the
-            income above that threshold — not based on your total balance.
+            income above that threshold, not based on your total balance.
             Any remaining balance is written off after a set number of years.
             For many borrowers, especially on Plan 2 and Plan 5, the loan functions more like a
             graduate income contribution than a traditional debt.
@@ -359,7 +359,7 @@ export default function StudentLoanCalc() {
               },
               {
                 q: 'Should I make voluntary overpayments?',
-                a: 'For most Plan 2 and Plan 5 borrowers with large balances, voluntary overpayments are generally not recommended by financial experts — if your loan will be written off anyway, extra payments simply reduce the amount that would have been cancelled for free. However, if projections show you will repay in full before write-off, overpaying could save interest. This is a complex personal finance decision — consider speaking with an independent financial adviser.',
+                a: 'For most Plan 2 and Plan 5 borrowers with large balances, voluntary overpayments are generally not recommended by financial experts, if your loan will be written off anyway, extra payments simply reduce the amount that would have been cancelled for free. However, if projections show you will repay in full before write-off, overpaying could save interest. This is a complex personal finance decision, consider speaking with an independent financial adviser.',
               },
               {
                 q: 'Does my student loan affect my credit score?',
@@ -381,9 +381,9 @@ export default function StudentLoanCalc() {
         <div className="bg-gray-50 rounded-xl p-4 text-xs text-gray-500 space-y-1">
           <p className="font-semibold text-gray-600">Official Sources</p>
           <a href="https://www.gov.uk/repaying-your-student-loan" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ GOV.UK — Repaying your student loan</a>
+            className="block text-indigo-500 hover:underline">↗ GOV.UK, Repaying your student loan</a>
           <a href="https://www.studentfinance.service.gov.uk" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ Student Finance — Check your balance</a>
+            className="block text-indigo-500 hover:underline">↗ Student Finance, Check your balance</a>
         </div>
       </div>
     </div>

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { buyVsRent } from '../lib/buyVsRent'
 
 export default function BuyVsRentCalc() {
   const [country, setCountry] = useState('US')
@@ -13,6 +14,8 @@ export default function BuyVsRentCalc() {
   const [maintenance, setMaintenance] = useState(1)
   const [insurance, setInsurance] = useState(100)
   const [years, setYears] = useState(30)
+  const [buyingCosts, setBuyingCosts] = useState(3)
+  const [sellingCosts, setSellingCosts] = useState(5)
   const [result, setResult] = useState(null)
 
   const currencies = {
@@ -26,45 +29,20 @@ export default function BuyVsRentCalc() {
   const fmt = (n) => curr.symbol + Math.round(n).toLocaleString()
 
   const calc = () => {
-    const loanAmount = homePrice - downPayment
-    const monthlyRate = interestRate / 100 / 12
-    const monthlyPayment = monthlyRate === 0
-      ? loanAmount / (loanTerm * 12)
-      : (loanAmount * (monthlyRate * Math.pow(1 + monthlyRate, loanTerm * 12))) / (Math.pow(1 + monthlyRate, loanTerm * 12) - 1)
-
-    const schedule = []
-
-    for (let year = 1; year <= years; year++) {
-      const yearlyMortgage = monthlyPayment * 12 * Math.min(year, loanTerm)
-      const yearlyPropertyTax = homePrice * (propertyTax / 100) * year
-      const yearlyMaintenance = homePrice * (maintenance / 100) * year
-      const yearlyInsurance = insurance * 12 * year
-      const homeValue = homePrice * Math.pow(1 + homeAppreciation / 100, year)
-      const remainingLoan = loanAmount * Math.max(0, 1 - year / loanTerm)
-      const buyCumCost = downPayment + yearlyMortgage + yearlyPropertyTax + yearlyMaintenance + yearlyInsurance
-      const buyNetWorth = homeValue - remainingLoan - buyCumCost
-      const rentCumCost = monthlyRent * 12 * ((Math.pow(1 + rentIncrease / 100, year) - 1) / (rentIncrease / 100))
-
-      if (year % Math.max(1, Math.floor(years / 10)) === 0 || year <= 3) {
-        schedule.push({
-          year,
-          homeValue: Math.round(homeValue),
-          totalCost: Math.round(buyCumCost),
-          netWorth: Math.round(buyNetWorth),
-          rentCost: Math.round(rentCumCost),
-          difference: Math.round(buyNetWorth - rentCumCost),
-        })
-      }
-    }
-
-    const finalBuy = schedule[schedule.length - 1]
-    setResult({ schedule, buyWins: finalBuy.netWorth > finalBuy.rentCost, difference: finalBuy.difference, buyNetWorth: finalBuy.netWorth, rentCost: finalBuy.rentCost })
+    const r = buyVsRent({ homePrice, downPayment, interestRate, loanTerm, monthlyRent, rentIncrease,
+      homeAppreciation, propertyTax, maintenance, insurance, years, buyingCosts, sellingCosts })
+    const step = Math.max(1, Math.floor(years / 10))
+    setResult({
+      ...r,
+      buyWins: r.difference > 0,
+      schedule: r.years.filter(y => y.year <= 3 || y.year % step === 0 || y.year === years),
+    })
   }
 
   return (
     <div>
-      <h1 className="text-base font-semibold text-gray-700 mb-2">Buy vs Rent Calculator</h1>
-      <p className="text-xs text-gray-500 mb-4">Compare the financial impact of buying a home vs renting over time.</p>
+      <h1 className="text-base font-semibold text-gray-700 mb-2">Rent vs Buy Calculator</h1>
+      <p className="text-xs text-gray-500 mb-4">Shows the year buying starts to beat renting, after buying costs, selling costs and what you actually own.</p>
 
       <div className="grid grid-cols-2 gap-3 mb-4">
         <div>
@@ -125,6 +103,18 @@ export default function BuyVsRentCalc() {
             className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300" />
         </div>
         <div>
+          <label className="text-xs text-gray-500 block mb-1">Buying costs (% of price)</label>
+          <input type="number" step="0.5" value={buyingCosts} onChange={(e) => setBuyingCosts(+e.target.value)}
+            className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300" />
+          <p className="text-xs text-gray-400 mt-1">Closing costs, stamp duty, legal fees</p>
+        </div>
+        <div>
+          <label className="text-xs text-gray-500 block mb-1">Selling costs (% of value)</label>
+          <input type="number" step="0.5" value={sellingCosts} onChange={(e) => setSellingCosts(+e.target.value)}
+            className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300" />
+          <p className="text-xs text-gray-400 mt-1">Agent and legal fees when you sell</p>
+        </div>
+        <div>
           <label className="text-xs text-gray-500 block mb-1">Time Horizon (years)</label>
           <input type="number" value={years} onChange={(e) => setYears(+e.target.value)}
             className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300" />
@@ -140,22 +130,27 @@ export default function BuyVsRentCalc() {
         <div className="mt-5">
           <div className={`rounded-xl p-4 mb-4 text-center ${result.buyWins ? 'bg-green-50 border border-green-200' : 'bg-blue-50 border border-blue-200'}`}>
             <p className={`text-xs mb-2 ${result.buyWins ? 'text-green-600' : 'text-blue-600'}`}>
-              {result.buyWins ? '🏠 Buying is Better' : '🏢 Renting is Better'}
+              {result.buyWins ? 'Buying comes out ahead' : 'Renting comes out ahead'}
             </p>
             <p className={`text-2xl font-bold ${result.buyWins ? 'text-green-700' : 'text-blue-700'}`}>
               {fmt(Math.abs(result.difference))}
             </p>
             <p className={`text-xs mt-1 ${result.buyWins ? 'text-green-600' : 'text-blue-600'}`}>
               {result.buyWins
-                ? `Buying saves you ${fmt(result.difference)} over ${years} years`
-                : `Renting saves you ${fmt(Math.abs(result.difference))} over ${years} years`}
+                ? `after ${years} years, once your equity is counted`
+                : `after ${years} years, once the buyer's equity is counted`}
+            </p>
+            <p className="text-xs mt-2 text-gray-600">
+              {result.breakEvenYear
+                ? `Buying starts to beat renting in year ${result.breakEvenYear}. Move before then and renting would have been cheaper.`
+                : `With these numbers buying never catches up within ${years} years.`}
             </p>
           </div>
 
           <div className="grid grid-cols-2 gap-2 mb-4">
             {[
-              { label: 'Buy: Net Worth', val: fmt(result.buyNetWorth) },
-              { label: 'Rent: Total Cost', val: fmt(result.rentCost) },
+              { label: 'Buying: net cost (paid out minus equity)', val: fmt(result.buyNetCost) },
+              { label: 'Renting: rent paid', val: fmt(result.rentCost) },
             ].map(({ label, val }) => (
               <div key={label} className="bg-gray-50 rounded-xl p-3">
                 <p className="text-xs text-gray-400 mb-1">{label}</p>
@@ -165,19 +160,19 @@ export default function BuyVsRentCalc() {
           </div>
 
           <div className="bg-gray-50 rounded-xl p-3">
-            <p className="text-xs text-gray-600 font-medium mb-3">Financial Comparison Over Time</p>
+            <p className="text-xs text-gray-600 font-medium mb-3">Net cost by year (lower is better)</p>
             <div className="space-y-1 max-h-48 overflow-y-auto">
               {result.schedule.map((s) => (
                 <div key={s.year} className="flex justify-between text-xs text-gray-600">
                   <span>Year {s.year}</span>
-                  <span>Buy: {fmt(s.netWorth)} | Rent: {fmt(s.rentCost)}</span>
+                  <span>Buy {fmt(s.buyNetCost)} · Rent {fmt(s.rentCost)}</span>
                 </div>
               ))}
             </div>
           </div>
 
           <div className="mt-3 bg-yellow-50 border border-yellow-200 rounded-xl p-3 text-xs text-yellow-700">
-            <strong>Note:</strong> This calculator compares cumulative costs and home equity. Buying builds equity while renting is an expense. Consider lifestyle, flexibility, and local market conditions.
+            Not included: what your deposit could have earned if invested instead. That favours renting, so if the break-even year is close to when you might move, treat it as a tie.
           </div>
         </div>
       )}
@@ -230,14 +225,14 @@ export default function BuyVsRentCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-2">Rent Is Not "Throwing Money Away"</h2>
           <p className="leading-relaxed mb-3">
             The most repeated argument for buying is also the most misleading. Renting does cost money you never
-            get back — but so does a large part of owning. Mortgage interest, property tax, insurance,
+            get back, but so does a large part of owning. Mortgage interest, property tax, insurance,
             maintenance and the buying costs themselves all disappear exactly the way rent does. Only the
             principal portion of a payment builds equity.
           </p>
           <p className="leading-relaxed mb-3">
             That distinction matters most early on, because a repayment mortgage is heavily interest-weighted at
             the start. In the first years of a typical 30-year loan the majority of each payment is interest, so
-            a buyer paying $2,000 a month may be building only a few hundred dollars of equity — while paying
+            a buyer paying $2,000 a month may be building only a few hundred dollars of equity, while paying
             for maintenance and property tax that a renter does not.
           </p>
           <p className="leading-relaxed">
@@ -251,7 +246,7 @@ export default function BuyVsRentCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-2">Time Horizon Decides It More Than Price</h2>
           <p className="leading-relaxed mb-3">
-            Buying carries large one-off costs at both ends — stamp duty or closing costs going in, agent fees
+            Buying carries large one-off costs at both ends, stamp duty or closing costs going in, agent fees
             and legal costs coming out. Those are fixed regardless of how long you stay, so the longer you hold,
             the more years there are to spread them over. This produces a break-even point, and it is usually
             measured in years rather than months.
@@ -264,7 +259,7 @@ export default function BuyVsRentCalc() {
           </p>
           <p className="leading-relaxed">
             This is why the same numbers can favour renting for someone whose job might relocate and buying for
-            someone settled in the area — with no disagreement about the price of the house at all.
+            someone settled in the area, with no disagreement about the price of the house at all.
           </p>
         </div>
 

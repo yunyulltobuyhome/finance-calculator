@@ -203,8 +203,8 @@ export default function DividendCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-2">What is Dividend Investing?</h2>
           <p className="leading-relaxed">
             Dividend investing involves buying shares in companies that pay regular cash distributions to shareholders.
-            These payments — called dividends — provide passive income without selling your shares.
-            When you reinvest dividends (DRIP — Dividend Reinvestment Plan), you buy more shares automatically,
+            These payments, called dividends, provide passive income without selling your shares.
+            When you reinvest dividends (DRIP, Dividend Reinvestment Plan), you buy more shares automatically,
             creating a powerful compounding effect that accelerates wealth building over time.
           </p>
         </div>
@@ -245,7 +245,7 @@ export default function DividendCalc() {
           <p className="leading-relaxed">
             Invest $100,000 in a portfolio yielding 4% and you receive $4,000 a year in dividends. If those
             companies grow their dividends by 6% a year and you reinvest every payment (DRIP), that income snowballs:
-            after 20 years the same portfolio could be paying well over $15,000 a year — without you adding a single
+            after 20 years the same portfolio could be paying well over $15,000 a year, without you adding a single
             extra dollar. This is why long-term dividend investors care as much about dividend <em>growth</em> as
             the starting yield.
           </p>
@@ -254,10 +254,10 @@ export default function DividendCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">Yield vs Growth: What Really Matters</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>A very high yield is a warning sign.</strong> Yields above 7–8% often mean the share price has fallen because the market expects a dividend cut. Chase yield and you may lose both income and capital.</li>
-            <li><strong>Dividend growth compounds.</strong> A stock yielding 3% but growing its payout 8% a year overtakes a static 5% yielder within a decade — and keeps pulling ahead.</li>
-            <li><strong>Payout ratio matters.</strong> A company paying out more than 80–90% of its earnings has little room to keep raising the dividend; a lower ratio signals a safer, more sustainable payout.</li>
-            <li><strong>Reinvesting is the engine.</strong> Historically, reinvested dividends account for a large share of the stock market&apos;s total long-run return.</li>
+            <li>A very high yield is a warning sign: Yields above 7–8% often mean the share price has fallen because the market expects a dividend cut. Chase yield and you may lose both income and capital.</li>
+            <li>Dividend growth compounds: A stock yielding 3% but growing its payout 8% a year overtakes a static 5% yielder within a decade, and keeps pulling ahead.</li>
+            <li>Payout ratio matters: A company paying out more than 80–90% of its earnings has little room to keep raising the dividend; a lower ratio signals a safer, more sustainable payout.</li>
+            <li>Reinvesting is the engine: Historically, reinvested dividends account for a large share of the stock market&apos;s total long-run return.</li>
           </ul>
         </div>
 
@@ -270,7 +270,7 @@ export default function DividendCalc() {
               { q: 'What is a good dividend yield?', a: 'A dividend yield of 2–4% is generally considered healthy for quality companies. Yields above 5–6% can indicate higher risk or a falling share price. The best dividend stocks combine a reasonable yield (3–4%) with consistent dividend growth, which compounds powerfully over time.' },
               { q: 'What is DRIP investing?', a: 'DRIP stands for Dividend Reinvestment Plan. Instead of receiving dividends as cash, they are automatically used to buy more shares. Over 20–30 years, reinvesting dividends typically accounts for 40–50% of total investment returns, making it one of the most powerful wealth-building strategies available.' },
               { q: 'How much do I need to live off dividends?', a: 'At a 4% dividend yield, you need 25x your annual expenses invested. To generate $40,000/year in dividend income, you\'d need approximately $1,000,000 invested. At a more conservative 3% yield, you\'d need $1,333,000. Reinvesting dividends during your working years dramatically accelerates reaching this goal.' },
-              { q: 'Are dividends taxed differently to salary?', a: 'Yes — in most countries, qualified dividends are taxed at lower rates than salary income. In the US, long-term qualified dividends are taxed at 0%, 15%, or 20% (vs up to 37% for ordinary income). In the UK, dividends have their own tax rates (8.75%, 33.75%, 39.35%) which are separate from income tax rates.' },
+              { q: 'Are dividends taxed differently to salary?', a: 'Yes, in most countries, qualified dividends are taxed at lower rates than salary income. In the US, long-term qualified dividends are taxed at 0%, 15%, or 20% (vs up to 37% for ordinary income). In the UK, dividends have their own tax rates (8.75%, 33.75%, 39.35%) which are separate from income tax rates.' },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-lg p-4">
                 <p className="font-semibold text-gray-700 mb-1">{item.q}</p>

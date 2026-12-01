@@ -136,7 +136,7 @@ export default function CompoundCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-2">How Does Compound Interest Work?</h2>
           <p className="leading-relaxed">
-            Compound interest means you earn interest on your interest — not just on your original investment.
+            Compound interest means you earn interest on your interest, not just on your original investment.
             Over time, this creates an exponential growth effect often called the "snowball effect."
             The longer you invest, the more powerful compounding becomes.
             Albert Einstein reportedly called compound interest "the eighth wonder of the world."
@@ -183,7 +183,7 @@ export default function CompoundCalc() {
             Compound interest rewards time more than it rewards the amount you invest. Consider two people who each
             earn a 7% annual return. Anna invests $200 a month from age 25 to 35 (just 10 years, $24,000 total) and
             then stops. Ben invests the same $200 a month from age 35 all the way to 65 (30 years, $72,000 total).
-            At 65, Anna — despite investing a third as much — often ends up with a larger pot, because her early
+            At 65, Anna, despite investing a third as much, often ends up with a larger pot, because her early
             money had an extra decade to compound. The lesson: the best day to start was years ago; the second best
             day is today.
           </p>
@@ -192,10 +192,10 @@ export default function CompoundCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">What Slows Compounding Down</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>Fees.</strong> A 1% annual fee sounds small but can eat 25%+ of your final pot over 40 years — favour low-cost index funds.</li>
-            <li><strong>Inflation.</strong> Growth is only "real" above the inflation rate. A 7% return with 3% inflation is really about 4% in spending power.</li>
-            <li><strong>Cashing out early.</strong> Interrupting compounding — or panic-selling in a downturn — resets the snowball and locks in losses.</li>
-            <li><strong>Taxes on gains.</strong> Using tax-sheltered accounts (ISA, 401(k), IRA) lets more of each year&apos;s growth stay invested.</li>
+            <li>Fees: A 1% annual fee sounds small but can eat 25%+ of your final pot over 40 years, favour low-cost index funds.</li>
+            <li>Inflation: Growth is only "real" above the inflation rate. A 7% return with 3% inflation is really about 4% in spending power.</li>
+            <li>Cashing out early: Interrupting compounding, or panic-selling in a downturn, resets the snowball and locks in losses.</li>
+            <li>Taxes on gains: Using tax-sheltered accounts (ISA, 401(k), IRA) lets more of each year&apos;s growth stay invested.</li>
           </ul>
         </div>
 
@@ -204,8 +204,8 @@ export default function CompoundCalc() {
           <div className="space-y-3">
             {[
               { q: 'What is the Rule of 72?', a: 'The Rule of 72 is a quick way to estimate how long it takes to double your money. Divide 72 by your annual return rate. At 10% return, your money doubles in 7.2 years. At 6%, it takes 12 years. At 4%, it takes 18 years. This shows why higher returns have such a dramatic impact over time.' },
-              { q: 'How much should I invest monthly to become a millionaire?', a: 'At a 10% annual return (S&P 500 historical average): investing $200/month for 40 years grows to ~$1.2 million. Investing $500/month for 30 years grows to ~$1.1 million. Starting earlier is far more powerful than investing more — time is your greatest asset.' },
-              { q: 'What is the difference between simple and compound interest?', a: 'Simple interest is calculated only on your original principal. Compound interest is calculated on your principal plus all previously earned interest. On a $10,000 investment at 10% for 30 years: simple interest gives you $40,000. Compound interest gives you $174,000 — more than 4x more.' },
+              { q: 'How much should I invest monthly to become a millionaire?', a: 'At a 10% annual return (S&P 500 historical average): investing $200/month for 40 years grows to ~$1.2 million. Investing $500/month for 30 years grows to ~$1.1 million. Starting earlier is far more powerful than investing more, time is your greatest asset.' },
+              { q: 'What is the difference between simple and compound interest?', a: 'Simple interest is calculated only on your original principal. Compound interest is calculated on your principal plus all previously earned interest. On a $10,000 investment at 10% for 30 years: simple interest gives you $40,000. Compound interest gives you $174,000, more than 4x more.' },
               { q: 'How often is interest compounded?', a: 'Interest can compound daily, monthly, quarterly, or annually. More frequent compounding means faster growth. Most investment accounts and index funds effectively compound continuously. This calculator uses monthly compounding, which is standard for most investment and savings accounts.' },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-lg p-4">

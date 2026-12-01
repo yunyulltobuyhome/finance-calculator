@@ -25,7 +25,7 @@ export default function StateTaxComparison() {
       <div className="mb-6">
         <h1 className="text-xl font-bold text-gray-800 mb-1">US State Tax Comparison 2026</h1>
         <p className="text-sm text-gray-500">
-          The same salary, side by side in seven states — see exactly what state income tax costs you, and what
+          The same salary, side by side in seven states, see exactly what state income tax costs you, and what
           moving would actually save.
         </p>
       </div>
@@ -43,7 +43,7 @@ export default function StateTaxComparison() {
             <p className="text-sm text-indigo-600 font-semibold mb-1">Difference between best and worst state</p>
             <p className="text-3xl font-black text-indigo-700">{fmt(spread)}<span className="text-lg text-gray-400 font-normal"> a year</span></p>
             <p className="text-xs text-gray-500 mt-1">
-              {best.name} keeps you {fmt(spread)} better off than {worst.name} on {fmt(salary)} — that is{' '}
+              {best.name} keeps you {fmt(spread)} better off than {worst.name} on {fmt(salary)}, that is{' '}
               {fmt(spread / 12)} a month, purely from state income tax.
             </p>
           </div>
@@ -103,11 +103,11 @@ export default function StateTaxComparison() {
           <h2 className="text-base font-bold text-gray-800 mb-2">Why the Same Salary Pays Different Tax</h2>
           <p className="leading-relaxed mb-3">
             Federal income tax, Social Security and Medicare are identical wherever you live in the US. State
-            income tax is not, and it is the only line that changes in the table above — which is why the entire
+            income tax is not, and it is the only line that changes in the table above, which is why the entire
             gap between the best and worst state is state tax alone.
           </p>
           <p className="leading-relaxed mb-3">
-            Four of the states here — Texas, Florida, Nevada and Washington — levy no state income tax at all.
+            Four of the states here, Texas, Florida, Nevada and Washington, levy no state income tax at all.
             California runs a nine-band progressive schedule from 1% to 12.3%, New York runs nine bands from 4%
             to 10.9%, and Illinois charges a single flat 4.95% on everything above a personal exemption.
           </p>
@@ -122,8 +122,8 @@ export default function StateTaxComparison() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-2">Flat Tax Is Not Automatically Cheaper</h2>
           <p className="leading-relaxed mb-3">
-            The comparison produces one result that surprises almost everyone. At $60,000, Illinois — with its
-            flat 4.95% — takes <strong>more</strong> than California, whose top rate is 12.3%. At $150,000 the
+            The comparison produces one result that surprises almost everyone. At $60,000, Illinois, with its
+            flat 4.95%, takes <strong>more</strong> than California, whose top rate is 12.3%. At $150,000 the
             order reverses and California costs considerably more.
           </p>
           <p className="leading-relaxed mb-3">
@@ -145,14 +145,14 @@ export default function StateTaxComparison() {
             elsewhere. Before treating a move as a straight saving, weigh what this comparison does not include:
           </p>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed mb-3">
-            <li><strong>Property tax.</strong> Texas has some of the highest effective property tax rates in the country. For a homeowner, that can consume much or all of the income tax saving.</li>
-            <li><strong>Sales tax.</strong> Washington and Nevada lean heavily on sales tax, which falls on everything you buy and is regressive in effect.</li>
-            <li><strong>Local income tax.</strong> This calculator covers state tax only. New York City levies its own income tax on top of New York State — a resident there pays considerably more than the table shows.</li>
-            <li><strong>Cost of living.</strong> Housing, insurance and utilities vary far more between metros than tax does. A larger take-home in a more expensive city can still leave you with less.</li>
+            <li>Property tax: Texas has some of the highest effective property tax rates in the country. For a homeowner, that can consume much or all of the income tax saving.</li>
+            <li>Sales tax: Washington and Nevada lean heavily on sales tax, which falls on everything you buy and is regressive in effect.</li>
+            <li>Local income tax: This calculator covers state tax only. New York City levies its own income tax on top of New York State, a resident there pays considerably more than the table shows.</li>
+            <li>Cost of living: Housing, insurance and utilities vary far more between metros than tax does. A larger take-home in a more expensive city can still leave you with less.</li>
           </ul>
           <p className="leading-relaxed">
             Tax is one input into a relocation decision, and rarely the largest. It is, however, the one that is
-            easiest to quantify — which is what this page is for.
+            easiest to quantify, which is what this page is for.
           </p>
         </div>
 
@@ -177,8 +177,8 @@ export default function StateTaxComparison() {
           <div className="space-y-3">
             {[
               { q: 'Which states have no income tax?', a: 'Nine states levy no tax on wage income: Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming. This comparison covers Texas, Florida, Nevada and Washington alongside three states that do tax income.' },
-              { q: 'How much would I save moving from California to Texas?', a: 'It is the whole California state tax line, since Texas has none. On $100,000 that is roughly $5,300 a year, and on $150,000 close to $10,000. Enter your own salary above for an exact figure — then set it against Texas property tax if you plan to buy.' },
-              { q: 'Does this include city or local taxes?', a: 'No — state income tax only. Some cities levy their own, most notably New York City, which charges a separate resident income tax on top of New York State. If you live in one of those cities your total bill is higher than shown.' },
+              { q: 'How much would I save moving from California to Texas?', a: 'It is the whole California state tax line, since Texas has none. On $100,000 that is roughly $5,300 a year, and on $150,000 close to $10,000. Enter your own salary above for an exact figure, then set it against Texas property tax if you plan to buy.' },
+              { q: 'Does this include city or local taxes?', a: 'No, state income tax only. Some cities levy their own, most notably New York City, which charges a separate resident income tax on top of New York State. If you live in one of those cities your total bill is higher than shown.' },
               { q: 'Which filing status do these figures use?', a: 'Single filer with the standard deduction, using 2026 federal brackets and each state’s single-filer schedule. Married filing jointly generally lowers the effective rate in progressive states, so the gaps shown here narrow somewhat for couples.' },
               { q: 'Why is my actual paycheck different from these numbers?', a: 'Payroll withholding is an estimate based on the W-4 you filed and is reconciled when you file your return. These figures also exclude pre-tax deductions such as 401(k) contributions and health insurance, which lower taxable income. The paycheck calculator handles those.' },
             ].map((f, i) => (

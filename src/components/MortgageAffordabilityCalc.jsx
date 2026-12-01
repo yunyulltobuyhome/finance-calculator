@@ -39,19 +39,19 @@ export default function MortgageAffordabilityCalc() {
     const scenarios = [
       {
         label: 'Conservative',
-        desc: '28/36 Rule — Comfortable budget',
+        desc: '28/36 Rule, Comfortable budget',
         color: 'green',
         maxPayment: Math.max(0, Math.min(monthlyIncome * 0.28, monthlyIncome * 0.36 - debts)),
       },
       {
         label: 'Standard',
-        desc: '36/43 Rule — Most lenders approve',
+        desc: '36/43 Rule, Most lenders approve',
         color: 'blue',
         maxPayment: Math.max(0, Math.min(monthlyIncome * 0.36, monthlyIncome * 0.43 - debts)),
       },
       {
         label: 'Maximum (FHA)',
-        desc: '31/50 Rule — Stretched budget',
+        desc: '31/50 Rule, Stretched budget',
         color: 'orange',
         maxPayment: Math.max(0, Math.min(monthlyIncome * 0.31, monthlyIncome * 0.50 - debts)),
       },
@@ -98,7 +98,7 @@ export default function MortgageAffordabilityCalc() {
     const combined = income + partner
 
     const scenarios = [
-      { label: 'Conservative (4x)',  desc: 'Comfortable — stress test safe', multiple: 4.0 },
+      { label: 'Conservative (4x)',  desc: 'Comfortable, stress test safe', multiple: 4.0 },
       { label: 'Standard (4.5x)',    desc: 'Most high-street lenders',        multiple: 4.5 },
       { label: 'Enhanced (5.5x)',    desc: 'Higher earners (£75k+)',          multiple: 5.5 },
     ].map(s => {
@@ -124,7 +124,7 @@ export default function MortgageAffordabilityCalc() {
     <div>
       <div className="mb-6">
         <h1 className="text-xl font-bold text-gray-800 mb-1">Mortgage Affordability Calculator 2026</h1>
-        <p className="text-sm text-gray-500">Find out how much you can borrow — US DTI method or UK income multiple.</p>
+        <p className="text-sm text-gray-500">Find out how much you can borrow, US DTI method or UK income multiple.</p>
         <p className="text-xs text-gray-400 mt-1">US rates: 30yr avg 6.52% (Jun 2026) | UK multiples: 4x–5.5x</p>
       </div>
 
@@ -267,7 +267,7 @@ export default function MortgageAffordabilityCalc() {
               <div>
                 <p className="text-sm font-bold text-amber-900">What that looks like on your actual pay</p>
                 <p className="text-xs text-amber-800 mt-0.5">
-                  Lenders size loans from gross income. You are not paid gross — here is the same salary
+                  Lenders size loans from gross income. You are not paid gross, here is the same salary
                   after federal tax, {usState} state tax and FICA.
                 </p>
               </div>
@@ -308,7 +308,7 @@ export default function MortgageAffordabilityCalc() {
                   <strong>{fmt(result.trueAffordability.lenderHome)}</strong> the lender would approve.
                 </p>
                 <p className="text-xs text-gray-500 mt-1.5 leading-relaxed">
-                  Neither number is &ldquo;correct&rdquo; — the first is a budget that leaves room, the second is the
+                  Neither number is &ldquo;correct&rdquo;, the first is a budget that leaves room, the second is the
                   maximum an underwriter will sign. Most buyers are comfortable somewhere between them.
                 </p>
               </div>
@@ -337,9 +337,9 @@ export default function MortgageAffordabilityCalc() {
             {result.country === 'us' ? (
               <>
                 <p className="font-bold">ℹ️ US Mortgage Affordability 2026</p>
-                <p>• Conservative: 28/36 DTI — recommended for financial safety</p>
-                <p>• Standard: 36/43 DTI — most conventional lenders approve</p>
-                <p>• Maximum: 31/50 DTI — FHA loans with compensating factors</p>
+                <p>• Conservative: 28/36 DTI, recommended for financial safety</p>
+                <p>• Standard: 36/43 DTI, most conventional lenders approve</p>
+                <p>• Maximum: 31/50 DTI, FHA loans with compensating factors</p>
                 <p>• Current 30yr avg rate: ~6.52% (Freddie Mac, Jun 2026)</p>
                 <p>• Property taxes, insurance, PMI not included</p>
               </>
@@ -362,7 +362,7 @@ export default function MortgageAffordabilityCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-2">How Much Mortgage Can I Afford?</h2>
           <p className="leading-relaxed">
             Mortgage affordability depends on your income, existing debts, and the lender's criteria.
-            In the US, lenders use the debt-to-income (DTI) ratio — most conventional lenders allow a back-end DTI of up to 43%.
+            In the US, lenders use the debt-to-income (DTI) ratio, most conventional lenders allow a back-end DTI of up to 43%.
             In the UK, lenders typically offer 4 to 4.5 times your annual salary, with some offering up to 5.5x for higher earners.
           </p>
         </div>
@@ -404,13 +404,13 @@ export default function MortgageAffordabilityCalc() {
             These are two different numbers, and confusing them is the most expensive mistake in the whole
             process. A lender's maximum is calculated from your gross income before tax, before retirement
             contributions, and before childcare, commuting or the higher bills that come with a bigger home.
-            The 36/43 and 4.5x figures above are what an underwriter will sign off — not a budget that leaves
+            The 36/43 and 4.5x figures above are what an underwriter will sign off, not a budget that leaves
             you comfortable.
           </p>
           <p className="leading-relaxed mb-3">
             The gap is easiest to see in take-home terms. On a $95,000 US salary, gross monthly income is about
             $7,900, so a 36% housing ratio permits roughly $2,850 a month. But take-home after federal tax, FICA
-            and state tax is closer to $5,800 — meaning that "approved" payment is nearly half of the money that
+            and state tax is closer to $5,800, meaning that "approved" payment is nearly half of the money that
             actually reaches your account, before a single utility bill. Underwriters do not see that; they see
             the gross figure.
           </p>
@@ -428,14 +428,14 @@ export default function MortgageAffordabilityCalc() {
             layer of cost that rent does not, and it is routinely underestimated:
           </p>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed mb-3">
-            <li><strong>Property tax and insurance.</strong> In the US these are usually escrowed into the monthly payment, so the real cheque is meaningfully larger than the principal-and-interest figure.</li>
-            <li><strong>Mortgage insurance.</strong> Putting down less than 20% typically adds PMI in the US until you reach that equity level — a cost that buys you nothing and disappears once you cross it.</li>
-            <li><strong>Maintenance.</strong> A common planning rule is 1% of the property value a year. On a $350,000 home that is $3,500 annually, or roughly $290 a month that never appears on any approval letter.</li>
-            <li><strong>Buying costs.</strong> UK buyers face stamp duty on completion, which on a £350,000 home is £5,000 for a home mover and can be far more on an additional property. US closing costs commonly run 2–5% of the price.</li>
+            <li>Property tax and insurance: In the US these are usually escrowed into the monthly payment, so the real cheque is meaningfully larger than the principal-and-interest figure.</li>
+            <li>Mortgage insurance: Putting down less than 20% typically adds PMI in the US until you reach that equity level, a cost that buys you nothing and disappears once you cross it.</li>
+            <li>Maintenance: A common planning rule is 1% of the property value a year. On a $350,000 home that is $3,500 annually, or roughly $290 a month that never appears on any approval letter.</li>
+            <li>Buying costs: UK buyers face stamp duty on completion, which on a £350,000 home is £5,000 for a home mover and can be far more on an additional property. US closing costs commonly run 2–5% of the price.</li>
           </ul>
           <p className="leading-relaxed">
             Add these together and the sustainable purchase price is often 10–20% below the maximum a lender
-            will offer. That is not pessimism — it is the difference between the loan being approved and the
+            will offer. That is not pessimism, it is the difference between the loan being approved and the
             budget being livable.
           </p>
         </div>
@@ -447,10 +447,10 @@ export default function MortgageAffordabilityCalc() {
             move the number most are not income at all:
           </p>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>Existing debt.</strong> In the US, monthly debt payments come straight off your borrowing capacity. A $400 car payment can reduce the mortgage you qualify for by roughly $60,000–$70,000 at typical rates — clearing it before applying is often worth more than a raise.</li>
-            <li><strong>The interest rate.</strong> Rates set how much payment converts into principal. The same monthly payment buys a substantially smaller loan at 8% than at 5%, which is why affordability shifts even when salaries do not.</li>
-            <li><strong>The term.</strong> Stretching from 25 to 30 or 35 years lowers the monthly payment and raises the maximum — while increasing total interest considerably. It buys approval, not value.</li>
-            <li><strong>The deposit.</strong> A larger deposit raises the purchase price directly and can unlock a better rate band, which raises it again.</li>
+            <li>Existing debt: In the US, monthly debt payments come straight off your borrowing capacity. A $400 car payment can reduce the mortgage you qualify for by roughly $60,000–$70,000 at typical rates, clearing it before applying is often worth more than a raise.</li>
+            <li>The interest rate: Rates set how much payment converts into principal. The same monthly payment buys a substantially smaller loan at 8% than at 5%, which is why affordability shifts even when salaries do not.</li>
+            <li>The term: Stretching from 25 to 30 or 35 years lowers the monthly payment and raises the maximum, while increasing total interest considerably. It buys approval, not value.</li>
+            <li>The deposit: A larger deposit raises the purchase price directly and can unlock a better rate band, which raises it again.</li>
           </ul>
         </div>
 

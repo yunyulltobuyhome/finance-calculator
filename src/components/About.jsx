@@ -5,7 +5,7 @@ export default function About() {
   return (
     <div className="max-w-2xl">
       <Helmet>
-        <title>About JoinCalc — Free Financial Calculators</title>
+        <title>About JoinCalc: Free Financial Calculators</title>
         <meta name="description" content="About JoinCalc: free, accurate financial calculators for the US, UK, Canada and Australia, built on official IRS, HMRC, ATO and CRA sources and updated for 2026." />
         <link rel="canonical" href="https://joincalc.com/about/" />
       </Helmet>
@@ -17,7 +17,7 @@ export default function About() {
           <h2 className="text-base font-bold text-gray-800 mb-3">What is JoinCalc?</h2>
           <p className="leading-relaxed">
             JoinCalc is a free set of financial calculators for people in the US, UK, Canada and Australia,
-            covering tax, property, retirement, debt and investment questions — all built on the 2026 rates and
+            covering tax, property, retirement, debt and investment questions, all built on the 2026 rates and
             thresholds published by the relevant tax authority.
           </p>
         </section>
@@ -26,14 +26,14 @@ export default function About() {
           <h2 className="text-base font-bold text-gray-800 mb-3">Who runs this site</h2>
           <p className="leading-relaxed mb-3">
             JoinCalc is built and maintained by <strong>Yunsung Nam</strong>, working from Incheon, Republic of
-            Korea. It is an independent site — not a company, not an editorial team. There is no staff behind
+            Korea. It is an independent site, not a company, not an editorial team. There is no staff behind
             the word &ldquo;we&rdquo; anywhere on this site, and it seems more useful to say so than to imply
             otherwise.
           </p>
           <p className="leading-relaxed mb-3">
             An obvious question follows: why would someone in Korea build US and UK tax calculators? Because the
             rules these tools implement are published, precise and testable. Whether a UK salary of £110,000
-            attracts a 62% marginal rate is not a matter of local knowledge or opinion — it falls out of HMRC&apos;s
+            attracts a 62% marginal rate is not a matter of local knowledge or opinion, it falls out of HMRC&apos;s
             published thresholds, and it can be checked by anyone. That is the part of this problem I can do
             well, and the site is deliberately limited to it.
           </p>
@@ -60,12 +60,12 @@ export default function About() {
             <li>Every calculator shows a badge naming the authority its figures come from and the date they were last checked.</li>
             <li>The published <Link to="/uk-tax-rates-2026" className="text-indigo-600 hover:underline">UK</Link> and <Link to="/us-tax-rates-2026" className="text-indigo-600 hover:underline">US</Link> rate tables are written from the same constants the calculators use, so a table and the tool it links to cannot disagree.</li>
             <li>Results are checked against a separately written implementation of the published rules before release, rather than against the code&apos;s own output.</li>
-            <li>Known limitations are listed openly — filing status, which US states are covered, excluded local taxes — instead of being left for you to discover.</li>
+            <li>Known limitations are listed openly, filing status, which US states are covered, excluded local taxes, instead of being left for you to discover.</li>
           </ul>
           <p className="leading-relaxed mt-3">
             The full detail is on the{' '}
             <Link to="/methodology" className="text-indigo-600 hover:underline font-medium">How We Calculate</Link>{' '}
-            page. If a figure looks wrong, please say so — a specific report is genuinely welcome, and
+            page. If a figure looks wrong, please say so, a specific report is genuinely welcome, and
             corrections are made as soon as the error can be verified against the source.
           </p>
         </section>
@@ -74,23 +74,23 @@ export default function About() {
           <h2 className="text-base font-bold text-gray-800 mb-3">Data sources</h2>
           <p className="leading-relaxed mb-3">
             Every rate, threshold and allowance comes from the responsible authority&apos;s own published figures —
-            not from other calculator sites — and is updated when that authority confirms a change.
+            not from other calculator sites, and is updated when that authority confirms a change.
           </p>
           <div className="grid grid-cols-1 gap-2">
             {[
               { country: '🇺🇸 United States', sources: [
-                { name: 'IRS — Tax Brackets & 401(k) Limits', url: 'https://www.irs.gov' },
-                { name: 'Freddie Mac — Mortgage Rate Survey', url: 'https://www.freddiemac.com/pmms' },
+                { name: 'IRS, Tax Brackets & 401(k) Limits', url: 'https://www.irs.gov' },
+                { name: 'Freddie Mac, Mortgage Rate Survey', url: 'https://www.freddiemac.com/pmms' },
               ]},
               { country: '🇬🇧 United Kingdom', sources: [
-                { name: 'HMRC — Income Tax & NI Rates', url: 'https://www.gov.uk/government/organisations/hm-revenue-customs' },
-                { name: 'GOV.UK — Stamp Duty & IHT Rates', url: 'https://www.gov.uk/stamp-duty-land-tax' },
+                { name: 'HMRC, Income Tax & NI Rates', url: 'https://www.gov.uk/government/organisations/hm-revenue-customs' },
+                { name: 'GOV.UK, Stamp Duty & IHT Rates', url: 'https://www.gov.uk/stamp-duty-land-tax' },
               ]},
               { country: '🇨🇦 Canada', sources: [
-                { name: 'CRA — Federal & Provincial Tax Rates', url: 'https://www.canada.ca/en/revenue-agency.html' },
+                { name: 'CRA, Federal & Provincial Tax Rates', url: 'https://www.canada.ca/en/revenue-agency.html' },
               ]},
               { country: '🇦🇺 Australia', sources: [
-                { name: 'ATO — Income Tax & Medicare Levy', url: 'https://www.ato.gov.au' },
+                { name: 'ATO, Income Tax & Medicare Levy', url: 'https://www.ato.gov.au' },
               ]},
             ].map((item) => (
               <div key={item.country} className="bg-gray-50 rounded-lg p-4">
@@ -115,11 +115,11 @@ export default function About() {
           <p className="leading-relaxed">
             Tax rates change on a predictable cycle: the IRS publishes inflation adjustments in the autumn for
             the following January, and the UK confirms rates at fiscal events for the tax year starting 6 April.
-            Calculators are updated when the responsible body confirms new figures — not when they are proposed
+            Calculators are updated when the responsible body confirms new figures, not when they are proposed
             or reported. Each calculator and guide carries a &ldquo;Based on …&rdquo; badge naming
             the specific body its figures are based on (HMRC, IRS, SSA, GOV.UK) and the month the page was last
             edited, so you can judge how current it is. It says which authority the figures are built on; it is not a claim that the authority reviewed them. Tools that use a standard
-            financial formula rather than a government-set rate — loan amortisation, the 4% retirement rule —
+            financial formula rather than a government-set rate, loan amortisation, the 4% retirement rule —
             say so directly instead of citing an authority that does not apply.
           </p>
         </section>
@@ -131,7 +131,7 @@ export default function About() {
             <p>
               JoinCalc calculators provide estimates based on standard tax rules and publicly available rates.
               They do not constitute financial, tax, or legal advice, and are not produced by a qualified
-              professional. Individual circumstances vary and tax situations can be complex — always consult a
+              professional. Individual circumstances vary and tax situations can be complex, always consult a
               qualified financial adviser, tax professional or solicitor before making significant financial
               decisions.
             </p>
@@ -147,7 +147,7 @@ export default function About() {
           <h2 className="text-base font-bold text-gray-800 mb-3">How the site is funded</h2>
           <p className="leading-relaxed">
             JoinCalc is funded by advertising. Every calculator is free, there is no premium tier, no account
-            and no paywall, and no lead or mailing list is ever sold — none of which would be possible anyway,
+            and no paywall, and no lead or mailing list is ever sold, none of which would be possible anyway,
             since calculations run entirely in your browser and your numbers are never transmitted or stored.
             Advertising is separate from the calculations: no result, ranking or comparison on this site is
             influenced by an advertiser. Where a page concludes that one option costs less than another, that

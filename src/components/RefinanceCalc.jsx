@@ -88,7 +88,7 @@ export default function RefinanceCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-2">How Mortgage Refinancing Works</h2>
           <p className="leading-relaxed">
-            Refinancing replaces your existing mortgage with a new one — ideally at a lower interest rate, a shorter
+            Refinancing replaces your existing mortgage with a new one, ideally at a lower interest rate, a shorter
             term, or both. You pay closing costs (typically 2–5% of the loan) to do it, so the key question is whether
             the monthly savings outweigh those costs. The <strong>break-even point</strong> is how many months it takes
             for your savings to cover the closing costs; refinance only makes sense if you'll keep the home past it.
@@ -109,7 +109,7 @@ export default function RefinanceCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-2">Worked Example: Is It Worth It?</h2>
           <p className="leading-relaxed">
             Say you owe $300,000 at 7% with 25 years left, and you can refinance to 5.5% over a new 30-year term
-            with $4,000 in closing costs. Your payment drops from about $2,120 to $1,703 — a $417 monthly saving.
+            with $4,000 in closing costs. Your payment drops from about $2,120 to $1,703, a $417 monthly saving.
             Divide the $4,000 of costs by that saving and you break even in about 10 months. If you plan to stay in
             the home longer than that, refinancing pays off. The catch: the fresh 30-year term resets the clock, so
             always compare the <em>total</em> interest of both loans, not just the monthly payment.
@@ -119,10 +119,10 @@ export default function RefinanceCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">Refinancing Mistakes to Avoid</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>Chasing a lower payment by extending the term.</strong> A longer loan can cost more interest overall even at a lower rate — check the lifetime cost.</li>
-            <li><strong>Refinancing right before you move.</strong> If you sell before the break-even point, the closing costs outweigh the savings.</li>
+            <li><strong>Chasing a lower payment by extending the term.</strong> A longer loan can cost more interest overall even at a lower rate, check the lifetime cost.</li>
+            <li>Refinancing right before you move: If you sell before the break-even point, the closing costs outweigh the savings.</li>
             <li><strong>Rolling costs into the loan and ignoring them.</strong> Financing the fees means paying interest on them for decades; factor them into the comparison.</li>
-            <li><strong>Only checking your current lender.</strong> Rates and fees vary widely — get quotes from several lenders and compare the APR.</li>
+            <li>Only checking your current lender: Rates and fees vary widely, get quotes from several lenders and compare the APR.</li>
           </ul>
         </div>
 
@@ -130,7 +130,7 @@ export default function RefinanceCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-3">Frequently Asked Questions</h2>
           <div className="space-y-3">
             {[
-              { q: 'How much does it cost to refinance?', a: 'Closing costs are typically 2–5% of the loan amount — covering appraisal, origination, title and other fees. On a $300,000 loan that\'s roughly $6,000–$15,000, though some lenders offer "no-closing-cost" refinances in exchange for a higher rate.' },
+              { q: 'How much does it cost to refinance?', a: 'Closing costs are typically 2–5% of the loan amount: covering appraisal, origination, title and other fees. On a $300,000 loan that\'s roughly $6,000–$15,000, though some lenders offer "no-closing-cost" refinances in exchange for a higher rate.' },
               { q: 'What is a refinance break-even point?', a: 'It\'s the number of months it takes for your monthly savings to repay the closing costs. If costs are $4,000 and you save $400/month, you break even in 10 months. Refinancing pays off only if you keep the loan beyond that.' },
               { q: 'Does refinancing hurt my credit?', a: 'There\'s a small temporary dip from the hard inquiry and the new account, but it typically recovers within a few months. Rate-shopping within a short window usually counts as a single inquiry.' },
               { q: 'Should I refinance to a longer term?', a: 'A longer term lowers your monthly payment but can increase total interest, even at a lower rate. Compare the lifetime interest of both loans (including closing costs) before deciding.' },

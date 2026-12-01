@@ -219,7 +219,7 @@ export default function FIRECalc() {
           <h2 className="text-base font-bold text-gray-800 mb-2">The Two Levers of FIRE</h2>
           <p className="leading-relaxed">
             Reaching financial independence comes down to just two numbers: your <strong>savings rate</strong> and
-            your <strong>annual spending</strong>. They are linked — cutting spending both lowers the pot you need
+            your <strong>annual spending</strong>. They are linked, cutting spending both lowers the pot you need
             (25× spending) and raises the amount you can save. Someone saving 15% of their income might take 40+
             years to retire, while someone saving 50% can get there in around 17, and a 65% savings rate in roughly
             a decade. That is why the FIRE community obsesses over the savings rate far more than investment returns.
@@ -229,10 +229,10 @@ export default function FIRECalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">Flavours of FIRE</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>Lean FIRE</strong> — a smaller pot (often under $1M) funding a deliberately frugal lifestyle.</li>
-            <li><strong>Fat FIRE</strong> — a larger pot for a comfortable, no-compromise retirement.</li>
-            <li><strong>Coast FIRE</strong> — investing enough early that growth alone reaches your number by traditional retirement age, so you only need to cover current expenses.</li>
-            <li><strong>Barista FIRE</strong> — semi-retiring with part-time work that covers some costs and often provides health cover, letting your investments keep growing.</li>
+            <li><strong>Lean FIRE</strong>, a smaller pot (often under $1M) funding a deliberately frugal lifestyle.</li>
+            <li><strong>Fat FIRE</strong>, a larger pot for a comfortable, no-compromise retirement.</li>
+            <li><strong>Coast FIRE</strong>, investing enough early that growth alone reaches your number by traditional retirement age, so you only need to cover current expenses.</li>
+            <li><strong>Barista FIRE</strong>, semi-retiring with part-time work that covers some costs and often provides health cover, letting your investments keep growing.</li>
           </ul>
         </div>
 
@@ -243,7 +243,7 @@ export default function FIRECalc() {
               { q: 'What is the 4% rule?', a: 'The 4% rule (also called the Safe Withdrawal Rate) states that you can withdraw 4% of your portfolio in year one of retirement, then adjust for inflation each year. Based on historical data, this strategy has a high probability of lasting 30+ years without running out of money.' },
               { q: 'What savings rate do I need to retire early?', a: 'Your savings rate is the key driver of FIRE. A 50% savings rate means you can retire in about 17 years. A 75% savings rate cuts that to just 7 years. Even going from a 10% to a 20% savings rate can shave 10+ years off your working life.' },
               { q: 'Does the FIRE calculator account for inflation?', a: 'The 4% rule already incorporates a historical inflation adjustment. However, if you want to be more conservative in the current environment, you can increase your target multiple to 30x (3.3% withdrawal rate) or 33x (3% withdrawal rate).' },
-              { q: 'Can I achieve FIRE in the UK?', a: 'Yes — FIRE is very achievable in the UK. Key tools include ISAs (£20,000/year tax-free), SIPPs (pension with tax relief), and low-cost index funds. The UK State Pension (£11,973/yr from 2026) also reduces how much you need to save.' },
+              { q: 'Can I achieve FIRE in the UK?', a: 'Yes, FIRE is very achievable in the UK. Key tools include ISAs (£20,000/year tax-free), SIPPs (pension with tax relief), and low-cost index funds. The UK State Pension (£11,973/yr from 2026) also reduces how much you need to save.' },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-lg p-4">
                 <p className="font-semibold text-gray-700 mb-1">{item.q}</p>

@@ -67,7 +67,7 @@ export default function CorporationTaxCalc() {
           Estimate your Corporation Tax liability including Marginal Relief for profits between £50,000 and £250,000.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ 2026/27 rates — 19% small profits | 25% main rate | Marginal Relief
+          ✓ 2026/27 rates, 19% small profits | 25% main rate | Marginal Relief
         </p>
       </div>
 
@@ -92,7 +92,7 @@ export default function CorporationTaxCalc() {
             Associated Companies <span className="text-gray-400 font-normal">(optional)</span>
           </label>
           <p className="text-xs text-gray-400 mb-1">
-            Number of other companies under common control — divides the rate limits
+            Number of other companies under common control, divides the rate limits
           </p>
           <input type="number" min="0" value={associated} onChange={e => setAssociated(e.target.value)}
             placeholder="0"
@@ -197,14 +197,14 @@ export default function CorporationTaxCalc() {
           <p className="leading-relaxed">
             Marginal Relief prevents a cliff-edge jump from 19% to 25% for profits between £50,000
             and £250,000. It is calculated as: 3/200 × (£250,000 − your profit). This means a company
-            with £150,000 profit pays an effective rate of about 22.5% — not a sudden jump to 25%.
+            with £150,000 profit pays an effective rate of about 22.5%, not a sudden jump to 25%.
           </p>
         </div>
 
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-2">What Counts as Taxable Profit</h2>
           <p className="leading-relaxed mb-3">
-            Corporation tax is charged on profit, not turnover — and the profit figure HMRC uses is not always
+            Corporation tax is charged on profit, not turnover, and the profit figure HMRC uses is not always
             the one in your accounts. You deduct allowable business expenses incurred wholly and exclusively for
             the trade, then adjust for items treated differently for tax.
           </p>
@@ -229,7 +229,7 @@ export default function CorporationTaxCalc() {
             transition, so a company earning £51,000 is not suddenly taxed at 25% on everything. What actually
             happens is subtler and worth understanding: the relief tapers away across the £50,000–£250,000 band,
             which means profit inside that range is effectively taxed at about <strong>26.5%</strong> at the
-            margin — higher than the 25% main rate itself.
+            margin, higher than the 25% main rate itself.
           </p>
           <p className="leading-relaxed mb-3">
             That is the practical consequence: for a company in that band, an extra £1,000 of profit costs more
@@ -238,7 +238,7 @@ export default function CorporationTaxCalc() {
           </p>
           <p className="leading-relaxed">
             Both thresholds are divided by the number of associated companies. If you control two companies, the
-            small profits rate applies only up to £25,000 each rather than £50,000 — a rule that regularly
+            small profits rate applies only up to £25,000 each rather than £50,000, a rule that regularly
             surprises anyone who set up a second company for a separate venture.
           </p>
         </div>
@@ -253,7 +253,7 @@ export default function CorporationTaxCalc() {
           </p>
           <p className="leading-relaxed">
             Larger companies with profits above £1.5 million pay in quarterly instalments instead. Interest runs
-            on late payment from the due date, and HMRC pays credit interest on tax paid early — modest, but it
+            on late payment from the due date, and HMRC pays credit interest on tax paid early, modest, but it
             makes paying ahead of the deadline no worse than neutral. If a company makes a loss, it can often be
             carried back against the previous year's profit to generate a refund, which is worth checking before
             simply carrying it forward.
@@ -270,11 +270,11 @@ export default function CorporationTaxCalc() {
               },
               {
                 q: 'What counts as taxable profit?',
-                a: 'Taxable profit is your company\'s income minus allowable business expenses, capital allowances, and any available reliefs such as R&D tax credits. It is not the same as your accounting profit — certain items (like depreciation) are not allowable for tax.',
+                a: 'Taxable profit is your company\'s income minus allowable business expenses, capital allowances, and any available reliefs such as R&D tax credits. It is not the same as your accounting profit, certain items (like depreciation) are not allowable for tax.',
               },
               {
                 q: 'What is an associated company?',
-                a: 'An associated company is another company under common control — for example, if you own two companies, each is associated with the other. Associated companies cause the £50,000 and £250,000 profit limits to be divided equally, which can push you into a higher rate band sooner.',
+                a: 'An associated company is another company under common control, for example, if you own two companies, each is associated with the other. Associated companies cause the £50,000 and £250,000 profit limits to be divided equally, which can push you into a higher rate band sooner.',
               },
               {
                 q: 'Do I need to file a Corporation Tax return if I make a loss?',
@@ -292,9 +292,9 @@ export default function CorporationTaxCalc() {
         <div className="bg-gray-50 rounded-xl p-4 text-xs text-gray-500 space-y-1">
           <p className="font-semibold text-gray-600">Official Sources</p>
           <a href="https://www.gov.uk/corporation-tax-rates" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ GOV.UK — Corporation Tax rates</a>
+            className="block text-indigo-500 hover:underline">↗ GOV.UK, Corporation Tax rates</a>
           <a href="https://www.gov.uk/guidance/marginal-relief-for-corporation-tax" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ GOV.UK — Marginal Relief guidance</a>
+            className="block text-indigo-500 hover:underline">↗ GOV.UK, Marginal Relief guidance</a>
         </div>
       </div>
     </div>

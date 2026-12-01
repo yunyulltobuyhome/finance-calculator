@@ -89,3 +89,38 @@ test('bracketTax is continuous across every bracket edge', () => {
     assert.ok(d > 0 && d < 1, `jump at ${b.max}`)
   }
 })
+
+import { buyVsRent } from '../src/lib/buyVsRent.js'
+const base = { homePrice: 400000, downPayment: 80000, interestRate: 6.5, loanTerm: 30, monthlyRent: 2000,
+  rentIncrease: 3, homeAppreciation: 3, propertyTax: 1.2, maintenance: 1, insurance: 100, years: 30 }
+
+test('buy vs rent: amortised balance reaches zero at end of term', () => {
+  // standard payment on 320,000 @ 6.5% / 30y is 2,022.62; equity at year 30 = full home value
+  const r = buyVsRent(base)
+  const hv30 = Math.round(400000 * 1.03 ** 30)
+  assert.equal(r.years[29].equity, hv30)
+})
+
+test('buy vs rent: year-1 equity reflects real amortisation, not straight-line', () => {
+  // after 12 payments of 2,022.62 on 320,000 @ 6.5%, principal repaid is ~3,577
+  const eq1 = buyVsRent(base).years[0].equity
+  const expected = Math.round(400000 * 1.03 - (320000 - 3577))
+  assert.ok(Math.abs(eq1 - expected) < 50, `equity ${eq1} vs ~${expected}`)
+})
+
+test('buy vs rent: 0% rent increase does not break', () => {
+  const r = buyVsRent({ ...base, rentIncrease: 0, years: 5 })
+  assert.equal(r.rentCost, 2000 * 12 * 5)
+})
+
+test('buy vs rent: verdict compares cost with cost', () => {
+  const r = buyVsRent(base)
+  assert.equal(r.difference, r.rentCost - r.buyNetCost)
+  assert.ok(r.breakEvenYear === null || r.years[r.breakEvenYear - 1].buyNetCost < r.years[r.breakEvenYear - 1].rentCost)
+})
+
+test('buy vs rent: transaction costs push the break-even year later', () => {
+  const none = buyVsRent({ ...base, buyingCosts: 0, sellingCosts: 0 }).breakEvenYear
+  const real = buyVsRent({ ...base, buyingCosts: 3, sellingCosts: 5 }).breakEvenYear
+  assert.ok(real > none, `${real} should be later than ${none}`)
+})

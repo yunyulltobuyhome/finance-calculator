@@ -289,7 +289,7 @@ export default function SalaryCalc() {
 
           {/* The differentiator: what a pre-tax contribution actually costs you.
               Because the marginal rate here is accurate (state / NI / taper),
-              the "true cost" is too — most calculators only approximate it. */}
+              the "true cost" is too, most calculators only approximate it. */}
           {result.contributionImpact && (
             <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-4 mb-3">
               <p className="text-sm font-semibold text-emerald-800 mb-2">{RETIREMENT_LABEL[country]} impact</p>
@@ -381,7 +381,7 @@ export default function SalaryCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-2">How Much Tax Will I Pay on My Salary?</h2>
           <p className="leading-relaxed">
             Your take-home pay depends on your gross salary, country, and filing status.
-            All countries use progressive tax systems — meaning higher income is taxed at higher rates.
+            All countries use progressive tax systems, meaning higher income is taxed at higher rates.
             This calculator shows your net pay after income tax, social security, and other mandatory deductions.
           </p>
         </div>
@@ -420,10 +420,10 @@ export default function SalaryCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-2">Gross Pay vs Take-Home Pay</h2>
           <p className="leading-relaxed">
-            Your <strong>gross</strong> salary is the headline figure in your job offer — before anything is taken
+            Your <strong>gross</strong> salary is the headline figure in your job offer, before anything is taken
             off. Your <strong>take-home</strong> (net) pay is what actually lands in your bank account after income
             tax, and social contributions like National Insurance (UK) or Social Security and Medicare (US). Because
-            tax is banded, a pay rise is never taxed at your full marginal rate on the whole salary — only the slice
+            tax is banded, a pay rise is never taxed at your full marginal rate on the whole salary, only the slice
             in each higher band is. That is why doubling your gross salary does not double your take-home.
           </p>
         </div>
@@ -431,10 +431,10 @@ export default function SalaryCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">What Else Comes Out of Your Pay</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>Pension / retirement contributions.</strong> Workplace pension or 401(k) contributions reduce your take-home now but build long-term savings, often with an employer match and tax relief.</li>
-            <li><strong>Student loan repayments.</strong> In the UK these are a percentage of income above a threshold; in the US they are separate from payroll. Either way they lower disposable income.</li>
-            <li><strong>State and local taxes (US).</strong> This calculator uses federal figures; states like California or New York add their own income tax, while Texas and Florida have none.</li>
-            <li><strong>Benefits in kind.</strong> Perks such as a company car or private medical cover can be taxed through your code, quietly lowering your net pay.</li>
+            <li>Pension / retirement contributions: Workplace pension or 401(k) contributions reduce your take-home now but build long-term savings, often with an employer match and tax relief.</li>
+            <li>Student loan repayments: In the UK these are a percentage of income above a threshold; in the US they are separate from payroll. Either way they lower disposable income.</li>
+            <li>State and local taxes (US): This calculator uses federal figures; states like California or New York add their own income tax, while Texas and Florida have none.</li>
+            <li>Benefits in kind: Perks such as a company car or private medical cover can be taxed through your code, quietly lowering your net pay.</li>
           </ul>
         </div>
 
@@ -442,10 +442,10 @@ export default function SalaryCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-3">Frequently Asked Questions</h2>
           <div className="space-y-3">
             {[
-              { q: 'What is take-home pay?', a: 'Take-home pay (also called net pay) is your salary after all deductions — income tax, social security, national insurance, and other mandatory contributions. It\'s the actual amount deposited into your bank account each payday.' },
+              { q: 'What is take-home pay?', a: 'Take-home pay (also called net pay) is your salary after all deductions, income tax, social security, national insurance, and other mandatory contributions. It\'s the actual amount deposited into your bank account each payday.' },
               { q: 'How much tax do I pay on $100,000 in the US?', a: 'On a $100,000 salary (2026 brackets, single, after the $16,100 standard deduction), federal income tax is about $13,400, plus Social Security (6.2%) and Medicare (1.45%). State tax is on top and varies: in California it is roughly $5,300, giving total deductions near $26,300 and take-home around $73,700. In no-income-tax states like Texas or Florida there is no state line, so take-home is closer to $79,000.' },
-              { q: 'How much does a 401(k) or pension contribution reduce my paycheck?', a: 'Less than the amount you contribute, because it comes out before tax. Enter a contribution percentage above and the calculator shows the "true cost" — for example, if you are in a 30% marginal band, every $100 into a 401(k) only lowers your take-home by about $70. In the UK, salary-sacrifice pension also cuts National Insurance, and if it brings your income back under £100,000 it restores the tapered personal allowance, so £100 in can cost as little as £38 of take-home.' },
-              { q: 'What is the difference between my effective and marginal tax rate?', a: 'Your effective rate is total tax as a share of your whole salary. Your marginal rate is what you pay on the next pound or dollar you earn — it is always higher, and it is the number that tells you what a pay rise is really worth or how much a pension contribution saves. Both are shown with every result above.' },
+              { q: 'How much does a 401(k) or pension contribution reduce my paycheck?', a: 'Less than the amount you contribute, because it comes out before tax. Enter a contribution percentage above and the calculator shows the "true cost", for example, if you are in a 30% marginal band, every $100 into a 401(k) only lowers your take-home by about $70. In the UK, salary-sacrifice pension also cuts National Insurance, and if it brings your income back under £100,000 it restores the tapered personal allowance, so £100 in can cost as little as £38 of take-home.' },
+              { q: 'What is the difference between my effective and marginal tax rate?', a: 'Your effective rate is total tax as a share of your whole salary. Your marginal rate is what you pay on the next pound or dollar you earn, it is always higher, and it is the number that tells you what a pay rise is really worth or how much a pension contribution saves. Both are shown with every result above.' },
               { q: 'What is the UK personal allowance for 2026?', a: 'The personal allowance for 2026/27 is £12,570. You pay no income tax on earnings below this amount. Above £12,570, you pay 20% basic rate, 40% higher rate (above £50,270), and 45% additional rate (above £125,140).' },
               { q: 'How does Australian tax work?', a: 'Australia uses a progressive tax system with a tax-free threshold of A$18,200. Rates range from 19% to 45%. A Medicare levy of 2% applies to most taxpayers. Employers also contribute 11.5% of your salary to your superannuation (pension) fund in 2026.' },
             ].map((item, i) => (

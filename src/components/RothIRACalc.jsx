@@ -123,7 +123,7 @@ export default function RothIRACalc() {
           Compare Roth and Traditional IRA projected values based on your tax situation and timeline.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ 2026 IRS limits — $7,000 (under 50) | $8,000 (age 50+)
+          ✓ 2026 IRS limits, $7,000 (under 50) | $8,000 (age 50+)
         </p>
       </div>
 
@@ -169,7 +169,7 @@ export default function RothIRACalc() {
             Annual Income (MAGI)
           </label>
           <p className="text-xs text-gray-400 mb-1">
-            Modified Adjusted Gross Income — affects Roth eligibility and Traditional deductibility
+            Modified Adjusted Gross Income, affects Roth eligibility and Traditional deductibility
           </p>
           <div className="relative">
             <span className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-500">$</span>
@@ -251,7 +251,7 @@ export default function RothIRACalc() {
           {!result.rothEligibility.eligible && (
             <div className="bg-red-50 border border-red-200 rounded-xl p-3 text-xs text-red-700">
               ⚠️ Your income of {fmt(result.inc)} exceeds the 2026 Roth IRA limit for {filingStatus === 'single' ? 'single filers' : 'your filing status'}.
-              You may not be able to contribute directly to a Roth IRA — consider a backdoor Roth conversion (consult a tax adviser).
+              You may not be able to contribute directly to a Roth IRA, consider a backdoor Roth conversion (consult a tax adviser).
             </div>
           )}
           {result.rothEligibility.reduced && (
@@ -263,7 +263,7 @@ export default function RothIRACalc() {
           {result.traditionalDeductible === false && (
             <div className="bg-yellow-50 border border-yellow-200 rounded-xl p-3 text-xs text-yellow-700">
               ℹ️ At your income level, Traditional IRA contributions may not be tax-deductible (covered by workplace plan).
-              A non-deductible Traditional IRA or Roth IRA may be more appropriate — consult a tax adviser.
+              A non-deductible Traditional IRA or Roth IRA may be more appropriate, consult a tax adviser.
             </div>
           )}
 
@@ -273,7 +273,7 @@ export default function RothIRACalc() {
               📊 Based on your inputs, {result.rothBetter ? 'Roth IRA' : 'Traditional IRA'} projects a higher after-tax value
             </p>
             <p className="text-xs text-gray-500 mb-3">
-              Estimated difference: {fmt(result.difference)} at retirement (illustrative — see disclaimer below)
+              Estimated difference: {fmt(result.difference)} at retirement (illustrative, see disclaimer below)
             </p>
             <div className="grid grid-cols-2 gap-3">
               <div className={`rounded-lg p-3 border ${result.rothBetter ? 'bg-blue-100 border-blue-300' : 'bg-white border-gray-200'}`}>
@@ -317,7 +317,7 @@ export default function RothIRACalc() {
               Based on these projections, if your retirement tax rate is above approximately{' '}
               <strong>{result.breakEvenRate}%</strong>, Roth IRA may produce a higher after-tax outcome.
               If it is below that rate, Traditional IRA may be more favourable.
-              This is a simplified estimate — actual outcomes depend on many variables.
+              This is a simplified estimate, actual outcomes depend on many variables.
             </p>
           </div>
 
@@ -328,7 +328,7 @@ export default function RothIRACalc() {
             <p>• Roth income phase-out (MFJ): $236,000 – $246,000</p>
             <p>• Roth withdrawals: tax-free after age 59½ (5-year rule applies)</p>
             <p>• Traditional: RMDs required from age 73</p>
-            <p>• You can contribute to both IRA types — total cannot exceed annual limit</p>
+            <p>• You can contribute to both IRA types, total cannot exceed annual limit</p>
           </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-800">
@@ -389,7 +389,7 @@ export default function RothIRACalc() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-400 mt-2">Source: IRS Publication 590-A (2026). Rules are complex — verify with a tax professional.</p>
+          <p className="text-xs text-gray-400 mt-2">Source: IRS Publication 590-A (2026). Rules are complex, verify with a tax professional.</p>
         </div>
 
         <div>
@@ -398,11 +398,11 @@ export default function RothIRACalc() {
             {[
               {
                 q: 'Should I choose Roth or Traditional IRA?',
-                a: 'A common rule of thumb: if you expect to be in a higher tax bracket in retirement than you are now, Roth may be more advantageous. If you expect to be in a lower bracket, Traditional may save more overall. Young earners early in their careers often favour Roth; higher earners approaching peak salary may lean Traditional. This is a personal decision with many variables — a financial adviser can help model your specific situation.',
+                a: 'A common rule of thumb: if you expect to be in a higher tax bracket in retirement than you are now, Roth may be more advantageous. If you expect to be in a lower bracket, Traditional may save more overall. Young earners early in their careers often favour Roth; higher earners approaching peak salary may lean Traditional. This is a personal decision with many variables, a financial adviser can help model your specific situation.',
               },
               {
                 q: 'What is the 2026 Roth IRA income limit?',
-                a: 'For 2026, single filers can contribute to a Roth IRA if their MAGI is below $150,000 (phase-out begins). The ability to contribute phases out completely at $165,000. For married filing jointly, the phase-out range is $236,000 to $246,000. If your income exceeds these limits, a backdoor Roth IRA conversion may be an option — consult a tax adviser.',
+                a: 'For 2026, single filers can contribute to a Roth IRA if their MAGI is below $150,000 (phase-out begins). The ability to contribute phases out completely at $165,000. For married filing jointly, the phase-out range is $236,000 to $246,000. If your income exceeds these limits, a backdoor Roth IRA conversion may be an option, consult a tax adviser.',
               },
               {
                 q: 'Can I contribute to both a Roth and Traditional IRA?',
@@ -424,11 +424,11 @@ export default function RothIRACalc() {
         <div className="bg-gray-50 rounded-xl p-4 text-xs text-gray-500 space-y-1">
           <p className="font-semibold text-gray-600">Official Sources</p>
           <a href="https://www.irs.gov/retirement-plans/ira-contribution-limits" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ IRS — IRA Contribution Limits 2026</a>
+            className="block text-indigo-500 hover:underline">↗ IRS, IRA Contribution Limits 2026</a>
           <a href="https://www.irs.gov/retirement-plans/roth-iras" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ IRS — Roth IRAs</a>
+            className="block text-indigo-500 hover:underline">↗ IRS, Roth IRAs</a>
           <a href="https://www.irs.gov/retirement-plans/traditional-iras" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ IRS — Traditional IRAs</a>
+            className="block text-indigo-500 hover:underline">↗ IRS, Traditional IRAs</a>
         </div>
       </div>
     </div>

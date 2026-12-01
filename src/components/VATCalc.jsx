@@ -35,7 +35,7 @@ export default function VATCalc() {
       <div className="mb-6">
         <h1 className="text-xl font-bold text-gray-800 mb-1">UK VAT Calculator 2026</h1>
         <p className="text-sm text-gray-500">Add VAT to a net price or work out the VAT in a gross (VAT-inclusive) price.</p>
-        <p className="text-xs text-gray-400 mt-1">✓ Standard 20% · Reduced 5% · Zero 0% — UK rates</p>
+        <p className="text-xs text-gray-400 mt-1">✓ Standard 20% · Reduced 5% · Zero 0%, UK rates</p>
       </div>
 
       <div className="space-y-4">
@@ -119,7 +119,7 @@ export default function VATCalc() {
           <p className="leading-relaxed">
             VAT (Value Added Tax) in the UK is charged at a standard rate of 20%. To <strong>add VAT</strong> to a
             net price, multiply it by 1.20. To <strong>remove VAT</strong> from a VAT-inclusive (gross) price,
-            divide by 1.20 — not subtract 20%, which is a common mistake. For example, £120 including 20% VAT
+            divide by 1.20, not subtract 20%, which is a common mistake. For example, £120 including 20% VAT
             contains £20 of VAT (£120 ÷ 1.2 = £100 net), not £24.
           </p>
         </div>
@@ -167,10 +167,10 @@ export default function VATCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">Common VAT Mistakes to Avoid</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>Subtracting 20% to remove VAT.</strong> Taking 20% off a gross price is wrong. £120 minus 20% is £96, but the correct net is £100 (£120 ÷ 1.2). Always divide by 1.2, don&apos;t subtract.</li>
-            <li><strong>Confusing zero-rated and exempt.</strong> Zero-rated goods are taxable at 0% and a business can still reclaim its input VAT; exempt goods are outside VAT entirely and input VAT generally cannot be reclaimed.</li>
-            <li><strong>Forgetting the registration threshold.</strong> Once VAT-taxable turnover passes the threshold (£90,000), registration is compulsory — missing it can mean backdated VAT and penalties.</li>
-            <li><strong>Applying VAT to VAT-inclusive prices.</strong> Adding 20% to a price that already includes VAT double-charges the tax.</li>
+            <li>Subtracting 20% to remove VAT: Taking 20% off a gross price is wrong. £120 minus 20% is £96, but the correct net is £100 (£120 ÷ 1.2). Always divide by 1.2, don&apos;t subtract.</li>
+            <li>Confusing zero-rated and exempt: Zero-rated goods are taxable at 0% and a business can still reclaim its input VAT; exempt goods are outside VAT entirely and input VAT generally cannot be reclaimed.</li>
+            <li>Forgetting the registration threshold: Once VAT-taxable turnover passes the threshold (£90,000), registration is compulsory, missing it can mean backdated VAT and penalties.</li>
+            <li>Applying VAT to VAT-inclusive prices: Adding 20% to a price that already includes VAT double-charges the tax.</li>
           </ul>
         </div>
 
@@ -183,7 +183,7 @@ export default function VATCalc() {
               { q: 'What is the VAT registration threshold?', a: 'A business must register for VAT once its VAT-taxable turnover exceeds the registration threshold (£90,000 as of 2024, the latest confirmed figure). You can also register voluntarily below the threshold to reclaim VAT on purchases.' },
               { q: 'Is VAT the same as sales tax?', a: 'They are similar consumer taxes but VAT is collected at each stage of the supply chain, with businesses reclaiming VAT on their inputs, whereas US-style sales tax is charged only at the final sale.' },
               { q: 'Can I claim VAT back?', a: 'VAT-registered businesses can reclaim the VAT they pay on eligible business purchases (input VAT) by offsetting it against the VAT they charge customers (output VAT). Consumers and non-registered businesses generally cannot reclaim VAT.' },
-              { q: 'Is there VAT on second-hand goods?', a: 'Often yes, but many second-hand items are sold under the VAT Margin Scheme, where VAT is charged only on the seller’s profit margin rather than the full selling price — which is why used-goods dealers may not show VAT separately.' },
+              { q: 'Is there VAT on second-hand goods?', a: 'Often yes, but many second-hand items are sold under the VAT Margin Scheme, where VAT is charged only on the seller’s profit margin rather than the full selling price, which is why used-goods dealers may not show VAT separately.' },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-lg p-4">
                 <p className="font-semibold text-gray-700 mb-1">{item.q}</p>

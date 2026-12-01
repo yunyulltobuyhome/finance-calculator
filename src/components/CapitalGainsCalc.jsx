@@ -331,7 +331,7 @@ export default function CapitalGainsCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-2">Gains Stack on Top of Your Income</h2>
           <p className="leading-relaxed mb-3">
             This is the mechanic that surprises people most, and it is why the same gain produces a different
-            bill for two different people. A capital gain is not taxed in isolation — it sits on top of your
+            bill for two different people. A capital gain is not taxed in isolation, it sits on top of your
             other income, and the rate depends on where it lands once stacked.
           </p>
           <p className="leading-relaxed mb-3">
@@ -352,14 +352,14 @@ export default function CapitalGainsCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-2">Timing Is the Largest Lever You Control</h2>
           <p className="leading-relaxed mb-3">
-            You rarely choose the size of a gain, but you usually choose when to realise it — and that decision
+            You rarely choose the size of a gain, but you usually choose when to realise it, and that decision
             moves the tax more than anything else:
           </p>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed mb-3">
-            <li><strong>Hold past one year (US).</strong> Selling at 364 days makes the gain short-term, taxed as ordinary income at up to 37%. Selling at 366 days caps it at 20% and often 15%. Nothing else about the transaction changes.</li>
-            <li><strong>Use each year's allowance (UK).</strong> The £3,000 exemption cannot be carried forward — unused, it is simply lost. Splitting a large disposal across two tax years captures it twice.</li>
-            <li><strong>Realise in a low-income year.</strong> A career break, a sabbatical or a year of self-employment losses can drop you into a lower CGT band, sometimes the US 0% band entirely.</li>
-            <li><strong>Harvest losses.</strong> Losses on other assets offset gains in the same year. In the UK unused losses can be carried forward indefinitely once reported to HMRC.</li>
+            <li>Hold past one year (US): Selling at 364 days makes the gain short-term, taxed as ordinary income at up to 37%. Selling at 366 days caps it at 20% and often 15%. Nothing else about the transaction changes.</li>
+            <li>Use each year's allowance (UK): The £3,000 exemption cannot be carried forward, unused, it is simply lost. Splitting a large disposal across two tax years captures it twice.</li>
+            <li>Realise in a low-income year: A career break, a sabbatical or a year of self-employment losses can drop you into a lower CGT band, sometimes the US 0% band entirely.</li>
+            <li>Harvest losses: Losses on other assets offset gains in the same year. In the UK unused losses can be carried forward indefinitely once reported to HMRC.</li>
           </ul>
           <p className="leading-relaxed">
             Married couples have an additional option: transfers between spouses are exempt in both countries, so
@@ -373,14 +373,14 @@ export default function CapitalGainsCalc() {
           <p className="leading-relaxed mb-3">
             A common and expensive assumption is that tax is only due when money reaches your bank account. Both
             HMRC and the IRS treat a disposal far more broadly: selling, gifting to anyone other than a spouse,
-            swapping one asset for another, or spending an asset all count. Crypto is the clearest case — trading
+            swapping one asset for another, or spending an asset all count. Crypto is the clearest case, trading
             one token for another, or paying for something with it, is a taxable event even though no currency
             was withdrawn.
           </p>
           <p className="leading-relaxed">
             Two further points catch people out. A main residence is generally exempt in the UK under Private
             Residence Relief and benefits from a large exclusion in the US, but second homes and buy-to-let
-            property are fully within scope — and UK residential property gains must be reported and paid within
+            property are fully within scope, and UK residential property gains must be reported and paid within
             60 days of completion, not at the next self-assessment deadline. High earners in the US should also
             expect the 3.8% Net Investment Income Tax on top once income exceeds $200,000 single or $250,000
             married.
@@ -393,7 +393,7 @@ export default function CapitalGainsCalc() {
             {[
               { q: 'How do I reduce capital gains tax in the US?', a: 'Hold assets for more than one year to qualify for lower long-term rates (0%, 15%, or 20%). Use tax-advantaged accounts like 401(k)s and IRAs where gains are not taxed. If your income is below $49,450 (single) or $98,900 (MFJ) in 2026, you may owe 0% on long-term gains.' },
               { q: 'What is the UK CGT allowance for 2026?', a: 'The Annual Exempt Amount for 2026/27 is £3,000. Gains below this threshold are completely tax-free. This has fallen sharply from £12,300 in 2022/23, making tax planning more important.' },
-              { q: 'Do I pay CGT on cryptocurrency?', a: 'Yes — in both the US and UK, cryptocurrency is treated as a capital asset. Selling, swapping, or spending crypto triggers a taxable event. In the UK, HMRC explicitly confirms that crypto gains are subject to CGT.' },
+              { q: 'Do I pay CGT on cryptocurrency?', a: 'Yes, in both the US and UK, cryptocurrency is treated as a capital asset. Selling, swapping, or spending crypto triggers a taxable event. In the UK, HMRC explicitly confirms that crypto gains are subject to CGT.' },
               { q: 'What is the NIIT?', a: 'The Net Investment Income Tax (NIIT) adds 3.8% on investment income for high earners. In 2026, it applies if your Modified AGI exceeds $200,000 (single) or $250,000 (married filing jointly).' },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-lg p-4">

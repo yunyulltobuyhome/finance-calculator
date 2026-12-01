@@ -71,7 +71,7 @@ const CALC_GUIDE = {
   '/debt-consolidation': { slug: 'how-to-pay-off-credit-card-debt-fast', label: 'How to pay off credit card debt fast' },
 }
 
-const DISCLAIMER = "Results are estimates only and do not constitute financial, tax, or legal advice. Tax laws change frequently — always verify with official sources (IRS, HMRC) and consult a qualified professional before making decisions."
+const DISCLAIMER = "Results are estimates only and do not constitute financial, tax, or legal advice. Tax laws change frequently, always verify with official sources (IRS, HMRC) and consult a qualified professional before making decisions."
 
 const NAV = [
   {
@@ -79,16 +79,16 @@ const NAV = [
     items: [
       {
         label: 'Stamp Duty', path: '/stamp-duty',
-        title: "Stamp Duty Calculator UK 2026 — Instant & Free | JoinCalc",
-        description: "See exactly what stamp duty you'll pay in seconds — 2026 SDLT bands, first-time buyer relief and the second-home surcharge. Free, no sign-up.",
+        title: "Stamp Duty Calculator UK 2026: Instant & Free | JoinCalc",
+        description: "See exactly what stamp duty you'll pay in seconds, 2026 SDLT bands, first-time buyer relief and the second-home surcharge. Free, no sign-up.",
         keywords: 'stamp duty calculator 2026, UK SDLT calculator, stamp duty land tax, first time buyer stamp duty',
         lastUpdated: 'April 2025',
         source: "HMRC",
       },
       {
         label: 'Capital Gains', path: '/capital-gains',
-        title: "Capital Gains Tax Calculator 2026 — US & UK | JoinCalc",
-        description: "Work out your exact CGT bill in seconds for shares, property or crypto — 2026 US & UK rates and allowances built in. Free, no sign-up.",
+        title: "Capital Gains Tax Calculator 2026: US & UK | JoinCalc",
+        description: "Work out your exact CGT bill in seconds for shares, property or crypto, 2026 US & UK rates and allowances built in. Free, no sign-up.",
         keywords: 'capital gains tax calculator 2026, UK CGT calculator, US capital gains tax, long term capital gains',
         lastUpdated: 'January 2026',
         source: "HMRC & IRS",
@@ -96,7 +96,7 @@ const NAV = [
       {
         label: 'Inheritance Tax', path: '/inheritance-tax',
         title: "Inheritance Tax Calculator 2026 (UK & US) | JoinCalc",
-        description: "Estimate inheritance tax in seconds — UK nil-rate band & RNRB or the $15M US exemption, with a full breakdown. Free and anonymous.",
+        description: "Estimate inheritance tax in seconds, UK nil-rate band & RNRB or the $15M US exemption, with a full breakdown. Free and anonymous.",
         keywords: 'inheritance tax calculator 2026, UK IHT calculator, US estate tax calculator, nil rate band',
         lastUpdated: 'July 2025',
         source: "HMRC & IRS",
@@ -120,15 +120,15 @@ const NAV = [
       {
         label: 'Corporation Tax', path: '/corporation-tax',
         title: "Corporation Tax Calculator UK 2026/27 | JoinCalc",
-        description: "Work out your company's 2026/27 Corporation Tax in seconds — 19% and 25% rates with Marginal Relief calculated for you. Free, no sign-up.",
+        description: "Work out your company's 2026/27 Corporation Tax in seconds, 19% and 25% rates with Marginal Relief calculated for you. Free, no sign-up.",
         keywords: 'corporation tax calculator UK 2026, UK company tax calculator, marginal relief calculator, small profits rate 2026',
         lastUpdated: 'April 2026',
         source: "HMRC",
       },
       {
         label: 'VAT', path: '/vat',
-        title: "VAT Calculator UK — Add or Remove VAT Instantly | JoinCalc",
-        description: "Add or strip UK VAT in one click at 20%, 5% or 0% — see the net, VAT and gross instantly, without the common ÷1.2 mistake. Free tool.",
+        title: "VAT Calculator UK: Add or Remove VAT Instantly | JoinCalc",
+        description: "Add or strip UK VAT in one click at 20%, 5% or 0%, see the net, VAT and gross instantly, without the common ÷1.2 mistake. Free tool.",
         keywords: 'vat calculator uk, add vat calculator, remove vat calculator, 20% vat calculator, how to work out vat',
         lastUpdated: 'June 2026',
         source: "HMRC",
@@ -140,24 +140,24 @@ const NAV = [
     items: [
       {
         label: 'Buy vs Rent', path: '/buy-vs-rent',
-        title: "Buy vs Rent Calculator — Which Saves You More? | JoinCalc",
-        description: "Renting or buying: which leaves you better off? Compare the true long-term costs for the US, UK, Canada & Australia in seconds. Free.",
-        keywords: 'buy vs rent calculator, rent or buy calculator, should I buy or rent',
+        title: "Rent vs Buy Calculator: The Year Buying Pays Off | JoinCalc",
+        description: "Find the year buying overtakes renting. Counts stamp duty or closing costs, selling fees and real mortgage amortisation, not just the monthly payment.",
+        keywords: 'rent vs buy calculator, buy vs rent calculator, rent or buy break even, should I buy or rent',
         lastUpdated: 'June 2026',
         source: "standard cost-comparison methodology",
       },
       {
         label: 'Mortgage', path: '/mortgage',
         title: "How Much Can I Borrow? Mortgage Calculator 2026 | JoinCalc",
-        description: "See how much mortgage you could borrow in seconds — UK income multiples (4–5.5x) and the US DTI method side by side. Free, no sign-up.",
+        description: "See how much mortgage you could borrow in seconds, UK income multiples (4–5.5x) and the US DTI method side by side. Free, no sign-up.",
         keywords: 'mortgage affordability calculator 2026, how much can I borrow, mortgage calculator UK',
         lastUpdated: 'June 2026',
         source: "standard DTI & income-multiple methodology",
       },
       {
         label: 'Refinance', path: '/refinance',
-        title: "Refinance Calculator — Should I Refinance? | JoinCalc",
-        description: "See your new payment, monthly savings and exact break-even month before you refinance — plus lifetime interest compared. Free & instant.",
+        title: "Refinance Calculator: Should I Refinance? | JoinCalc",
+        description: "See your new payment, monthly savings and exact break-even month before you refinance, plus lifetime interest compared. Free & instant.",
         keywords: 'mortgage refinance calculator, refinance calculator, should i refinance, refinance break even calculator, refinance savings',
         lastUpdated: 'June 2026',
         source: "standard amortization methodology",
@@ -169,16 +169,16 @@ const NAV = [
     items: [
       {
         label: 'FIRE', path: '/fire',
-        title: "FIRE Calculator — When Can I Retire Early? | JoinCalc",
-        description: "Find your FIRE number and the age you could retire early, using the 4% rule and your real savings rate. Takes 30 seconds — free, no sign-up.",
+        title: "FIRE Calculator: When Can I Retire Early? | JoinCalc",
+        description: "Find your FIRE number and the age you could retire early, using the 4% rule and your real savings rate. Takes 30 seconds, free, no sign-up.",
         keywords: 'FIRE calculator, financial independence retire early, FIRE number calculator',
         lastUpdated: 'June 2026',
         source: "the 4% rule methodology",
       },
       {
         label: '401k / Pension', path: '/retirement',
-        title: "401k & Pension Calculator 2026 — Your Pot at 65 | JoinCalc",
-        description: "Project your 401k or pension pot to retirement — employer match, 2026 IRS $24,500 limit and UK £60k allowance included. Free, no sign-up.",
+        title: "401k & Pension Calculator 2026: Your Pot at 65 | JoinCalc",
+        description: "Project your 401k or pension pot to retirement, employer match, 2026 IRS $24,500 limit and UK £60k allowance included. Free, no sign-up.",
         keywords: '401k calculator 2026, pension calculator UK, retirement savings calculator',
         lastUpdated: 'July 2025',
         source: "IRS & GOV.UK",
@@ -186,15 +186,15 @@ const NAV = [
       {
         label: 'Roth vs Traditional IRA', path: '/roth-ira',
         title: "Roth vs Traditional IRA Calculator 2026 | JoinCalc",
-        description: "Roth or Traditional? Compare projected after-tax values side by side with 2026 IRS limits and income phase-outs. Decide in seconds — free.",
+        description: "Roth or Traditional? Compare projected after-tax values side by side with 2026 IRS limits and income phase-outs. Decide in seconds, free.",
         keywords: 'roth ira calculator 2026, roth vs traditional ira, ira contribution limit 2026',
         lastUpdated: 'January 2026',
         source: "IRS",
       },
       {
         label: 'Social Security', path: '/social-security',
-        title: "Social Security Calculator 2026 — Benefit by Age | JoinCalc",
-        description: "Estimate your monthly Social Security check and compare claiming at 62, 67 or 70 — see exactly what waiting is worth. Free, no sign-up.",
+        title: "Social Security Calculator 2026: Benefit by Age | JoinCalc",
+        description: "Estimate your monthly Social Security check and compare claiming at 62, 67 or 70, see exactly what waiting is worth. Free, no sign-up.",
         keywords: 'social security calculator 2026, when to claim social security, social security retirement benefit estimate, full retirement age calculator',
         lastUpdated: 'January 2026',
         source: "SSA",
@@ -202,23 +202,23 @@ const NAV = [
       {
         label: 'Pension Credit', path: '/pension-credit',
         title: "Pension Credit Calculator UK 2026/27 | JoinCalc",
-        description: "Check in seconds whether you qualify for Pension Credit and how much — Guarantee and Savings Credit at 2026/27 rates. Free and anonymous.",
+        description: "Check in seconds whether you qualify for Pension Credit and how much, Guarantee and Savings Credit at 2026/27 rates. Free and anonymous.",
         keywords: 'pension credit calculator UK 2026, guarantee credit calculator, pension credit eligibility, how much pension credit',
         lastUpdated: 'April 2026',
         source: "GOV.UK",
       },
       {
         label: 'Dividend Income', path: '/dividend',
-        title: "Dividend Income Calculator — Live Off Dividends? | JoinCalc",
-        description: "See the dividend income your portfolio could pay — with DRIP reinvestment and dividend growth compounding year by year. Free, no sign-up.",
+        title: "Dividend Income Calculator: Live Off Dividends? | JoinCalc",
+        description: "See the dividend income your portfolio could pay, with DRIP reinvestment and dividend growth compounding year by year. Free, no sign-up.",
         keywords: 'dividend calculator, dividend income calculator, DRIP calculator',
         lastUpdated: 'June 2026',
         source: "IRS & HMRC",
       },
       {
         label: 'Compound Interest', path: '/compound',
-        title: "Compound Interest Calculator — Watch Money Grow | JoinCalc",
-        description: "See what your savings become with compound growth and monthly deposits — S&P 500 and savings-account presets built in. Free, instant results.",
+        title: "Compound Interest Calculator: Watch Money Grow | JoinCalc",
+        description: "See what your savings become with compound growth and monthly deposits, S&P 500 and savings-account presets built in. Free, instant results.",
         keywords: 'compound interest calculator, compound growth calculator',
         lastUpdated: 'June 2026',
         source: "standard compound-interest formula",
@@ -230,15 +230,15 @@ const NAV = [
     items: [
       {
         label: 'Salary & Tax', path: '/salary',
-        title: "Paycheck & Salary Calculator 2026 — Take-Home Pay | JoinCalc",
-        description: "Your real take-home pay per paycheck for 2026 — weekly, biweekly or monthly, after income tax, NI/FICA and 401(k)/pension. See what a raise or contribution really costs. US, UK, Canada & Australia.",
+        title: "Paycheck & Salary Calculator 2026: Take-Home Pay | JoinCalc",
+        description: "Your real take-home pay per paycheck for 2026, weekly, biweekly or monthly, after income tax, NI/FICA and 401(k)/pension. See what a raise or contribution really costs. US, UK, Canada & Australia.",
         keywords: 'paycheck calculator, salary calculator 2026, take home pay calculator, biweekly paycheck calculator, 401k paycheck impact calculator, after tax income calculator',
         lastUpdated: 'April 2026',
         source: "IRS, HMRC, CRA & ATO",
       },
       {
         label: 'State Tax Comparison', path: '/state-tax-comparison',
-        title: "US State Tax Comparison 2026 — Pay by State | JoinCalc",
+        title: "US State Tax Comparison 2026: Pay by State | JoinCalc",
         description: "Compare your take-home pay across Texas, Florida, California, New York and more. See exactly what state income tax costs you and what moving would save. Free, instant.",
         keywords: 'state tax comparison, states with no income tax, california vs texas taxes, take home pay by state, moving to texas tax savings, state income tax calculator 2026',
         lastUpdated: 'April 2026',
@@ -246,16 +246,16 @@ const NAV = [
       },
       {
         label: 'Hourly to Salary', path: '/hourly-to-salary',
-        title: "Hourly to Salary Calculator — Wage to Annual Pay | JoinCalc",
-        description: "Convert any hourly rate to yearly, monthly and weekly pay in one click — e.g. $25/hour is $52,000 a year. Free, instant, no sign-up.",
+        title: "Hourly to Salary Calculator: Wage to Annual Pay | JoinCalc",
+        description: "Convert any hourly rate to yearly, monthly and weekly pay in one click, e.g. $25/hour is $52,000 a year. Free, instant, no sign-up.",
         keywords: 'hourly to salary calculator, hourly wage to annual salary, 25 an hour is how much a year, wage converter',
         lastUpdated: 'July 2026',
         source: "standard payroll formula",
       },
       {
         label: 'Pay Rise', path: '/pay-rise',
-        title: "Pay Rise Calculator UK — What You Actually Keep | JoinCalc",
-        description: "Got a pay rise? See your new salary and how much of the rise survives tax and NI — most people keep just 58–72%. Free, instant answer.",
+        title: "Pay Rise Calculator UK: What You Actually Keep | JoinCalc",
+        description: "Got a pay rise? See your new salary and how much of the rise survives tax and NI, most people keep just 58–72%. Free, instant answer.",
         keywords: 'pay rise calculator uk, salary increase calculator, pay rise after tax, how much of my pay rise will i keep',
         lastUpdated: 'June 2026',
         source: "HMRC",
@@ -263,7 +263,7 @@ const NAV = [
       {
         label: 'Redundancy Pay', path: '/redundancy',
         title: "Redundancy Pay Calculator UK 2026 | JoinCalc",
-        description: "Facing redundancy? Check your exact statutory entitlement in seconds — 2026 £751 weekly cap and the £30,000 tax-free limit. Free tool.",
+        description: "Facing redundancy? Check your exact statutory entitlement in seconds: 2026 £751 weekly cap and the £30,000 tax-free limit. Free tool.",
         keywords: 'redundancy pay calculator UK 2026, statutory redundancy calculator',
         lastUpdated: 'April 2026',
         source: "GOV.UK",
@@ -271,23 +271,23 @@ const NAV = [
       {
         label: 'Holiday Entitlement', path: '/holiday',
         title: "Holiday Entitlement Calculator UK 2026 | JoinCalc",
-        description: "Work out your exact statutory holiday allowance — full-time, part-time and irregular hours, including bank holidays. Free & instant.",
+        description: "Work out your exact statutory holiday allowance, full-time, part-time and irregular hours, including bank holidays. Free & instant.",
         keywords: 'holiday entitlement calculator UK 2026, statutory holiday calculator',
         lastUpdated: 'April 2026',
         source: "GOV.UK",
       },
       {
         label: 'Student Loan', path: '/student-loan',
-        title: "Student Loan Repayment Calculator UK — All Plans | JoinCalc",
-        description: "See your real monthly student loan repayment for Plan 1, 2, 4, 5 or Postgraduate — and when it's written off. Free, takes 20 seconds.",
+        title: "Student Loan Repayment Calculator UK: All Plans | JoinCalc",
+        description: "See your real monthly student loan repayment for Plan 1, 2, 4, 5 or Postgraduate, and when it's written off. Free, takes 20 seconds.",
         keywords: 'student loan calculator UK 2026, student loan repayment calculator, plan 2 student loan',
         lastUpdated: 'April 2026',
         source: "GOV.UK",
       },
       {
         label: 'Loan Calculator', path: '/loan',
-        title: "Loan Repayment Calculator — Payment & Interest | JoinCalc",
-        description: "Get your exact monthly payment, total interest and full amortization schedule for any loan, rate and term. Free — no sign-up, no email.",
+        title: "Loan Repayment Calculator: Payment & Interest | JoinCalc",
+        description: "Get your exact monthly payment, total interest and full amortization schedule for any loan, rate and term. Free, no sign-up, no email.",
         keywords: 'loan calculator, monthly payment calculator, amortization calculator',
         lastUpdated: 'June 2026',
         source: "standard amortization formula",
@@ -299,24 +299,24 @@ const NAV = [
     items: [
       {
         label: 'Credit Card Payoff', path: '/credit-card-payoff',
-        title: "Credit Card Payoff Calculator — Debt-Free Date | JoinCalc",
-        description: "Find your debt-free date and total interest — and see what paying more than the minimum really saves you. Free, private, instant.",
+        title: "Credit Card Payoff Calculator: Debt-Free Date | JoinCalc",
+        description: "Find your debt-free date and total interest, and see what paying more than the minimum really saves you. Free, private, instant.",
         keywords: 'credit card payoff calculator, credit card interest calculator, pay off credit card, minimum payment calculator, debt payoff calculator',
         lastUpdated: 'June 2026',
         source: "standard amortization formula",
       },
       {
         label: 'Auto Loan', path: '/auto-loan',
-        title: "Auto Loan Calculator — Monthly Car Payment | JoinCalc",
-        description: "Get your real monthly car payment with tax, down payment and trade-in included — plus total interest by term. Free, no sign-up.",
+        title: "Auto Loan Calculator: Monthly Car Payment | JoinCalc",
+        description: "Get your real monthly car payment with tax, down payment and trade-in included, plus total interest by term. Free, no sign-up.",
         keywords: 'auto loan calculator, car loan calculator, car payment calculator, monthly car payment, vehicle finance calculator',
         lastUpdated: 'June 2026',
         source: "standard amortization formula",
       },
       {
         label: 'Debt Consolidation', path: '/debt-consolidation',
-        title: "Debt Consolidation Calculator — Will You Save? | JoinCalc",
-        description: "Compare your current debts against a consolidation loan — new payment, total interest with fees, and exactly how much you save (or lose). Free.",
+        title: "Debt Consolidation Calculator: Will You Save? | JoinCalc",
+        description: "Compare your current debts against a consolidation loan, new payment, total interest with fees, and exactly how much you save (or lose). Free.",
         keywords: 'debt consolidation calculator, debt consolidation loan calculator, should i consolidate debt, consolidation savings calculator',
         lastUpdated: 'July 2026',
         source: "standard amortization formula",
@@ -393,7 +393,7 @@ function SiteFooter() {
         </button>
       </nav>
       <p className="text-xs text-gray-300 mt-3">
-        © 2026 JoinCalc — Free financial calculators for the US, UK, Canada &amp; Australia.
+        © 2026 JoinCalc, Free financial calculators for the US, UK, Canada &amp; Australia.
         Estimates only; not financial advice.
       </p>
     </footer>
@@ -454,7 +454,7 @@ function Sidebar({ onClose }) {
         ))}
       </div>
       {/* Who is behind the numbers belongs in the navigation, not buried as
-          fine print — for tax content it is part of the answer, not a legal
+          fine print, for tax content it is part of the answer, not a legal
           footnote. */}
       <div className="px-3 pt-3 border-t border-gray-100">
         <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider px-2 mb-1">
@@ -520,12 +520,12 @@ export function Layout() {
   // Search Console shows ~82% of impressions come from the UK, so the site
   // identity leads with UK tax rather than describing four countries equally.
   const seoTitle = isHome
-    ? 'UK Tax Calculators 2026/27 — Stamp Duty, NI & Pay | JoinCalc'
-    : isStatic ? 'JoinCalc — UK Tax & Money Calculators'
+    ? 'UK Tax Calculators 2026/27, Stamp Duty, NI & Pay | JoinCalc'
+    : isStatic ? 'JoinCalc, UK Tax & Money Calculators'
     : currentTab?.title || 'JoinCalc'
 
   const seoDesc = isHome
-    ? 'Free UK tax calculators for 2026/27 — stamp duty, National Insurance, take-home pay, VAT, capital gains, corporation tax and more, built on HMRC rates. Instant, no sign-up, nothing leaves your browser.'
+    ? 'Free UK tax calculators for 2026/27, stamp duty, National Insurance, take-home pay, VAT, capital gains, corporation tax and more, built on HMRC rates. Instant, no sign-up, nothing leaves your browser.'
     : currentTab?.description || ''
 
   const seoKeywords = isHome
@@ -556,7 +556,7 @@ export function Layout() {
         {/* Page-specific tags are skipped on pages that own their own <Helmet>
             (/guides articles) and on unknown URLs, where NotFound owns the
             head. Emitting a canonical for a URL that does not exist would
-            declare a deleted page authoritative — and because the SPA fallback
+            declare a deleted page authoritative, and because the SPA fallback
             serves the prerendered home shell, it would also collide with the
             home canonical already baked into that HTML. */}
         {!ownsMeta && !isUnknown && <title>{seoTitle}</title>}
@@ -632,7 +632,7 @@ export function Layout() {
         {isHome && (
           <header className="hidden md:block bg-white border-b border-gray-200 px-8 py-4">
             <div className="text-lg font-bold text-gray-800">All Calculators</div>
-            <p className="text-sm text-gray-400 mt-0.5">Free UK tax &amp; money calculators — HMRC rates for 2026/27</p>
+            <p className="text-sm text-gray-400 mt-0.5">Free UK tax &amp; money calculators, HMRC rates for 2026/27</p>
           </header>
         )}
 

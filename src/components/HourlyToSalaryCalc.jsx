@@ -26,7 +26,7 @@ export default function HourlyToSalaryCalc() {
     <div>
       <div className="mb-6">
         <h1 className="text-xl font-bold text-gray-800 mb-1">Hourly to Salary Calculator</h1>
-        <p className="text-sm text-gray-500">Convert your hourly wage into yearly, monthly, biweekly and weekly pay — instantly.</p>
+        <p className="text-sm text-gray-500">Convert your hourly wage into yearly, monthly, biweekly and weekly pay, instantly.</p>
       </div>
 
       <div className="grid grid-cols-2 gap-2 mb-4">
@@ -90,13 +90,13 @@ export default function HourlyToSalaryCalc() {
           <p className="leading-relaxed">
             The standard full-time year is 40 hours a week × 52 weeks = <strong>2,080 working hours</strong>. So an
             hourly wage converts to an annual salary by multiplying by 2,080: for example, $25/hour × 2,080 =
-            $52,000 a year. If you take unpaid time off, use fewer weeks (e.g. 50) — and remember the result is
+            $52,000 a year. If you take unpaid time off, use fewer weeks (e.g. 50), and remember the result is
             your <em>gross</em> pay, before income tax and other deductions come out.
           </p>
         </div>
 
         <div>
-          <h2 className="text-base font-bold text-gray-800 mb-3">Hourly to Annual — Quick Reference (40h/week)</h2>
+          <h2 className="text-base font-bold text-gray-800 mb-3">Hourly to Annual, Quick Reference (40h/week)</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-xs border-collapse">
               <thead><tr className="bg-gray-50">
@@ -123,10 +123,10 @@ export default function HourlyToSalaryCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">Things People Forget in the Conversion</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>Unpaid leave shrinks the real number.</strong> Hourly workers without paid holidays should use 48–50 weeks, not 52 — that alone cuts a $52,000 conversion to roughly $48,000–$50,000.</li>
+            <li>Unpaid leave shrinks the real number: Hourly workers without paid holidays should use 48–50 weeks, not 52, that alone cuts a $52,000 conversion to roughly $48,000–$50,000.</li>
             <li><strong>Overtime isn&apos;t in the base conversion.</strong> Regular time-and-a-half hours can make an hourly job out-earn its salaried equivalent.</li>
-            <li><strong>Salaried roles often include benefits</strong> — employer pension/401(k) match, paid leave and insurance can be worth 20–30% on top of the headline salary.</li>
-            <li><strong>It&apos;s gross, not take-home.</strong> Run the annual figure through a take-home calculator to see what actually lands in your account.</li>
+            <li><strong>Salaried roles often include benefits</strong>, employer pension/401(k) match, paid leave and insurance can be worth 20–30% on top of the headline salary.</li>
+            <li>It&apos;s gross, not take-home: Run the annual figure through a take-home calculator to see what actually lands in your account.</li>
           </ul>
         </div>
 
@@ -134,7 +134,7 @@ export default function HourlyToSalaryCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-3">Frequently Asked Questions</h2>
           <div className="space-y-3">
             {[
-              { q: '$25 an hour is how much a year?', a: 'At 40 hours a week for 52 weeks, $25/hour is $52,000 a year gross — about $4,333 a month or $1,000 a week before tax.' },
+              { q: '$25 an hour is how much a year?', a: 'At 40 hours a week for 52 weeks, $25/hour is $52,000 a year gross, about $4,333 a month or $1,000 a week before tax.' },
               { q: '$20 an hour is how much a year?', a: '$20/hour at full time (2,080 hours) is $41,600 a year gross, roughly $3,467 a month. With two weeks of unpaid leave (50 weeks) it is $40,000.' },
               { q: 'How many working hours are in a year?', a: 'The standard figure is 2,080 hours (40 × 52). Accounting for typical US public holidays and two weeks of leave, most full-time employees actually work about 1,900–2,000 hours.' },
               { q: 'How do I convert salary back to hourly?', a: 'Divide the annual salary by 2,080. A $60,000 salary is about $28.85/hour; £30,000 is about £14.42/hour at 40 hours a week.' },

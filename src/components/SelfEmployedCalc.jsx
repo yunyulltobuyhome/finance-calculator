@@ -116,7 +116,7 @@ export default function SelfEmployedCalc() {
           Estimate your Income Tax and Class 4 National Insurance as a sole trader or freelancer.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ 2026/27 rates — Class 4 NI 6%/2% | Income Tax 20%/40%/45%
+          ✓ 2026/27 rates, Class 4 NI 6%/2% | Income Tax 20%/40%/45%
         </p>
       </div>
 
@@ -143,7 +143,7 @@ export default function SelfEmployedCalc() {
             Pension Contributions (gross) <span className="text-gray-400 font-normal">(optional)</span>
           </label>
           <p className="text-xs text-gray-400 mb-1">
-            Reduces your adjusted net income — enter the gross amount (including tax relief)
+            Reduces your adjusted net income, enter the gross amount (including tax relief)
           </p>
           <div className="relative">
             <span className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-500">£</span>
@@ -292,8 +292,8 @@ export default function SelfEmployedCalc() {
           </div>
 
           <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 text-xs text-blue-700 space-y-1">
-            <p className="font-bold">ℹ️ Key Facts — Self-Employed Tax 2026/27</p>
-            <p>• Class 2 NI abolished from April 2024 — you no longer pay Class 2</p>
+            <p className="font-bold">ℹ️ Key Facts, Self-Employed Tax 2026/27</p>
+            <p>• Class 2 NI abolished from April 2024, you no longer pay Class 2</p>
             <p>• Class 4 NI: 6% on profits £12,570–£50,270 | 2% above £50,270</p>
             <p>• Self Assessment deadline: 31 January 2027 for 2025/26 tax year</p>
             <p>• Payments on Account: HMRC may ask for advance payments in Jan & Jul</p>
@@ -312,7 +312,7 @@ export default function SelfEmployedCalc() {
           <p className="leading-relaxed">
             As a self-employed sole trader or freelancer in the UK, you pay two main taxes on your
             profits: Income Tax and Class 4 National Insurance Contributions (NICs). Both are
-            calculated on your net profit — your turnover minus allowable business expenses.
+            calculated on your net profit, your turnover minus allowable business expenses.
             You report and pay these through Self Assessment, with the deadline of 31 January
             following the end of the tax year.
           </p>
@@ -333,12 +333,12 @@ export default function SelfEmployedCalc() {
               </thead>
               <tbody>
                 {[
-                  ['Income Tax — Personal Allowance', '0%', 'Up to £12,570'],
-                  ['Income Tax — Basic Rate', '20%', '£12,571 – £50,270'],
-                  ['Income Tax — Higher Rate', '40%', '£50,271 – £125,140'],
-                  ['Income Tax — Additional Rate', '45%', 'Over £125,140'],
-                  ['Class 4 NI — Main Rate', '6%', '£12,570 – £50,270'],
-                  ['Class 4 NI — Higher Rate', '2%', 'Over £50,270'],
+                  ['Income Tax, Personal Allowance', '0%', 'Up to £12,570'],
+                  ['Income Tax, Basic Rate', '20%', '£12,571 – £50,270'],
+                  ['Income Tax, Higher Rate', '40%', '£50,271 – £125,140'],
+                  ['Income Tax, Additional Rate', '45%', 'Over £125,140'],
+                  ['Class 4 NI, Main Rate', '6%', '£12,570 – £50,270'],
+                  ['Class 4 NI, Higher Rate', '2%', 'Over £50,270'],
                 ].map(([tax, rate, on], i) => (
                   <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                     <td className="p-2 border border-gray-200 font-medium">{tax}</td>
@@ -360,7 +360,7 @@ export default function SelfEmployedCalc() {
             {[
               {
                 q: 'What is the difference between employed and self-employed tax?',
-                a: 'Employees pay Income Tax and Class 1 NI, deducted automatically via PAYE. Self-employed people pay Income Tax and Class 4 NI through Self Assessment. The Income Tax rates are the same, but Class 4 NI rates (6%/2%) are lower than employee Class 1 NI (8%/2%). Self-employed people are also responsible for paying their own tax bill by 31 January — it is not deducted automatically.',
+                a: 'Employees pay Income Tax and Class 1 NI, deducted automatically via PAYE. Self-employed people pay Income Tax and Class 4 NI through Self Assessment. The Income Tax rates are the same, but Class 4 NI rates (6%/2%) are lower than employee Class 1 NI (8%/2%). Self-employed people are also responsible for paying their own tax bill by 31 January, it is not deducted automatically.',
               },
               {
                 q: 'Do I still pay Class 2 National Insurance?',
@@ -372,7 +372,7 @@ export default function SelfEmployedCalc() {
               },
               {
                 q: 'What are Payments on Account?',
-                a: 'If your Self Assessment tax bill is over £1,000, HMRC requires you to make advance payments toward next year\'s bill — called Payments on Account. You pay 50% in January and 50% in July. This means your first year of self-employment can result in a higher-than-expected January bill. Always set aside money throughout the year to cover your tax bill.',
+                a: 'If your Self Assessment tax bill is over £1,000, HMRC requires you to make advance payments toward next year\'s bill, called Payments on Account. You pay 50% in January and 50% in July. This means your first year of self-employment can result in a higher-than-expected January bill. Always set aside money throughout the year to cover your tax bill.',
               },
             ].map((item, i) => (
               <div key={i} className="bg-gray-50 rounded-lg p-4">
@@ -386,11 +386,11 @@ export default function SelfEmployedCalc() {
         <div className="bg-gray-50 rounded-xl p-4 text-xs text-gray-500 space-y-1">
           <p className="font-semibold text-gray-600">Official Sources</p>
           <a href="https://www.gov.uk/self-employed-national-insurance-rates" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ GOV.UK — Self-employed National Insurance rates</a>
+            className="block text-indigo-500 hover:underline">↗ GOV.UK, Self-employed National Insurance rates</a>
           <a href="https://www.gov.uk/self-assessment-tax-returns" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ GOV.UK — Self Assessment tax returns</a>
+            className="block text-indigo-500 hover:underline">↗ GOV.UK, Self Assessment tax returns</a>
           <a href="https://www.gov.uk/expenses-if-youre-self-employed" target="_blank" rel="noopener noreferrer"
-            className="block text-indigo-500 hover:underline">↗ GOV.UK — Allowable expenses if you're self-employed</a>
+            className="block text-indigo-500 hover:underline">↗ GOV.UK, Allowable expenses if you're self-employed</a>
         </div>
       </div>
     </div>

@@ -14,7 +14,7 @@ export default function EmbedSnippet({ slug, label }) {
   const code =
 `<iframe id="${id}" src="https://joincalc.com/embed/${slug}" title="${label} by JoinCalc" loading="lazy" style="width:100%;max-width:520px;border:0;height:640px"></iframe>
 <script>window.addEventListener("message",function(e){if(e.data&&e.data.type==="joincalc-embed-height"&&e.data.slug==="${slug}"){var f=document.getElementById("${id}");if(f){f.style.height=e.data.height+"px";}}});</script>
-<p style="font-size:12px;color:#6b7280">Powered by <a href="https://joincalc.com/${slug}" target="_blank" rel="noopener">${label} — JoinCalc</a></p>`
+<p style="font-size:12px;color:#6b7280">Powered by <a href="https://joincalc.com/${slug}" target="_blank" rel="noopener">${label}, JoinCalc</a></p>`
 
   const copy = async () => {
     try {
@@ -28,7 +28,7 @@ export default function EmbedSnippet({ slug, label }) {
     <div className="no-print bg-white border border-gray-200 rounded-xl p-4">
       <button onClick={() => setOpen(o => !o)} className="flex w-full items-center gap-2 text-sm font-bold text-gray-700">
         <span className="font-mono text-indigo-600">&lt;/&gt;</span>
-        <span>Embed this calculator on your site — free</span>
+        <span>Embed this calculator on your site, free</span>
         <span className="ml-auto text-gray-400">{open ? '▲' : '▼'}</span>
       </button>
       {open && (

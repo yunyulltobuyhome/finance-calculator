@@ -4,7 +4,7 @@ export default function Contact() {
   return (
     <div className="max-w-2xl">
       <Helmet>
-        <title>Contact JoinCalc — Get in Touch</title>
+        <title>Contact JoinCalc: Get in Touch</title>
         <meta name="description" content="Contact JoinCalc about rate corrections, calculator suggestions, advertising, or privacy questions. Messages go to the site's single maintainer." />
         <link rel="canonical" href="https://joincalc.com/contact/" />
       </Helmet>
@@ -34,7 +34,7 @@ export default function Contact() {
               ['📊 Rate corrections', 'Found a tax rate or threshold that looks out of date? Tell us the calculator and the correct figure with a source, and we\'ll fix it quickly.'],
               ['Calculator requests', 'Need a calculator we don\'t offer yet? Suggestions help us decide what to build next.'],
               ['Advertising & partnerships', 'For advertising or partnership enquiries, email us with details of your proposal.'],
-              ['Privacy requests', 'Questions about how we handle data, cookies, or advertising — or a request relating to your privacy — are always welcome.'],
+              ['Privacy requests', 'Questions about how we handle data, cookies, or advertising, or a request relating to your privacy, are always welcome.'],
             ].map(([title, body]) => (
               <li key={title} className="bg-gray-50 rounded-lg p-4">
                 <p className="font-semibold text-gray-700 mb-1">{title}</p>
@@ -47,7 +47,7 @@ export default function Contact() {
         <section>
           <h2 className="text-base font-bold text-gray-800 mb-2">About the rates we publish</h2>
           <p className="leading-relaxed">
-            Every calculator is based on official sources — the IRS, HMRC, ATO, and CRA — and shows a
+            Every calculator is based on official sources, the IRS, HMRC, ATO, and CRA, and shows a
             "last edited" month so you know how current it is. Our calculators are only useful if they're
             accurate, so we take corrections seriously and act on them fast.
           </p>

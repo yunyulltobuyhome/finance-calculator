@@ -117,7 +117,7 @@ export default function AutoLoanCalc() {
         </div>
 
         <div>
-          <h2 className="text-base font-bold text-gray-800 mb-3">Monthly Payment by Term — $30,000 Loan</h2>
+          <h2 className="text-base font-bold text-gray-800 mb-3">Monthly Payment by Term, $30,000 Loan</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-xs border-collapse">
               <thead><tr className="bg-gray-50">
@@ -145,7 +145,7 @@ export default function AutoLoanCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-2">The True Cost of a Car Loan</h2>
           <p className="leading-relaxed">
             The sticker price is only part of the story. On a $30,000 loan at 8% APR, choosing a 72-month term
-            instead of 48 months drops the monthly payment by around $200 — but you pay roughly $2,700 more in
+            instead of 48 months drops the monthly payment by around $200, but you pay roughly $2,700 more in
             total interest and spend two extra years in debt. Add sales tax, registration, insurance, fuel and
             maintenance, and the real cost of ownership is far higher than the monthly payment suggests. Always
             look at the total repaid, not just what fits your monthly budget.
@@ -155,10 +155,10 @@ export default function AutoLoanCalc() {
         <div>
           <h2 className="text-base font-bold text-gray-800 mb-3">Tips to Pay Less for Your Car</h2>
           <ul className="list-disc pl-5 space-y-1 leading-relaxed">
-            <li><strong>Get pre-approved first.</strong> Walking in with a bank or credit-union rate turns the dealer&apos;s financing into a negotiation you can win.</li>
-            <li><strong>Negotiate the price, not the payment.</strong> Dealers can hit any monthly payment by stretching the term — agree the out-the-door price first.</li>
-            <li><strong>Put more down.</strong> A larger down payment cuts interest and protects you from negative equity if the car depreciates faster than you repay.</li>
-            <li><strong>Keep the term short.</strong> 48–60 months is a sensible ceiling; 72–84-month loans are where buyers most often end up "underwater".</li>
+            <li>Get pre-approved first: Walking in with a bank or credit-union rate turns the dealer&apos;s financing into a negotiation you can win.</li>
+            <li>Negotiate the price, not the payment: Dealers can hit any monthly payment by stretching the term, agree the out-the-door price first.</li>
+            <li>Put more down: A larger down payment cuts interest and protects you from negative equity if the car depreciates faster than you repay.</li>
+            <li>Keep the term short: 48–60 months is a sensible ceiling; 72–84-month loans are where buyers most often end up "underwater".</li>
           </ul>
         </div>
 
@@ -166,7 +166,7 @@ export default function AutoLoanCalc() {
           <h2 className="text-base font-bold text-gray-800 mb-3">Frequently Asked Questions</h2>
           <div className="space-y-3">
             {[
-              { q: 'What credit score do I need for a good car loan rate?', a: 'Borrowers with scores above 720 usually get the lowest APRs. Below 660, rates rise sharply, so improving your score before applying — or getting pre-approved by a bank or credit union — can save thousands.' },
+              { q: 'What credit score do I need for a good car loan rate?', a: 'Borrowers with scores above 720 usually get the lowest APRs. Below 660, rates rise sharply, so improving your score before applying, or getting pre-approved by a bank or credit union, can save thousands.' },
               { q: 'Is a longer loan term a good idea?', a: 'A 72- or 84-month term lowers the monthly payment but costs much more interest and keeps you in negative equity longer. Most experts suggest keeping car loans to 60 months or less.' },
               { q: 'How much should I put down on a car?', a: 'A common guideline is 20% down on a new car and 10% on a used one. A larger down payment lowers your payment, interest, and the risk of owing more than the car is worth.' },
               { q: 'Should I finance through the dealer or a bank?', a: 'Get pre-approved by a bank or credit union first, then let the dealer try to beat it. Dealer financing can be convenient but is not always the cheapest option.' },

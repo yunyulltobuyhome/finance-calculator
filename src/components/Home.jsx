@@ -12,7 +12,7 @@ const CATEGORIES = [
       { label: 'Self-Employed Tax', desc: 'Sole trader & freelancer, Class 4 NI', path: '/self-employed' },
       { label: 'Corporation Tax', desc: 'Company tax + Marginal Relief 2026/27', path: '/corporation-tax' },
       { label: 'VAT Calculator', desc: 'Add or remove UK VAT (20% / 5%)', path: '/vat' },
-      { label: 'Capital Gains Tax', desc: 'UK CGT — shares, property, crypto', path: '/capital-gains' },
+      { label: 'Capital Gains Tax', desc: 'UK CGT, shares, property, crypto', path: '/capital-gains' },
       { label: 'Inheritance Tax', desc: 'Nil-rate band, RNRB & the 36% rate', path: '/inheritance-tax' },
     ],
   },
@@ -22,7 +22,7 @@ const CATEGORIES = [
     items: [
       { label: 'Salary & Take-Home Pay', desc: 'Income tax, NI, pension & student loan', path: '/salary' },
       { label: 'Pay Rise Calculator', desc: 'How much of a rise you actually keep', path: '/pay-rise' },
-      { label: 'Student Loan', desc: 'Repayments — Plans 1, 2, 4, 5 & PG', path: '/student-loan' },
+      { label: 'Student Loan', desc: 'Repayments, Plans 1, 2, 4, 5 & PG', path: '/student-loan' },
       { label: 'Redundancy Pay', desc: 'Statutory entitlement & the £30k rule', path: '/redundancy' },
       { label: 'Holiday Entitlement', desc: '5.6 weeks for any working pattern', path: '/holiday' },
       { label: 'Pension Credit', desc: 'Guarantee & Savings Credit 2026/27', path: '/pension-credit' },
@@ -33,7 +33,7 @@ const CATEGORIES = [
     title: 'Property & Mortgages',
     color: 'bg-indigo-600',
     items: [
-      { label: 'Mortgage Affordability', desc: 'What you can borrow — and afford', path: '/mortgage' },
+      { label: 'Mortgage Affordability', desc: 'What you can borrow, and afford', path: '/mortgage' },
       { label: 'Buy vs Rent', desc: 'Should you buy or keep renting?', path: '/buy-vs-rent' },
       { label: 'Mortgage Refinance', desc: 'Savings & break-even point', path: '/refinance' },
     ],
@@ -43,7 +43,7 @@ const CATEGORIES = [
     color: 'bg-indigo-700',
     items: [
       { label: 'Credit Card Payoff', desc: 'Months to clear + interest saved', path: '/credit-card-payoff' },
-      { label: 'Debt Consolidation', desc: 'One loan vs your cards — who wins?', path: '/debt-consolidation' },
+      { label: 'Debt Consolidation', desc: 'One loan vs your cards, who wins?', path: '/debt-consolidation' },
       { label: 'Auto Loan', desc: 'Monthly car payment & total cost', path: '/auto-loan' },
       { label: 'Loan Calculator', desc: 'Monthly payments & amortisation', path: '/loan' },
     ],
@@ -63,7 +63,7 @@ const CATEGORIES = [
     color: 'bg-indigo-800',
     items: [
       { label: 'State Tax Comparison', desc: 'Same salary across 7 US states', path: '/state-tax-comparison' },
-      { label: 'Social Security', desc: 'Benefit estimate — claiming ages 62–70', path: '/social-security' },
+      { label: 'Social Security', desc: 'Benefit estimate, claiming ages 62–70', path: '/social-security' },
       { label: 'Roth vs Traditional IRA', desc: 'Compare IRA options for 2026', path: '/roth-ira' },
     ],
   },
@@ -91,7 +91,7 @@ export default function Home() {
       <div className="mb-6">
         <h1 className="text-2xl font-black text-gray-800 mb-2">UK Tax &amp; Money Calculators 2026/27</h1>
         <p className="text-gray-500 text-sm mb-3">
-          Stamp duty, National Insurance, take-home pay, VAT, capital gains and more — built on the 2026/27
+          Stamp duty, National Insurance, take-home pay, VAT, capital gains and more, built on the 2026/27
           rates published by HMRC and GOV.UK, and checked against them. Free, no sign-up, and every calculation
           runs in your browser, so your numbers are never sent anywhere. US, Canadian and Australian tools are
           included where the same calculator supports them.
@@ -125,7 +125,7 @@ export default function Home() {
           type="search"
           value={q}
           onChange={e => onSearch(e.target.value)}
-          placeholder="Search calculators & guides — e.g. stamp duty, VAT, pay rise…"
+          placeholder="Search calculators & guides, e.g. stamp duty, VAT, pay rise…"
           aria-label="Search calculators and guides"
           className="w-full pl-12 pr-4 py-3 border border-gray-200 rounded-xl text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-300"
         />
@@ -207,7 +207,7 @@ export default function Home() {
           <Link to="/guides" className="text-xs font-medium text-indigo-600 hover:underline">View all →</Link>
         </div>
         <p className="text-xs text-gray-400 mb-3">
-          New to UK tax? These plain-English guides explain how it works — each with a free calculator inside.
+          New to UK tax? These plain-English guides explain how it works, each with a free calculator inside.
         </p>
         <div className="grid sm:grid-cols-2 gap-2">
           {GUIDES.map((g) => (
@@ -227,7 +227,7 @@ export default function Home() {
         <p className="leading-relaxed">
           JoinCalc provides free financial calculators for individuals in the US, UK, Canada, and Australia.
           All calculators are updated for 2026 tax rates and use official government sources including the IRS, HMRC, ATO, and CRA.
-          No account required — all calculations happen instantly in your browser.
+          No account required, all calculations happen instantly in your browser.
         </p>
         <div className="grid grid-cols-2 gap-3 text-xs">
           {[

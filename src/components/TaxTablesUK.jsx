@@ -48,21 +48,21 @@ export default function TaxTablesUK() {
   return (
     <div className="max-w-2xl">
       <Helmet>
-        <title>UK Tax Rates & Thresholds 2026/27 — All Tables | JoinCalc</title>
+        <title>UK Tax Rates & Thresholds 2026/27: All Tables | JoinCalc</title>
         <meta name="description" content="Every UK tax rate and threshold for 2026/27 on one page: income tax bands, National Insurance, dividends, CGT, stamp duty, VAT, corporation tax, IHT and more." />
         <meta name="keywords" content="uk tax rates 2026/27, income tax bands 2026, national insurance thresholds 2026, dividend allowance 2026, cgt allowance 2026, tax tables uk" />
         <link rel="canonical" href="https://joincalc.com/uk-tax-rates-2026/" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
-        <meta property="og:title" content="UK Tax Rates & Thresholds 2026/27 — All Tables | JoinCalc" />
+        <meta property="og:title" content="UK Tax Rates & Thresholds 2026/27: All Tables | JoinCalc" />
         <meta property="og:description" content="Every UK tax rate and threshold for 2026/27 on one page: income tax bands, National Insurance, dividends, CGT, stamp duty, VAT, corporation tax, IHT and more." />
         <meta property="og:url" content="https://joincalc.com/uk-tax-rates-2026/" />
-        <meta name="twitter:title" content="UK Tax Rates & Thresholds 2026/27 — All Tables | JoinCalc" />
+        <meta name="twitter:title" content="UK Tax Rates & Thresholds 2026/27: All Tables | JoinCalc" />
         <meta name="twitter:description" content="Every UK tax rate and threshold for 2026/27 on one page: income tax bands, National Insurance, dividends, CGT, stamp duty, VAT, corporation tax, IHT and more." />
       </Helmet>
 
       <h1 className="text-2xl font-black text-gray-800 mb-2">UK Tax Rates &amp; Thresholds 2026/27</h1>
       <p className="text-sm text-gray-500 mb-1">
-        Every headline UK rate and threshold for the 2026/27 tax year on a single page — the same figures
+        Every headline UK rate and threshold for the 2026/27 tax year on a single page, the same figures
         used by our calculators, checked against HMRC and GOV.UK. Looking for the US?{' '}
         <Link to="/us-tax-rates-2026" className="text-indigo-600 hover:underline font-medium">US tax tables →</Link>
       </p>
@@ -76,7 +76,7 @@ export default function TaxTablesUK() {
         <h2 className="text-base font-bold text-gray-800">How to read these tables</h2>
         <p>
           Income Tax and National Insurance are charged separately, on different rules, and both come out of the
-          same payslip — which is why your take-home never matches the Income Tax table on its own. The bands
+          same payslip, which is why your take-home never matches the Income Tax table on its own. The bands
           below are <strong>marginal</strong>: crossing into the higher rate does not tax your whole salary at
           40%, only the pounds above £50,270.
         </p>
@@ -94,15 +94,15 @@ export default function TaxTablesUK() {
         <p>
           Notice that National Insurance moves the opposite way to Income Tax. NI is 8% between £12,570 and
           £50,270 but only <strong>2%</strong> above it, so at exactly the point Income Tax doubles from 20% to
-          40%, NI drops by six points. The combined marginal rate goes from 28% to 42% — a real jump, but not the
+          40%, NI drops by six points. The combined marginal rate goes from 28% to 42%, a real jump, but not the
           doubling the headline rates suggest.
         </p>
         <h3 className="text-sm font-bold text-gray-800 pt-2">The £100,000 trap</h3>
         <p>
-          The most expensive band in the UK system is not the 45% additional rate — it is the stretch between
+          The most expensive band in the UK system is not the 45% additional rate, it is the stretch between
           £100,000 and £125,140. The personal allowance is withdrawn by £1 for every £2 earned above £100,000, so
           each extra pound is taxed at 40% <em>and</em> costs you 50p of tax-free allowance. The effective rate on
-          that slice is <strong>60%</strong>, or 62% once the 2% NI is added — higher than anything paid by
+          that slice is <strong>60%</strong>, or 62% once the 2% NI is added, higher than anything paid by
           someone on £200,000.
         </p>
         <p>
@@ -232,21 +232,21 @@ export default function TaxTablesUK() {
         <p>
           <strong>Capital Gains Tax stacks on top of your income.</strong> The £3,000 annual exempt amount comes
           off first, then whatever is left is taxed at 18% for the part that still fits inside your basic-rate
-          band and 24% above it. A £20,000 gain for a basic-rate taxpayer leaves £17,000 taxable — about £3,060.
+          band and 24% above it. A £20,000 gain for a basic-rate taxpayer leaves £17,000 taxable, about £3,060.
           Because the allowance renews each April, splitting a large disposal across two tax years can save the
           tax on a second £3,000, and transfers between spouses are exempt, which doubles the allowance available
           to a couple.
         </p>
         <p>
           <strong>Dividends are taxed far more lightly than salary.</strong> After the £500 allowance the rates
-          are 8.75%, 33.75% and 39.35% — and dividends carry no National Insurance at all. That gap is the whole
+          are 8.75%, 33.75% and 39.35%, and dividends carry no National Insurance at all. That gap is the whole
           reason company directors take a small salary and the rest as dividends, though the profit has already
           borne Corporation Tax on the way out.
         </p>
         <p>
           <strong>Stamp duty is banded, not a cliff.</strong> Only the slice of the price inside each band is
           charged at that band's rate, so nudging just over £250,000 costs 5% on the excess, not on the whole
-          purchase. The genuine cliff is first-time buyer relief, which stops entirely above £500,000 — at
+          purchase. The genuine cliff is first-time buyer relief, which stops entirely above £500,000, at
           £500,001 a first-time buyer pays the full standard rate on the lot.
         </p>
         <p>
@@ -261,11 +261,11 @@ export default function TaxTablesUK() {
         <h2 className="text-base font-bold text-gray-800">Frequently Asked Questions</h2>
         {[
           { q: 'When does the 2026/27 tax year run?', a: 'The UK tax year runs from 6 April 2026 to 5 April 2027. New rates and thresholds normally take effect from the first day of the tax year.' },
-          { q: 'Why do the thresholds stay the same each year?', a: 'Several thresholds — including the £12,570 personal allowance and £50,270 higher-rate threshold — have been frozen for multiple years. As wages rise with inflation, more income drifts into higher bands, an effect known as fiscal drag.' },
+          { q: 'Why do the thresholds stay the same each year?', a: 'Several thresholds, including the £12,570 personal allowance and £50,270 higher-rate threshold, have been frozen for multiple years. As wages rise with inflation, more income drifts into higher bands, an effect known as fiscal drag.' },
           { q: 'Do these rates apply in Scotland?', a: 'National Insurance, VAT, CGT and most other taxes apply UK-wide, but Scotland sets its own income tax bands and rates, and Scotland and Wales replace stamp duty with LBTT and LTT respectively.' },
-          { q: 'What is the 60% tax trap?', a: 'Between £100,000 and £125,140 the personal allowance is withdrawn by £1 for every £2 earned, so each extra pound is taxed at 40% and also costs 50p of tax-free allowance. The effective rate on that band is 60%, or 62% with National Insurance — higher than the 45% additional rate paid above £125,140.' },
+          { q: 'What is the 60% tax trap?', a: 'Between £100,000 and £125,140 the personal allowance is withdrawn by £1 for every £2 earned, so each extra pound is taxed at 40% and also costs 50p of tax-free allowance. The effective rate on that band is 60%, or 62% with National Insurance, higher than the 45% additional rate paid above £125,140.' },
           { q: 'How much of a pay rise do I actually keep?', a: 'It depends on the band you are in, not your average rate. A basic-rate taxpayer keeps about 72p of each extra pound after 20% tax and 8% NI; a higher-rate taxpayer keeps 58p; someone in the £100,000–£125,140 taper keeps only 38p. Add a student loan and each figure drops a further 9p.' },
-          { q: 'Does a pension contribution save tax at my marginal rate?', a: 'Yes. Contributions come out before Income Tax, so relief is given at the highest rate you pay — and with salary sacrifice National Insurance is saved too. This is most powerful in the £100,000–£125,140 band, where sacrificing back under £100,000 also restores the full personal allowance.' },
+          { q: 'Does a pension contribution save tax at my marginal rate?', a: 'Yes. Contributions come out before Income Tax, so relief is given at the highest rate you pay, and with salary sacrifice National Insurance is saved too. This is most powerful in the £100,000–£125,140 band, where sacrificing back under £100,000 also restores the full personal allowance.' },
         ].map((f, i) => (
           <div key={i} className="bg-gray-50 rounded-lg p-4">
             <p className="font-semibold text-gray-700 mb-1">{f.q}</p>
@@ -274,7 +274,7 @@ export default function TaxTablesUK() {
         ))}
         <p className="text-xs text-gray-400">
           Figures mirror the constants used by our calculators and are checked against HMRC and GOV.UK
-          publications. Rates can change at fiscal events — always confirm on GOV.UK before acting.
+          publications. Rates can change at fiscal events, always confirm on GOV.UK before acting.
         </p>
       </div>
     </div>
