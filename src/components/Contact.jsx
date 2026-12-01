@@ -5,15 +5,14 @@ export default function Contact() {
     <div className="max-w-2xl">
       <Helmet>
         <title>Contact JoinCalc — Get in Touch</title>
-        <meta name="description" content="Contact the JoinCalc team about rate corrections, calculator suggestions, advertising, or privacy questions. We aim to reply within 2 business days." />
+        <meta name="description" content="Contact JoinCalc about rate corrections, calculator suggestions, advertising, or privacy questions. Messages go to the site's single maintainer." />
         <link rel="canonical" href="https://joincalc.com/contact/" />
       </Helmet>
 
       <h1 className="text-2xl font-bold text-gray-800 mb-2">Contact Us</h1>
       <p className="text-sm text-gray-500 mb-8">
-        We'd love to hear from you. Whether you've spotted an error in our rates, want to suggest a new
-        calculator, or have a question about privacy or advertising, get in touch and we'll reply as soon
-        as we can — usually within 2 business days.
+        Whether you've spotted an error in a rate, want to suggest a new calculator, or have a question about
+        privacy or advertising, get in touch. The site is run by one person, so replies can take a few days.
       </p>
 
       <div className="space-y-6 text-sm text-gray-600">
@@ -49,7 +48,7 @@ export default function Contact() {
           <h2 className="text-base font-bold text-gray-800 mb-2">About the rates we publish</h2>
           <p className="leading-relaxed">
             Every calculator is based on official sources — the IRS, HMRC, ATO, and CRA — and shows a
-            "rates verified" date so you know how current it is. Our calculators are only useful if they're
+            "last edited" month so you know how current it is. Our calculators are only useful if they're
             accurate, so we take corrections seriously and act on them fast.
           </p>
         </section>

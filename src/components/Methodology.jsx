@@ -132,8 +132,9 @@ export default function Methodology() {
           reported.
         </p>
         <p>
-          Each calculator shows a badge naming the body its figures come from and the date they were last
-          verified, so you can judge how current a page is rather than assuming.
+          Each calculator shows a badge naming the body its figures are built on and the month the page was last
+          edited, so you can judge how current it is. The badge states a source, not an endorsement: these
+          calculators have not been reviewed or approved by HMRC, the IRS or any other authority.
         </p>
         <p>
           If you believe a figure is wrong, please tell us — a specific report (the page, the input you used and

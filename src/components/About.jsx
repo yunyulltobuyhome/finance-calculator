@@ -116,9 +116,9 @@ export default function About() {
             Tax rates change on a predictable cycle: the IRS publishes inflation adjustments in the autumn for
             the following January, and the UK confirms rates at fiscal events for the tax year starting 6 April.
             Calculators are updated when the responsible body confirms new figures — not when they are proposed
-            or reported. Each calculator and guide carries a &ldquo;✓ Checked against&nbsp;…&rdquo; badge naming
-            the specific body its figures are based on (HMRC, IRS, SSA, GOV.UK) and the date it was last
-            verified, so you can judge how current a page is rather than assuming. Tools that use a standard
+            or reported. Each calculator and guide carries a &ldquo;Based on …&rdquo; badge naming
+            the specific body its figures are based on (HMRC, IRS, SSA, GOV.UK) and the month the page was last
+            edited, so you can judge how current it is. It says which authority the figures are built on; it is not a claim that the authority reviewed them. Tools that use a standard
             financial formula rather than a government-set rate — loan amortisation, the 4% retirement rule —
             say so directly instead of citing an authority that does not apply.
           </p>

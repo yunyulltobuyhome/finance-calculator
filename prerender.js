@@ -48,6 +48,13 @@ for (const route of routes) {
   let page = sub(template, '<div id="root"></div>', `<div id="root">${body}</div>`)
   if (pageTitle) page = sub(page, /<title>[\s\S]*?<\/title>/, `<title>${pageTitle}</title>`)
   page = sub(page, '</head>', `${headTags}</head>`)
+  // WebSite / Organization / WebApplication / ItemList describe the site as a
+  // whole and the calculator directory, so they only match the home page. On a
+  // guide or the About page they would assert content that is not there.
+  if (route !== '/') {
+    page = page.replace(/<script type="application\/ld\+json">\s*\{[^]*?\}\s*<\/script>/g, (blk) =>
+      /^<script[^>]*>\s*\{\s*"@context":\s*"[^"]*",\s*"@type":\s*"(WebSite|Organization|WebApplication|ItemList)"/.test(blk) ? '' : blk)
+  }
 
   // Rewrite internal links to the trailing-slash form the host serves with a
   // 200, so crawlers following prerendered links never hit the /path -> /path/

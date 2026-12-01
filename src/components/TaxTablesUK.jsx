@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
+import { editedLabel } from '../lib/pageDate'
 
 // Every figure on this page mirrors the constants used by the live calculators,
 // so the tables and the tools can never disagree.
@@ -66,7 +67,7 @@ export default function TaxTablesUK() {
         <Link to="/us-tax-rates-2026" className="text-indigo-600 hover:underline font-medium">US tax tables →</Link>
       </p>
       <p className="text-xs text-emerald-700 bg-emerald-50 inline-flex items-center gap-1 rounded-full px-2.5 py-1 mb-6">
-        ✓ Checked against HMRC &amp; GOV.UK · July 2026
+        Based on HMRC &amp; GOV.UK published figures · last edited {editedLabel('/uk-tax-rates-2026/')}
       </p>
 
       {/* The tables are the easy part. This is the context that actually

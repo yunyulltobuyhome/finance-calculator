@@ -90,7 +90,7 @@ export default function ArticlePage() {
       </p>
       {guide.source && (
         <p className="text-xs text-emerald-700 bg-emerald-50 inline-flex items-center gap-1 rounded-full px-2.5 py-1 mb-5">
-          ✓ Checked against {guide.source}
+          Based on {guide.source} published rules
         </p>
       )}
 

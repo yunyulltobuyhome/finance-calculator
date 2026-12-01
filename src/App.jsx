@@ -47,6 +47,8 @@ import Logo from './components/Logo'
 import ResultActions from './components/ResultActions'
 import CookieConsent from './components/CookieConsent'
 import { NEXT_STEPS } from './data/nextSteps'
+import { editedLabel } from './lib/pageDate'
+import { PAGE_DATES } from './data/pageDates.js'
 
 // Calculator → matching in-depth guide, for a tool↔content funnel (more
 // pageviews per session = more ad impressions, plus better dwell time/SEO).
@@ -540,7 +542,7 @@ export function Layout() {
 
   // WebSite + Organization JSON-LD live in index.html (every page), so they are
   // not re-injected here. Only page-specific schema is emitted below.
-  const schemaApp = currentTab ? { "@context": "https://schema.org", "@type": "SoftwareApplication", "name": currentTab.title, "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": currentTab.description, "url": canonicalUrl, "image": "https://joincalc.com/og-image.png", "dateModified": "2026-06-30", "provider": { "@type": "Organization", "name": "JoinCalc", "url": "https://joincalc.com" } } : null
+  const schemaApp = currentTab ? { "@context": "https://schema.org", "@type": "SoftwareApplication", "name": currentTab.title, "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "description": currentTab.description, "url": canonicalUrl, "image": "https://joincalc.com/og-image.png", "dateModified": PAGE_DATES[canonicalPath] || undefined, "provider": { "@type": "Organization", "name": "JoinCalc", "url": "https://joincalc.com" } } : null
   // NOTE: no auto-generated FAQPage schema here. Google requires FAQ markup to
   // mirror FAQs visible on the page; the old one-question schema ("What is the
   // X calculator?") never appeared in the page body, which reads as spammy
@@ -619,7 +621,7 @@ export function Layout() {
               {currentTab.lastUpdated && (
                 <span className="ml-auto text-xs text-gray-400 bg-gray-100 px-2 py-1 rounded-full"
                   title={currentTab.source ? `Figures checked against ${currentTab.source}` : undefined}>
-                  ✓ {currentTab.source ? `Checked against ${currentTab.source}` : 'Verified'} · {currentTab.lastUpdated}
+                  {currentTab.source ? `Based on ${currentTab.source} published rates` : 'Standard formula'} · last edited {editedLabel(currentTab.path)}
                 </span>
               )}
             </div>

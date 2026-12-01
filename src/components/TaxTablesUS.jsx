@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
+import { editedLabel } from '../lib/pageDate'
 
 // Figures mirror the constants used by the live calculators (IRS/SSA-sourced).
 function Section({ title, calc, children, note }) {
@@ -65,7 +66,7 @@ export default function TaxTablesUS() {
         <Link to="/uk-tax-rates-2026" className="text-indigo-600 hover:underline font-medium">UK tax tables →</Link>
       </p>
       <p className="text-xs text-emerald-700 bg-emerald-50 inline-flex items-center gap-1 rounded-full px-2.5 py-1 mb-6">
-        ✓ Checked against IRS · July 2026
+        Based on IRS published figures · last edited {editedLabel('/us-tax-rates-2026/')}
       </p>
 
       {/* Tables on their own tell you almost nothing — this is the part most
