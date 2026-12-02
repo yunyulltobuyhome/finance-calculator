@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import { BrowserRouter, Routes, Route, Link, useLocation } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import FIRECalc from './components/FIRECalc'
@@ -29,6 +28,7 @@ import Contact from './components/Contact'
 import Methodology from './components/Methodology'
 import TaxCliffs from './components/TaxCliffs'
 import Home from './components/Home'
+import Calculators from './components/Calculators'
 import VATCalc from './components/VATCalc'
 import PayRiseCalc from './components/PayRiseCalc'
 import CreditCardPayoffCalc from './components/CreditCardPayoffCalc'
@@ -326,7 +326,7 @@ const NAV = [
 ]
 
 const allTabs = NAV.flatMap(g => g.items)
-const STATIC_PAGES = ['/privacy', '/terms', '/about', '/contact', '/methodology', '/tax-cliffs', '/uk-tax-rates-2026', '/us-tax-rates-2026']
+const STATIC_PAGES = ['/privacy', '/terms', '/about', '/contact', '/methodology', '/tax-cliffs', '/calculators', '/uk-tax-rates-2026', '/us-tax-rates-2026']
 
 const CALC_CATEGORY = {}
 NAV.forEach(g => g.items.forEach(it => { CALC_CATEGORY[it.path] = g.category }))
@@ -376,9 +376,9 @@ function SiteFooter() {
   return (
     <footer className="no-print border-t border-gray-100 mt-10 pt-6 pb-8 text-center">
       <nav className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs text-gray-400">
-        <Link to="/" className="hover:text-indigo-500">All Calculators</Link>
-        <Link to="/guides" className="hover:text-indigo-500">Guides</Link>
-        <Link to="/uk-tax-rates-2026" className="hover:text-indigo-500">2026 Tax Tables</Link>
+        <Link to="/" className="hover:text-indigo-500">Articles</Link>
+        <Link to="/calculators" className="hover:text-indigo-500">Calculators</Link>
+                <Link to="/uk-tax-rates-2026" className="hover:text-indigo-500">2026 Tax Tables</Link>
         <Link to="/tax-cliffs" className="hover:text-indigo-500">Tax Cliffs</Link>
         <Link to="/methodology" className="hover:text-indigo-500">How We Calculate</Link>
         <Link to="/about" className="hover:text-indigo-500">About</Link>
@@ -397,88 +397,6 @@ function SiteFooter() {
         Estimates only; not financial advice.
       </p>
     </footer>
-  )
-}
-
-function Sidebar({ onClose }) {
-  const location = useLocation()
-  // Normalise the trailing slash so active states work on /salary/ etc.
-  const path = location.pathname !== '/' ? location.pathname.replace(/\/+$/, '') : '/'
-  return (
-    <nav className="flex flex-col h-full">
-      <div className="p-5 border-b border-gray-100">
-        <Link to="/" onClick={onClose}><Logo size="md" theme="light" /></Link>
-      </div>
-      <div className="flex-1 overflow-y-auto py-3 px-3">
-        <Link to="/" onClick={onClose}
-          className={`flex items-center gap-3 px-3 py-2 rounded-lg mb-3 text-sm font-medium transition-all ${
-            path === '/' ? 'bg-indigo-600 text-white' : 'text-gray-600 hover:bg-gray-100'
-          }`}>
-          <span>All Calculators</span>
-        </Link>
-        <Link to="/guides" onClick={onClose}
-          className={`flex items-center gap-3 px-3 py-2 rounded-lg mb-3 text-sm font-medium transition-all ${
-            path.startsWith('/guides') ? 'bg-indigo-600 text-white' : 'text-gray-600 hover:bg-gray-100'
-          }`}>
-          <span>Money Guides</span>
-        </Link>
-        <Link to="/uk-tax-rates-2026" onClick={onClose}
-          className={`flex items-center gap-3 px-3 py-2 rounded-lg mb-3 text-sm font-medium transition-all ${
-            path.includes('-tax-rates-') ? 'bg-indigo-600 text-white' : 'text-gray-600 hover:bg-gray-100'
-          }`}>
-          <span>2026 Tax Tables</span>
-        </Link>
-        <Link to="/tax-cliffs" onClick={onClose}
-          className={`flex items-center gap-3 px-3 py-2 rounded-lg mb-3 text-sm font-medium transition-all ${
-            path === '/tax-cliffs' ? 'bg-indigo-600 text-white' : 'text-gray-600 hover:bg-gray-100'
-          }`}>
-          <span>Tax Cliffs &amp; Quirks</span>
-        </Link>
-        {NAV.map((group) => (
-          <div key={group.category} className="mb-4">
-            <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider px-2 mb-1">
-              {group.category}
-            </p>
-            {group.items.map((tab) => {
-              const isActive = path === tab.path
-              return (
-                <Link key={tab.path} to={tab.path} onClick={onClose}
-                  className={`flex items-center gap-3 px-3 py-2 rounded-lg mb-0.5 text-sm font-medium transition-all ${
-                    isActive ? 'bg-indigo-600 text-white' : 'text-gray-600 hover:bg-gray-100'
-                  }`}>
-                  <span>{tab.label}</span>
-                </Link>
-              )
-            })}
-          </div>
-        ))}
-      </div>
-      {/* Who is behind the numbers belongs in the navigation, not buried as
-          fine print, for tax content it is part of the answer, not a legal
-          footnote. */}
-      <div className="px-3 pt-3 border-t border-gray-100">
-        <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider px-2 mb-1">
-          About This Site
-        </p>
-        {[
-          { path: '/about', label: 'Who runs JoinCalc' },
-          { path: '/methodology', label: 'How we calculate' },
-          { path: '/contact', label: 'Contact & corrections' },
-        ].map(item => (
-          <Link key={item.path} to={item.path} onClick={onClose}
-            className={`flex items-center gap-3 px-3 py-2 rounded-lg mb-0.5 text-sm font-medium transition-all ${
-              path === item.path ? 'bg-indigo-600 text-white' : 'text-gray-600 hover:bg-gray-100'
-            }`}>
-            <span>{item.label}</span>
-          </Link>
-        ))}
-      </div>
-      <div className="p-4 space-y-1">
-        <Link to="/privacy" onClick={onClose} className="block text-xs text-gray-400 hover:text-indigo-500">Privacy Policy</Link>
-        <Link to="/terms" onClick={onClose} className="block text-xs text-gray-400 hover:text-indigo-500">Terms of Service</Link>
-        <p className="text-xs text-gray-300 mt-2">© 2026 JoinCalc</p>
-      </div>
-    </nav>
   )
 }
 
@@ -505,7 +423,6 @@ export function Layout() {
   // an AdSense "low value content" review, and since they were already out of
   // the sitemap and blocked in robots.txt they earned nothing to offset that.
   const isUnknown = !isHome && !isStatic && !isGuide && !currentTab
-  const [mobileOpen, setMobileOpen] = useState(false)
 
   // Embeddable calculators render chrome-less (no sidebar/header/footer/cookie
   // banner) so third-party sites can iframe them.
@@ -520,16 +437,16 @@ export function Layout() {
   // Search Console shows ~82% of impressions come from the UK, so the site
   // identity leads with UK tax rather than describing four countries equally.
   const seoTitle = isHome
-    ? 'UK Tax Calculators 2026/27, Stamp Duty, NI & Pay | JoinCalc'
+    ? 'JoinCalc: UK Tax and Money Explained, With Calculators'
     : isStatic ? 'JoinCalc, UK Tax & Money Calculators'
     : currentTab?.title || 'JoinCalc'
 
   const seoDesc = isHome
-    ? 'Free UK tax calculators for 2026/27, stamp duty, National Insurance, take-home pay, VAT, capital gains, corporation tax and more, built on HMRC rates. Instant, no sign-up, nothing leaves your browser.'
+    ? 'Plain-English articles on UK tax, pay and borrowing for 2026/27, checked against HMRC and GOV.UK, each with a free calculator for your own numbers.'
     : currentTab?.description || ''
 
   const seoKeywords = isHome
-    ? 'uk tax calculator 2026, stamp duty calculator, national insurance calculator, take home pay calculator uk, vat calculator, capital gains tax calculator uk, corporation tax calculator, self employed tax calculator, student loan repayment calculator, redundancy pay calculator'
+    ? 'uk tax explained, stamp duty, national insurance, take home pay uk, capital gains tax uk, student loan repayments, redundancy pay'
     : currentTab?.keywords || ''
 
   // Normalise trailing slash so the canonical matches the prerendered one
@@ -548,10 +465,10 @@ export function Layout() {
   // X calculator?") never appeared in the page body, which reads as spammy
   // structured data. Guides emit real FAQPage schema that matches their
   // visible FAQ sections.
-  const schemaBreadcrumb = !isHome && !isStatic && currentTab ? { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://joincalc.com" }, { "@type": "ListItem", "position": 2, "name": currentTab.label, "item": canonicalUrl }] } : null
+  const schemaBreadcrumb = !isHome && !isStatic && currentTab ? { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://joincalc.com" }, { "@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://joincalc.com/calculators/" }, { "@type": "ListItem", "position": 3, "name": currentTab.label, "item": canonicalUrl }] } : null
 
   return (
-    <div className="min-h-screen bg-gray-50 flex">
+    <div className="min-h-screen bg-gray-50">
       <Helmet>
         {/* Page-specific tags are skipped on pages that own their own <Helmet>
             (/guides articles) and on unknown URLs, where NotFound owns the
@@ -585,34 +502,33 @@ export function Layout() {
         {schemaBreadcrumb && <script type="application/ld+json">{JSON.stringify(schemaBreadcrumb)}</script>}
       </Helmet>
 
-      <aside className="hidden md:flex flex-col w-56 bg-white border-r border-gray-200 fixed h-full z-10">
-        <Sidebar onClose={() => {}} />
-      </aside>
-
-      {mobileOpen && (
-        <div className="fixed inset-0 z-40 md:hidden">
-          <div className="absolute inset-0 bg-black/40" onClick={() => setMobileOpen(false)} />
-          <aside className="absolute left-0 top-0 bottom-0 w-64 bg-white z-50 shadow-xl">
-            <Sidebar onClose={() => setMobileOpen(false)} />
-          </aside>
-        </div>
-      )}
-
-      <div className="flex-1 md:ml-56">
-        <header className="md:hidden bg-white border-b border-gray-200 px-4 py-3 flex items-center gap-3 sticky top-0 z-30">
-          <button onClick={() => setMobileOpen(true)} className="p-2 rounded-lg hover:bg-gray-100 transition-colors">
-            <svg className="w-5 h-5 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
-            </svg>
-          </button>
-          <Link to="/"><Logo size="sm" theme="light" /></Link>
-          {currentTab && <span className="text-gray-400 text-xs ml-auto">{currentTab.label}</span>}
+      <div>
+        <header className="no-print bg-white border-b border-gray-200">
+          <div className="max-w-3xl mx-auto px-4 md:px-8 py-4 flex flex-wrap items-center gap-x-6 gap-y-2">
+            <Link to="/" className="mr-auto"><Logo size="md" theme="light" /></Link>
+            <nav className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
+              {[
+                { to: '/', label: 'Articles', on: isHome || isGuide },
+                { to: '/calculators', label: 'Calculators', on: path === '/calculators' || !!currentTab },
+                { to: '/uk-tax-rates-2026', label: 'Tax tables', on: path.includes('-tax-rates-') },
+                { to: '/about', label: 'About', on: path === '/about' || path === '/methodology' || path === '/contact' },
+              ].map(l => (
+                <Link key={l.to} to={l.to}
+                  className={l.on ? 'text-indigo-700 font-semibold' : 'text-gray-600 hover:text-indigo-600'}>
+                  {l.label}
+                </Link>
+              ))}
+            </nav>
+          </div>
         </header>
 
         {!isHome && !isStatic && currentTab && (
-          <header className="hidden md:block bg-white border-b border-gray-200 px-8 py-4">
+          <header className="bg-white border-b border-gray-200">
+           <div className="max-w-3xl mx-auto px-4 md:px-8 py-4">
             <nav className="text-xs text-gray-400 mb-2">
               <Link to="/" className="hover:text-indigo-500">Home</Link>
+              <span className="mx-2">›</span>
+              <Link to="/calculators" className="hover:text-indigo-500">Calculators</Link>
               <span className="mx-2">›</span>
               <span className="text-gray-600">{currentTab.label}</span>
             </nav>
@@ -626,23 +542,18 @@ export function Layout() {
               )}
             </div>
             <p className="text-sm text-gray-400 mt-0.5">{currentTab.description}</p>
+          </div>
           </header>
         )}
 
-        {isHome && (
-          <header className="hidden md:block bg-white border-b border-gray-200 px-8 py-4">
-            <div className="text-lg font-bold text-gray-800">All Calculators</div>
-            <p className="text-sm text-gray-400 mt-0.5">Free UK tax &amp; money calculators, HMRC rates for 2026/27</p>
-          </header>
-        )}
-
-        <main className="max-w-2xl mx-auto px-4 md:px-8 py-6">
+        <main className="max-w-3xl mx-auto px-4 md:px-8 py-8">
           {isStatic && (
-            <Link to="/" className="text-sm text-indigo-600 hover:underline block mb-4">← Back to Calculators</Link>
+            <Link to="/" className="text-sm text-indigo-600 hover:underline block mb-4">← Back to articles</Link>
           )}
           <div className={(isStatic || isHome || ownsMeta || isUnknown) ? '' : 'bg-white rounded-2xl border border-gray-200 p-6'}>
             <Routes>
               <Route path="/"                   element={<Home />} />
+              <Route path="/calculators"        element={<Calculators />} />
               <Route path="/vat"                element={<VATCalc />} />
               <Route path="/pay-rise"           element={<PayRiseCalc />} />
               <Route path="/credit-card-payoff" element={<CreditCardPayoffCalc />} />

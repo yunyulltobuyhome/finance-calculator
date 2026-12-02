@@ -35,6 +35,7 @@ export const PAGE_DATES = {
   "/contact/": "2026-12-01",
   "/uk-tax-rates-2026/": "2026-12-01",
   "/us-tax-rates-2026/": "2026-12-01",
+  "/calculators/": "2026-12-01",
   "/guides/": "2026-12-01",
   "/guides/how-is-stamp-duty-calculated-uk/": "2026-06-01",
   "/guides/how-much-capital-gains-tax-uk/": "2026-06-01",

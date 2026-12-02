@@ -18,20 +18,20 @@ export default function GuidesIndex() {
   }
 
   return (
-    <div className="max-w-2xl mx-auto px-4 md:px-8 py-6">
+    <div>
       <Helmet>
-        <title>Money Guides: UK Tax & Finance Explained | JoinCalc</title>
+        <title>Articles: UK Tax & Finance Explained | JoinCalc</title>
         <meta name="description" content="Plain-English UK money guides on stamp duty, capital gains tax, National Insurance and redundancy pay, each with a free calculator to get your exact figure." />
         <meta name="keywords" content="uk tax guides, stamp duty explained, capital gains tax guide, national insurance explained, redundancy pay guide" />
         <link rel="canonical" href="https://joincalc.com/guides/" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Money Guides: UK Tax & Finance Explained | JoinCalc" />
+        <meta property="og:title" content="Articles: UK Tax & Finance Explained | JoinCalc" />
         <meta property="og:url" content="https://joincalc.com/guides/" />
         <script type="application/ld+json">{JSON.stringify(schemaList)}</script>
       </Helmet>
 
-      <h1 className="text-2xl font-black text-gray-800 mb-2">Money Guides</h1>
+      <h1 className="font-display text-3xl text-gray-800 mb-2">Articles</h1>
       <p className="text-sm text-gray-500 mb-6">
         Clear, jargon-free explanations of how UK tax and money rules actually work, updated for
         2026. Every guide links to a free calculator so you can turn the theory into your own numbers.

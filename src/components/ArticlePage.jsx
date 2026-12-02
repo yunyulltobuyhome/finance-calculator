@@ -31,7 +31,7 @@ export default function ArticlePage() {
     headline: guide.h1,
     description: guide.description,
     image: 'https://joincalc.com/og-image.png',
-    author: { '@type': 'Organization', name: 'JoinCalc' },
+    author: { '@type': 'Person', name: 'Yunsung Nam', url: 'https://joincalc.com/about/' },
     publisher: {
       '@type': 'Organization',
       name: 'JoinCalc',
@@ -54,13 +54,13 @@ export default function ArticlePage() {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://joincalc.com' },
-      { '@type': 'ListItem', position: 2, name: 'Guides', item: 'https://joincalc.com/guides' },
+      { '@type': 'ListItem', position: 2, name: 'Articles', item: 'https://joincalc.com/guides' },
       { '@type': 'ListItem', position: 3, name: guide.h1, item: canonical },
     ],
   }
 
   return (
-    <article className="max-w-2xl mx-auto px-4 md:px-8 py-6">
+    <article>
       <Helmet>
         <title>{guide.title}</title>
         <meta name="description" content={guide.description} />
@@ -79,14 +79,14 @@ export default function ArticlePage() {
       <nav className="text-xs text-gray-400 mb-4">
         <Link to="/" className="hover:text-indigo-500">Home</Link>
         <span className="mx-2">›</span>
-        <Link to="/guides" className="hover:text-indigo-500">Guides</Link>
+        <Link to="/guides" className="hover:text-indigo-500">Articles</Link>
         <span className="mx-2">›</span>
         <span className="text-gray-600">{guide.h1}</span>
       </nav>
 
-      <h1 className="text-2xl font-black text-gray-800 mb-2">{guide.h1}</h1>
+      <h1 className="font-display text-3xl text-gray-800 leading-tight mb-2">{guide.h1}</h1>
       <p className={`text-xs text-gray-400 ${guide.source ? 'mb-1' : 'mb-5'}`}>
-        Updated {guide.updated} · {guide.readMins} min read · Free calculator inside
+        By <Link to="/about" className="underline underline-offset-2">Yunsung Nam</Link> · Updated {guide.updated} · {guide.readMins} min read
       </p>
       {guide.source && (
         <p className="text-xs text-emerald-700 bg-emerald-50 inline-flex items-center gap-1 rounded-full px-2.5 py-1 mb-5">
