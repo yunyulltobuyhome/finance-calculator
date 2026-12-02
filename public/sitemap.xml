@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://joincalc.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://joincalc.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://joincalc.com/stamp-duty/</loc><changefreq>monthly</changefreq><priority>0.9</priority><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://joincalc.com/capital-gains/</loc><changefreq>monthly</changefreq><priority>0.9</priority><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://joincalc.com/inheritance-tax/</loc><changefreq>monthly</changefreq><priority>0.9</priority><lastmod>2026-12-01</lastmod></url>
@@ -35,8 +35,11 @@
   <url><loc>https://joincalc.com/contact/</loc><changefreq>yearly</changefreq><priority>0.4</priority><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://joincalc.com/uk-tax-rates-2026/</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://joincalc.com/us-tax-rates-2026/</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://joincalc.com/calculators/</loc><changefreq>weekly</changefreq><priority>0.8</priority><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://joincalc.com/guides/</loc><changefreq>weekly</changefreq><priority>0.8</priority><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://joincalc.com/calculators/</loc><changefreq>weekly</changefreq><priority>0.8</priority><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://joincalc.com/guides/</loc><changefreq>weekly</changefreq><priority>0.8</priority><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://joincalc.com/guides/uk-marginal-tax-rate-by-income-2026/</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://joincalc.com/guides/what-does-1000-in-your-pension-really-cost-uk/</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://joincalc.com/guides/take-home-pay-on-30k-40k-50k-60k-uk-2026/</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://joincalc.com/guides/how-is-stamp-duty-calculated-uk/</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-06-01</lastmod></url>
   <url><loc>https://joincalc.com/guides/how-much-capital-gains-tax-uk/</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-06-01</lastmod></url>
   <url><loc>https://joincalc.com/guides/how-is-national-insurance-calculated-uk/</loc><changefreq>monthly</changefreq><priority>0.8</priority><lastmod>2026-06-01</lastmod></url>

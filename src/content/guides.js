@@ -10,6 +10,213 @@
 
 export const GUIDES = [
   {
+    slug: 'uk-marginal-tax-rate-by-income-2026',
+    title: 'Your Real Marginal Tax Rate in the UK, 2026/27 | JoinCalc',
+    h1: 'What Is Your Real Marginal Tax Rate in the UK? (2026/27)',
+    description: 'On a pay rise you keep 72p in the pound on most salaries, 58p above £50,270, 38p between £100,000 and £125,140, and less with a student loan. The full table, worked out.',
+    keywords: 'marginal tax rate uk 2026, 62% tax trap, how much of a pay rise do i keep, 60% tax band uk, marginal rate student loan',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 7,
+    tool: { path: '/pay-rise', label: 'Pay Rise Calculator', cta: 'Check how much of your own pay rise you would keep' },
+    intro: 'The headline rates, 20%, 40% and 45%, are not what the next pound you earn is taxed at. National Insurance sits on top, the personal allowance disappears between £100,000 and £125,140, and a student loan adds another 9%. Put together, the rate on your next pound ranges from 0% to 71% depending on where you sit. This article lays out the whole curve for 2026/27 and shows where the odd steps come from.',
+    sections: [
+      {
+        h2: 'The table',
+        body: ['Each figure below is the share of an extra £1,000 of gross pay that goes to income tax, employee National Insurance and, where marked, a Plan 2 student loan. I worked them out by running the same engine the salary calculator uses, adding £1,000 at each income and comparing take-home pay. They assume a standard 1257L tax code and England, Wales or Northern Ireland rates. Scottish bands differ and are not modelled here.'],
+        table: {
+          headers: ['Income band', 'No student loan', 'With Plan 2 loan'],
+          rows: [
+            ['Up to £12,570', '0%', '0% (loan starts at £29,385)'],
+            ['£12,570 to £29,385', '28%', '28%'],
+            ['£29,385 to £50,270', '28%', '37%'],
+            ['£50,270 to £100,000', '42%', '51%'],
+            ['£100,000 to £125,140', '62%', '71%'],
+            ['Above £125,140', '47%', '56%'],
+          ],
+          note: '28% is 20% income tax plus 8% NI. 42% is 40% plus 2% NI. Plan 2 adds 9% of earnings above £29,385.',
+        },
+      },
+      {
+        h2: 'Why it jumps at £50,270',
+        body: [
+          'Two things change at once at £50,270. Income tax steps from 20% to 40%, which adds 20 points. Employee National Insurance falls from 8% to 2%, which takes six off. The net move is 14 points, from 28% to 42%. That is why a person on £49,500 who gets a £1,000 rise keeps £720, and someone on £52,000 who gets the same £1,000 keeps £580.',
+          'Inside the £50,270 band itself the change is gradual in practice, because the first rise only partly crosses the line. Moving from £50,000 to £51,000, for example, puts £270 of the extra money below the line and £730 above it, so the blended rate is 38.3%, not 42%.',
+        ],
+      },
+      {
+        h2: 'The £100,000 to £125,140 band',
+        body: [
+          'GOV.UK states the rule plainly: the personal allowance goes down by £1 for every £2 of adjusted net income above £100,000, and is zero from £125,140. So each extra £2 you earn costs you £1 of allowance. That £1 would have been tax-free and now is taxed at 40%.',
+          'The arithmetic: you pay 40% on the extra £2, which is 80p, and 40% on the £1 of allowance you lose, which is 40p. Together that is £1.20 of tax on £2, or 60%. Add 2% National Insurance and you reach 62%. With a Plan 2 loan it is 71%.',
+          'At £110,000 the allowance has shrunk to £7,570 and the income tax bill is £33,432. At £125,140 the allowance is gone, and from there each extra pound is taxed at 45% plus 2%, so the rate drops back to 47%. This is the only place on the curve where earning more makes the next pound cheaper.',
+        ],
+      },
+      {
+        h2: 'What it means in pounds',
+        list: [
+          'A £2,000 rise at £45,000 leaves you £1,440 better off, or £1,260 with a Plan 2 loan.',
+          'The same rise at £60,000 leaves £1,160, or £980 with the loan.',
+          'At £110,000 it leaves £760, or £580 with the loan.',
+          'A pay rise from £100,000 to £125,140 raises take-home pay by about £9,500 on £25,140 of extra gross pay.',
+        ],
+      },
+      {
+        h2: 'Getting out of the 62% band',
+        body: [
+          'Pension contributions reduce the income the allowance is measured against. If you earn £110,000 and pay £10,000 into a pension through salary sacrifice, your income for these purposes is £100,000, the full allowance is restored, and your take-home pay falls from £72,357 to £68,557. That is a drop of £3,800 for £10,000 going into your pension, a cost of 38p per pound. The article on what a pension contribution really costs has the full comparison.',
+          'Charitable donations under Gift Aid and some other reliefs also reduce adjusted net income. Which one suits you depends on whether you want the money in a pension, with the access limits that come with it, or given away.',
+        ],
+      },
+      {
+        h2: 'Limits of these numbers',
+        body: ['These are marginal rates on pay from a single employment. Rental income, savings interest, dividends and capital gains have their own rates and stack on top. Employer National Insurance is not included because it is paid by the employer, though it is part of the true cost of your pay to them. Check your own tax code on your payslip before relying on any figure here.'],
+      },
+    ],
+    faq: [
+      { q: 'Why is the tax rate between £100,000 and £125,140 effectively 62%?', a: 'Your personal allowance falls by £1 for every £2 you earn above £100,000. Losing that £1 of allowance means paying 40% on it, on top of 40% on the £2 itself. That is 60% before 2% employee National Insurance.' },
+      { q: 'Does a student loan really add 9% to my marginal rate?', a: 'Yes, on earnings above your plan threshold. For Plan 2 the threshold is £29,385 in 2026/27, so every extra pound above it carries a further 9p of repayment. It stops when the loan is cleared or written off.' },
+      { q: 'Is it worth turning down a pay rise to avoid the 60% trap?', a: 'Almost never. Even in the 62% band you keep 38p of each extra pound. A better move is to redirect some of the rise into a pension or salary sacrifice, which can bring income back under £100,000.' },
+    ],
+    related: ['how-much-can-i-earn-before-40-percent-tax-uk', 'what-does-1000-in-your-pension-really-cost-uk'],
+  },
+
+  {
+    slug: 'what-does-1000-in-your-pension-really-cost-uk',
+    title: 'What Does £1,000 Into Your Pension Really Cost You? (UK 2026/27) | JoinCalc',
+    h1: 'What Does £1,000 Into Your Pension Really Cost You?',
+    description: 'A £1,000 pension contribution costs a basic-rate taxpayer £720 through salary sacrifice, £580 above £50,270 and as little as £380 between £100,000 and £125,140.',
+    keywords: 'pension contribution cost uk, salary sacrifice vs relief at source, pension tax relief 40% claim, how much does 1000 pension cost take home',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 7,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Enter a pension contribution and see your take-home pay change' },
+    intro: 'When you put £1,000 into your pension, your pay packet does not fall by £1,000. It falls by less, and how much less depends on your income and on how the pension is set up. Here is what it costs at different salaries under the two arrangements most people have, with the reasoning behind each number.',
+    sections: [
+      {
+        h2: 'The three ways relief works',
+        body: [
+          'GOV.UK describes two automatic routes. In a net pay arrangement your employer takes the contribution from your pay before deducting income tax. In relief at source, you pay from your take-home pay and your pension provider claims 20% basic-rate relief from the government and adds it to the pot. Higher-rate relief on top of that is not automatic under relief at source: GOV.UK says you claim the extra through a Self Assessment return or by contacting HMRC.',
+          'Salary sacrifice is a third route, and it is a change to your contract rather than a tax rule. You agree to be paid less and your employer pays the difference into the pension. Because your pay is lower, both income tax and National Insurance are calculated on less. GOV.UK says such arrangements can reduce the cash earnings on which National Insurance contributions are charged, and notes that HMRC treats arrangements where staff can swap back and forth as not qualifying for the advantage.',
+        ],
+      },
+      {
+        h2: 'What £1,000 costs in take-home pay',
+        body: ['Figures are for 2026/27, England, Wales and Northern Ireland, standard tax code, no student loan. The salary sacrifice column saves income tax and employee NI. The relief at source and net pay column saves income tax only; NI is still charged on the full pay.'],
+        table: {
+          headers: ['Salary', 'Salary sacrifice', 'Relief at source or net pay'],
+          rows: [
+            ['£25,000', '£720', '£800'],
+            ['£40,000', '£720', '£800'],
+            ['£50,000', '£720', '£800'],
+            ['£60,000', '£580', '£600'],
+            ['£80,000', '£580', '£600'],
+            ['£100,000', '£580', '£600'],
+            ['£105,000', '£380', '£400'],
+            ['£120,000', '£380', '£400'],
+          ],
+          note: 'Relief at source assumes the higher-rate relief is claimed. Without the claim, the cost at £60,000 and above is £800, not £600.',
+        },
+      },
+      {
+        h2: 'Reading the table',
+        list: [
+          'Up to £50,270 the cost is £720 by salary sacrifice. You save 20% income tax and 8% NI, so £280 of the £1,000 never leaves the system.',
+          'Between £50,270 and £100,000 the saving is 40% income tax plus 2% NI, which leaves £580.',
+          'Between £100,000 and £125,140 the contribution also pulls your income back toward £100,000, restoring allowance. That stacks another 20 points on top of 42, and the cost drops to £380 per £1,000.',
+          'The difference between the two columns is the NI. It is £20 per £1,000 above £50,270 and £80 below it, which is why salary sacrifice matters more for basic-rate earners than most people expect.',
+        ],
+      },
+      {
+        h2: 'A worked example at £110,000',
+        body: [
+          'With no pension contribution, take-home pay after income tax and NI is £72,357. Pay £10,000 into a pension by salary sacrifice and take-home pay is £68,557. That is a fall of £3,800 for £10,000 going in, so the pension gets £10,000 and your pay packet loses 38%. The rest is tax you no longer pay because your adjusted income is £100,000 and your full personal allowance is back.',
+        ],
+      },
+      {
+        h2: 'Things to check before you sacrifice',
+        list: [
+          'Lower contractual pay can affect things calculated from salary, such as some mortgage affordability checks, life cover multiples and statutory pay. GOV.UK notes employers often use a notional pay figure so workers are not disadvantaged, but not all do. Ask yours.',
+          'Salary sacrifice cannot take your pay below the National Minimum Wage. GOV.UK covers this in its salary sacrifice guidance for employers.',
+          'The money is locked until minimum pension age. A cost of 58p per pound sounds cheap, but it is not available for a deposit.',
+          'A student loan repayment is calculated on earnings, so salary sacrifice also reduces it. A personal pension under relief at source does not.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'Is salary sacrifice always better than a normal pension contribution?', a: 'It saves National Insurance as well as income tax, so it costs you less. The trade-off is a lower contractual salary, which can affect borrowing, some employee benefits and statutory pay. It also needs your employer to offer it.' },
+      { q: 'Do I get higher-rate pension relief automatically?', a: 'It depends on the scheme. A net pay arrangement gives you relief at your top rate through payroll. In relief at source the provider claims 20% only, and GOV.UK says higher earners claim the rest through Self Assessment or by contacting HMRC.' },
+      { q: 'How much can I pay into a pension and still get tax relief?', a: 'GOV.UK says you can get tax relief on contributions worth up to 100% of your annual earnings, subject to the annual allowance. Check the current allowance on GOV.UK before contributing a large sum.' },
+    ],
+    related: ['uk-marginal-tax-rate-by-income-2026', 'how-to-calculate-take-home-pay-uk'],
+  },
+
+  {
+    slug: 'take-home-pay-on-30k-40k-50k-60k-uk-2026',
+    title: 'Take-Home Pay on £30k to £100k in the UK, 2026/27 | JoinCalc',
+    h1: 'Take-Home Pay on £30,000 to £100,000 in the UK (2026/27)',
+    description: 'Annual and monthly take-home pay after income tax and National Insurance at ten salaries from £25,000 to £100,000, with and without a Plan 2 student loan.',
+    keywords: 'take home pay 30000 uk, take home pay 50000 uk 2026, 60k after tax uk, monthly take home pay uk table, salary after tax 2026/27',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Work out take-home pay for your own salary' },
+    intro: 'This is a reference table, not a tutorial. It shows what lands in your bank account at common salaries in 2026/27, with the deductions split out so you can see where the money goes. A few patterns in the numbers are worth pointing out, and the limits of the table are listed at the end.',
+    sections: [
+      {
+        h2: 'Take-home pay by salary',
+        body: ['Employee deductions only: income tax and Class 1 National Insurance, with a standard 1257L code, England, Wales and Northern Ireland bands, no pension and no benefits in kind. The right-hand columns repeat the calculation with a Plan 2 student loan.'],
+        table: {
+          headers: ['Salary', 'Income tax', 'NI', 'Take-home a year', 'A month', 'A month with Plan 2'],
+          rows: [
+            ['£25,000', '£2,486', '£994', '£21,520', '£1,793', '£1,793'],
+            ['£30,000', '£3,486', '£1,394', '£25,120', '£2,093', '£2,089'],
+            ['£35,000', '£4,486', '£1,794', '£28,720', '£2,393', '£2,351'],
+            ['£40,000', '£5,486', '£2,194', '£32,320', '£2,693', '£2,614'],
+            ['£45,000', '£6,486', '£2,594', '£35,920', '£2,993', '£2,876'],
+            ['£50,000', '£7,486', '£2,994', '£39,520', '£3,293', '£3,139'],
+            ['£60,000', '£11,432', '£3,211', '£45,357', '£3,780', '£3,550'],
+            ['£70,000', '£15,432', '£3,411', '£51,157', '£4,263', '£3,959'],
+            ['£80,000', '£19,432', '£3,611', '£56,957', '£4,746', '£4,367'],
+            ['£100,000', '£27,432', '£4,011', '£68,557', '£5,713', '£5,184'],
+          ],
+        },
+      },
+      {
+        h2: 'Three things the table shows',
+        body: [
+          'First, take-home pay as a share of gross falls steadily: 86% at £25,000, 81% at £40,000, 76% at £60,000, 69% at £100,000. The tax system is progressive, but the fall is steeper than the headline rates suggest because of the effects covered in the article on marginal rates.',
+          'Second, the step from £50,000 to £60,000 is worth £5,837 after tax, or 58% of the extra £10,000. The same £10,000 between £30,000 and £40,000 is worth £7,200, or 72%. A rise through the £50,270 line is worth about a fifth less than the same rise below it.',
+          'Third, the last £20,000 between £80,000 and £100,000 yields £11,600 after tax. That is also 58%, the same as the £50,000 to £60,000 step, because the rate sits at 42% across the whole range.',
+        ],
+      },
+      {
+        h2: 'How the figures were produced',
+        body: [
+          'Each row comes from the same calculation engine as the salary calculator, which applies the 2026/27 rates and thresholds from GOV.UK: personal allowance £12,570, basic rate 20% up to £50,270, higher rate 40% to £125,140, and employee National Insurance of 8% between £12,570 and £50,270 and 2% above. Plan 2 repayments are 9% of earnings above £29,385.',
+          'The engine has automated tests that compare its results with figures worked out by hand from those published rules. That is no guarantee it matches your payslip, which is why the next section lists what can differ.',
+        ],
+      },
+      {
+        h2: 'Why your payslip may not match',
+        list: [
+          'A different tax code: if HMRC has adjusted your code for a benefit or underpaid tax, your tax will differ.',
+          'Scotland: income tax bands and rates are different, and the table does not use them.',
+          'Workplace pension: contributions reduce take-home pay, as the pension article explains.',
+          'Pay periods: PAYE calculates tax cumulatively, so a single month can be higher or lower than one twelfth of the annual figure.',
+          'Other loans: Plans 1, 4 and 5 and Postgraduate loans have different thresholds. The student loan calculator covers them.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How much is £50,000 a year after tax in the UK?', a: 'For 2026/27, with a standard tax code and no pension or student loan, £39,520 a year, or £3,293 a month. A Plan 2 student loan reduces that to £3,139 a month.' },
+      { q: 'How much is £30,000 a year after tax?', a: 'About £25,120 a year, or £2,093 a month, after income tax of £3,486 and National Insurance of £1,394.' },
+      { q: 'Why is the monthly figure on my payslip slightly different?', a: 'PAYE works cumulatively across the tax year and rounds in different places, and your tax code or pension scheme may differ from the assumptions here.' },
+    ],
+    related: ['how-to-calculate-take-home-pay-uk', 'uk-marginal-tax-rate-by-income-2026'],
+  },
+
+  {
     slug: 'how-is-stamp-duty-calculated-uk',
     title: 'How Is Stamp Duty Calculated in the UK? 2026 | JoinCalc',
     h1: 'How Is Stamp Duty Calculated in the UK?',
