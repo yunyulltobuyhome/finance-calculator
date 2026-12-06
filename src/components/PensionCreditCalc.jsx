@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { tariffIncome } from '../lib/pensionCredit.js'
 
 // 2026/27 Pension Credit rates
 const PC_RATES = {
@@ -11,15 +12,18 @@ const PC_RATES = {
   savingsCreditMaxSingle: 17.96,
   savingsCreditMaxCouple: 20.10,
   // Additional amounts
-  severeDisabilitySingle: 76.40,
-  severeDisabilityCouple: 76.40, // per qualifying person
-  carerAddition: 46.00,
+  // GOV.UK "Pension Credit: what you'll get", 2026/27
+  severeDisability: 86.05, // per qualifying person
+  carerAddition: 48.15,
 }
+
 
 export default function PensionCreditCalc() {
   const [situation, setSituation] = useState('single')
   const [weeklyIncome, setWeeklyIncome] = useState('')
+  const [savings, setSavings] = useState('')
   const [hasSevereDisability, setHasSevereDisability] = useState(false)
+  const [partnerSevere, setPartnerSevere] = useState(false)
   const [isCarer, setIsCarer] = useState(false)
   const [reachedPensionAgePre2016, setReachedPensionAgePre2016] = useState(false)
   const [result, setResult] = useState(null)
@@ -28,7 +32,8 @@ export default function PensionCreditCalc() {
   const fmtAnnual = (n) => '£' + Math.round(n * 52).toLocaleString()
 
   const calculate = () => {
-    const income = parseFloat(weeklyIncome) || 0
+    const tariff = tariffIncome(parseFloat(String(savings).replace(/,/g, '')) || 0)
+    const income = (parseFloat(weeklyIncome) || 0) + tariff
     const isCouple = situation === 'couple'
 
     let standardMinimum = isCouple
@@ -37,9 +42,10 @@ export default function PensionCreditCalc() {
 
     // Add severe disability
     if (hasSevereDisability) {
-      standardMinimum += isCouple
-        ? PC_RATES.severeDisabilityCouple * 2
-        : PC_RATES.severeDisabilitySingle
+      standardMinimum += PC_RATES.severeDisability
+    }
+    if (isCouple && partnerSevere) {
+      standardMinimum += PC_RATES.severeDisability
     }
 
     // Add carer addition
@@ -75,6 +81,7 @@ export default function PensionCreditCalc() {
       standardMinimum,
       guaranteeCredit,
       savingsCredit,
+      tariff,
       totalWeekly,
       qualifiesGuarantee,
       qualifiesSavings,
@@ -129,11 +136,27 @@ export default function PensionCreditCalc() {
           </div>
         </div>
 
+        <div>
+          <label className="block text-sm font-semibold text-gray-700 mb-1">
+            Savings and investments
+          </label>
+          <p className="text-xs text-gray-400 mb-1">
+            The first £10,000 is ignored. Each £500 above it counts as £1 a week of income.
+          </p>
+          <div className="relative">
+            <span className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-500">£</span>
+            <input type="number" value={savings} onChange={e => setSavings(e.target.value)}
+              placeholder="e.g. 12000"
+              className="w-full pl-7 pr-3 py-3 border border-gray-200 rounded-xl text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-300" />
+          </div>
+        </div>
+
         <div className="space-y-3">
           <p className="text-sm font-semibold text-gray-700">Additional Circumstances</p>
           {[
-            { key: 'severeDisability', label: 'Severe Disability Premium', desc: 'You or your partner receives certain disability benefits and no one gets Carer\'s Allowance for looking after you', value: hasSevereDisability, setter: setHasSevereDisability },
-            { key: 'carer', label: 'Carer Addition', desc: 'You receive Carer\'s Allowance or have underlying entitlement to it', value: isCarer, setter: setIsCarer },
+            { key: 'severeDisability', label: 'Severe Disability Premium', desc: 'You get Attendance Allowance, the daily living part of PIP, or the middle or higher care rate of DLA. Adds £86.05 a week', value: hasSevereDisability, setter: setHasSevereDisability },
+            ...(situation === 'couple' ? [{ key: 'partnerSevere', label: 'Your partner also qualifies for the disability amount', desc: 'A second £86.05 a week', value: partnerSevere, setter: setPartnerSevere }] : []),
+            { key: 'carer', label: 'Carer Addition', desc: 'You get Carer\'s Allowance or Carer Support Payment, or have claimed it. Adds £48.15 a week', value: isCarer, setter: setIsCarer },
             { key: 'pre2016', label: 'Reached State Pension Age before 6 April 2016', desc: 'Required to qualify for Savings Credit', value: reachedPensionAgePre2016, setter: setReachedPensionAgePre2016 },
           ].map(({ key, label, desc, value, setter }) => (
             <label key={key} className="flex items-start gap-3 cursor-pointer bg-gray-50 rounded-xl p-3">
@@ -193,7 +216,7 @@ export default function PensionCreditCalc() {
                   <span className="font-semibold">{fmt(result.standardMinimum)}/wk</span>
                 </div>
                 <div className="flex justify-between">
-                  <span className="text-gray-500">Your weekly income</span>
+                  <span className="text-gray-500">Your weekly income{result.tariff > 0 ? ` (incl. £${result.tariff} from savings)` : ''}</span>
                   <span className="font-semibold">{fmt(result.income)}/wk</span>
                 </div>
                 {result.guaranteeCredit > 0 && (
@@ -281,7 +304,7 @@ export default function PensionCreditCalc() {
             {[
               {
                 q: 'Does Pension Credit affect my other benefits?',
-                a: 'Claiming Pension Credit can unlock additional help. If you receive Guarantee Credit, you may automatically qualify for maximum Housing Benefit, Council Tax Reduction, free NHS dental treatment, and Cold Weather Payments. From 2024, Winter Fuel Payment is also linked to Pension Credit eligibility.',
+                a: 'Claiming Pension Credit can unlock additional help. If you receive Guarantee Credit, you may automatically qualify for maximum Housing Benefit, Council Tax Reduction, free NHS dental treatment, and Cold Weather Payments. For winter 2026 to 2027 GOV.UK says the Winter Fuel Payment of £100 to £300 goes to people born on or before 27 June 1960, and is paid back through tax if your income is over £35,000.',
               },
               {
                 q: 'What income counts toward Pension Credit?',

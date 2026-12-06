@@ -265,3 +265,15 @@ test('UK 2026/27 constants match gov.uk', async () => {
   assert.deepEqual(UK.studentLoanPlans.map(p => [p.name, p.threshold]).filter(x => x[0] !== 'None'),
     [['Plan 1', 26900], ['Plan 2', 29385], ['Plan 4 (Scotland)', 33795], ['Plan 5', 25000], ['Postgraduate', 21000]])
 })
+
+test('Pension Credit savings: GOV.UK example, £11,000 counts as £2 a week', async () => {
+  const { tariffIncome } = await import('../src/lib/pensionCredit.js')
+  assert.equal(tariffIncome(11000), 2)
+  assert.equal(tariffIncome(10000), 0)
+  assert.equal(tariffIncome(10001), 1)
+})
+
+test('CGT: matches the GOV.UK worked example (taxable income £20,000, gains £12,600 → £1,728)', async () => {
+  const { calcUKCGT } = await import('../src/lib/cgt.js')
+  assert.equal(calcUKCGT(12600, 20000 + 12570).tax, 1728)
+})
