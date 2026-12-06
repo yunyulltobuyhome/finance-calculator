@@ -10,6 +10,97 @@
 
 export const GUIDES = [
   {
+    slug: 'stamp-duty-on-every-house-price-uk-2026',
+    title: 'How Much Stamp Duty on £300k, £350k, £400k? Every Price, 2026 | JoinCalc',
+    h1: 'How Much Stamp Duty Will I Pay? Every Common Price From £100k to £2m',
+    description: 'Stamp duty on £300,000 is £5,000, on £350,000 £7,500, on £400,000 £10,000. A full table for home movers, first-time buyers and second homes in England and Northern Ireland.',
+    keywords: 'how much stamp duty on 300k, stamp duty on 350000, how much stamp duty on 400k, stamp duty on 500k, stamp duty table 2026',
+    updated: 'December 2026',
+    source: 'HMRC',
+    readMins: 6,
+    tool: { path: '/stamp-duty', label: 'Stamp Duty Calculator', cta: 'Price not in the table? Enter it here' },
+    intro: 'Most people searching for stamp duty want one number: the bill on the price they are looking at. So here are the numbers first, for thirty common prices and three kinds of buyer, then the three points in the rules where the bill does something odd. All figures are for England and Northern Ireland at the rates in force since 1 April 2025. Scotland and Wales have their own taxes and are not covered.',
+    sections: [
+      {
+        h2: 'Stamp duty by price',
+        body: ['Home mover means you are buying your only home and have owned one before. First-time buyer means neither you nor anyone buying with you has ever owned a home anywhere. Additional property covers second homes and buy-to-let, where a 5% surcharge applies to the whole price.'],
+        table: {
+          headers: ['Price', 'Home mover', 'First-time buyer', 'Additional property'],
+          rows: [
+            ['£100,000', '£0', '£0', '£5,000'],
+            ['£130,000', '£100', '£0', '£6,600'],
+            ['£160,000', '£700', '£0', '£8,700'],
+            ['£180,000', '£1,100', '£0', '£10,100'],
+            ['£220,000', '£1,900', '£0', '£12,900'],
+            ['£250,000', '£2,500', '£0', '£15,000'],
+            ['£270,000', '£3,500', '£0', '£17,000'],
+            ['£275,000', '£3,750', '£0', '£17,500'],
+            ['£285,000', '£4,250', '£0', '£18,500'],
+            ['£300,000', '£5,000', '£0', '£20,000'],
+            ['£310,000', '£5,500', '£500', '£21,000'],
+            ['£320,000', '£6,000', '£1,000', '£22,000'],
+            ['£325,000', '£6,250', '£1,250', '£22,500'],
+            ['£350,000', '£7,500', '£2,500', '£25,000'],
+            ['£400,000', '£10,000', '£5,000', '£30,000'],
+            ['£425,000', '£11,250', '£6,250', '£32,500'],
+            ['£450,000', '£12,500', '£7,500', '£35,000'],
+            ['£500,000', '£15,000', '£10,000', '£40,000'],
+            ['£550,000', '£17,500', '£17,500', '£45,000'],
+            ['£600,000', '£20,000', '£20,000', '£50,000'],
+            ['£750,000', '£27,500', '£27,500', '£65,000'],
+            ['£800,000', '£30,000', '£30,000', '£70,000'],
+            ['£900,000', '£35,000', '£35,000', '£80,000'],
+            ['£1,000,000', '£43,750', '£43,750', '£93,750'],
+            ['£1,100,000', '£53,750', '£53,750', '£108,750'],
+            ['£1,500,000', '£93,750', '£93,750', '£168,750'],
+            ['£2,000,000', '£153,750', '£153,750', '£253,750'],
+          ],
+          note: 'Buyers who are not UK resident pay a further 2% of the price on top of every column.',
+        },
+      },
+      {
+        h2: 'How the home mover figure is worked out',
+        body: [
+          'Stamp duty is charged in slices. Nothing on the first £125,000, 2% on the part from £125,001 to £250,000, 5% from £250,001 to £925,000, 10% from £925,001 to £1.5 million and 12% above that.',
+          'Take £350,000. The first £125,000 is free. The next £125,000 at 2% is £2,500. The last £100,000 at 5% is £5,000. Total £7,500. That is 2.1% of the price, not 5%, which is why multiplying the price by the top rate always gives too high an answer.',
+        ],
+      },
+      {
+        h2: 'The £500,000 cliff for first-time buyers',
+        body: [
+          'First-time buyers pay nothing up to £300,000 and 5% on the part between £300,000 and £500,000. Above £500,000 the relief is not reduced, it is removed completely, and the normal home mover rates apply to the whole price.',
+          'So a first-time buyer at £500,000 pays £10,000, and at £500,001 pays £15,000. One extra pound costs £5,000. If you are a first-time buyer negotiating just above £500,000, getting the price to £500,000 exactly is worth more than the price cut itself. It is also why the first-time buyer and home mover columns are identical from £550,000 up.',
+        ],
+      },
+      {
+        h2: 'Where the rate jumps',
+        list: [
+          'At £125,000 home movers start paying, at 2% on the excess. A £130,000 home costs £100.',
+          'At £250,000 the rate on each extra pound rises from 2% to 5%. Between £250,000 and £300,000 the bill doubles from £2,500 to £5,000.',
+          'At £925,000 the marginal rate becomes 10%, so the bill rises £10,000 between £1,000,000 and £1,100,000, twice the £5,000 rise between £800,000 and £900,000.',
+          'The 5% additional-property surcharge applies from the first pound, so even a £100,000 buy-to-let pays £5,000.',
+        ],
+      },
+      {
+        h2: 'Things that change the bill',
+        list: [
+          'Buying with someone who has owned a home before means neither of you gets first-time buyer relief.',
+          'If you buy a new home before selling your old one, you usually pay the additional property rate and can claim the surcharge back if you sell the old home within three years.',
+          'Stamp duty is due within 14 days of completion. Your solicitor normally files the return and pays it from your funds.',
+          'Scotland charges Land and Buildings Transaction Tax and Wales charges Land Transaction Tax, with different bands.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How much stamp duty will I pay on £300,000?', a: '£5,000 if you are a home mover, nothing if you are a first-time buyer, and £20,000 if it is an additional property. That is for England and Northern Ireland.' },
+      { q: 'How much stamp duty on £400,000?', a: '£10,000 for a home mover, £5,000 for a first-time buyer and £30,000 for an additional property.' },
+      { q: 'How much stamp duty on £500,000?', a: '£15,000 for a home mover and £10,000 for a first-time buyer. One pound more and the first-time buyer bill becomes £15,000, because relief stops above £500,000.' },
+      { q: 'Is stamp duty paid on the whole price?', a: 'No. Except for the additional property surcharge, each rate applies only to the slice of the price inside its band.' },
+    ],
+    related: ['how-is-stamp-duty-calculated-uk', 'how-much-can-i-borrow-for-a-mortgage'],
+  },
+
+  {
     slug: 'uk-marginal-tax-rate-by-income-2026',
     title: 'Your Real Marginal Tax Rate in the UK, 2026/27 | JoinCalc',
     h1: 'What Is Your Real Marginal Tax Rate in the UK? (2026/27)',

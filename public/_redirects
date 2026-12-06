@@ -11,6 +11,13 @@
 /capital-gains/:slug       /capital-gains/       301
 /auto-loan/:slug           /auto-loan/           301
 /credit-card-payoff/:slug  /credit-card-payoff/  301
+# Same URLs with a trailing slash, which the host otherwise answers with 404.
+/mortgage/:slug/         /mortgage/           301
+/salary/:slug/           /salary/             301
+/stamp-duty/:slug/       /stamp-duty/         301
+/capital-gains/:slug/    /capital-gains/      301
+/auto-loan/:slug/        /auto-loan/          301
+/credit-card-payoff/:slug/ /credit-card-payoff/ 301
 
 # Embeddable widgets are client-routed and not prerendered, so they keep an
 # explicit rewrite. This replaces the old catch-all (/* /index.html 200), which

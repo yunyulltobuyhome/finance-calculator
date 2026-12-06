@@ -37,6 +37,7 @@ export const PAGE_DATES = {
   "/us-tax-rates-2026/": "2026-12-01",
   "/calculators/": "2026-12-02",
   "/guides/": "2026-12-02",
+  "/guides/stamp-duty-on-every-house-price-uk-2026/": "2026-12-01",
   "/guides/uk-marginal-tax-rate-by-income-2026/": "2026-12-01",
   "/guides/what-does-1000-in-your-pension-really-cost-uk/": "2026-12-01",
   "/guides/take-home-pay-on-30k-40k-50k-60k-uk-2026/": "2026-12-01",

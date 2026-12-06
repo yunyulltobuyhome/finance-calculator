@@ -87,8 +87,8 @@ const NAV = [
       },
       {
         label: 'Capital Gains', path: '/capital-gains',
-        title: "Capital Gains Tax Calculator 2026: US & UK | JoinCalc",
-        description: "Work out your exact CGT bill in seconds for shares, property or crypto, 2026 US & UK rates and allowances built in. Free, no sign-up.",
+        title: "Capital Gains Tax Calculator: 2025/26 & 2026/27 Rates | JoinCalc",
+        description: "UK CGT is 18% and 24% with a £3,000 allowance in both 2025/26 and 2026/27. Enter your gain and income to see which rate applies and the exact bill. US rates included.",
         keywords: 'capital gains tax calculator 2026, UK CGT calculator, US capital gains tax, long term capital gains',
         lastUpdated: 'January 2026',
         source: "HMRC & IRS",
@@ -141,7 +141,7 @@ const NAV = [
       {
         label: 'Buy vs Rent', path: '/buy-vs-rent',
         title: "Rent vs Buy Calculator: The Year Buying Pays Off | JoinCalc",
-        description: "Find the year buying overtakes renting. Counts stamp duty or closing costs, selling fees and real mortgage amortisation, not just the monthly payment.",
+        description: "Enter the price, deposit, rate and rent to see the exact year buying becomes cheaper than renting. Counts stamp duty, selling fees and how slowly a mortgage is really paid down.",
         keywords: 'rent vs buy calculator, buy vs rent calculator, rent or buy break even, should I buy or rent',
         lastUpdated: 'June 2026',
         source: "standard cost-comparison methodology",
