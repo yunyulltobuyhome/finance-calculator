@@ -783,45 +783,6 @@ export const GUIDES = [
   },
 
   {
-        h2: 'You repay a percentage of income above a threshold',
-        body: ['For undergraduate plans you repay 9% of everything you earn above the repayment threshold. Postgraduate loans are 6%. Earn below the threshold and you repay nothing that month. The balance does not affect your monthly repayment.'],
-      },
-      {
-        h2: 'Repayment thresholds by plan (2026)',
-        table: {
-          headers: ['Plan', 'Annual threshold', 'Rate'],
-          rows: [
-            ['Plan 1', '£26,900', '9%'],
-            ['Plan 2', '£29,385', '9%'],
-            ['Plan 4 (Scotland)', '£33,795', '9%'],
-            ['Plan 5', '£25,000', '9%'],
-            ['Postgraduate', '£21,000', '6%'],
-          ],
-          note: 'Which plan you are on depends on where and when you started studying.',
-        },
-      },
-      {
-        h2: 'Worked example (Plan 2)',
-        list: [
-          'You earn £35,000 and are on Plan 2 (£29,385 threshold).',
-          'Income above the threshold: £5,615.',
-          'Repayment: 9% of £5,615 ≈ £505 a year, or about £42 a month.',
-        ],
-      },
-      {
-        h2: 'When is the loan written off?',
-        body: ['Any remaining balance is written off after a set period, for example 30 years after you become eligible to repay on Plan 2, and 40 years on Plan 5. Many borrowers never repay the full amount, so it often behaves more like a graduate contribution than a typical loan.'],
-      },
-    ],
-    faq: [
-      { q: 'How much do I repay on a £35,000 salary?', a: 'On Plan 2, you repay 9% of income above £29,385, about £505 a year (£42 a month) at a £35,000 salary. Other plans use different thresholds.' },
-      { q: 'Do student loan repayments stop automatically?', a: 'Repayments stop when your income drops below the threshold and when the loan is repaid or written off. They are collected through PAYE, so they adjust automatically with your pay.' },
-      { q: 'Does my student loan affect my credit score?', a: 'No. UK student loans do not appear on your credit file and do not directly affect your credit score, though lenders may consider the repayment in affordability checks.' },
-    ],
-    related: ['how-to-calculate-take-home-pay-uk', 'how-is-national-insurance-calculated-uk'],
-  },
-
-  {
     slug: 'how-much-can-i-borrow-for-a-mortgage',
     title: 'How Much Can I Borrow for a Mortgage? By Salary, UK 2026 | JoinCalc',
     h1: 'How Much Can I Borrow for a Mortgage? Figures by Salary and Monthly Budget',
