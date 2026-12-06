@@ -57,7 +57,7 @@ export const PAGE_DATES = {
   "/guides/avalanche-vs-snowball-debt-payoff/": "2026-06-01",
   "/guides/how-much-car-can-i-afford/": "2026-06-01",
   "/guides/should-i-refinance-my-mortgage/": "2026-06-01",
-  "/guides/do-i-pay-tax-on-a-bonus-uk/": "2026-07-01",
+  "/guides/do-i-pay-tax-on-a-bonus-uk/": "2026-12-01",
   "/guides/do-i-pay-national-insurance-on-my-pension/": "2026-07-01",
   "/guides/is-redundancy-pay-taxed-if-i-get-a-new-job/": "2026-07-01",
   "/guides/how-much-can-i-earn-before-40-percent-tax-uk/": "2026-12-01",
