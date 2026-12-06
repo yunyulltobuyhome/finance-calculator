@@ -729,43 +729,63 @@ export const GUIDES = [
 
   {
     slug: 'how-compound-interest-works',
-    title: 'How Compound Interest Works (with Examples) | JoinCalc',
-    h1: 'How Compound Interest Works',
-    description: 'Understand compound interest: how earning interest on interest creates exponential growth, the Rule of 72, and worked examples showing why starting early matters most.',
-    keywords: 'how compound interest works, compound interest explained, rule of 72, compound interest examples, power of compounding',
-    updated: 'June 2026',
-    source: "standard compound-interest formula",
-    readMins: 6,
-    tool: { path: '/compound', label: 'Compound Interest Calculator', cta: 'See how your money could grow over time' },
-    intro: 'Compound interest is interest earned on both your original money and the interest it has already earned. Over time this snowballs into exponential growth, which is why it is often called the most powerful force in investing. Here is how it works and why time matters more than the amount.',
+    title: 'How Does Compound Interest Work? Examples, Tables and the Cost of Fees | JoinCalc',
+    h1: 'How Compound Interest Works, With the Numbers',
+    description: '£200 a month at 6% grows to about £201,000 in 30 years from £72,000 paid in. Tables at 4%, 6% and 8%, the Rule of 72 checked, and why a 1% fee costs a third of that growth.',
+    keywords: 'how does compound interest work, compound interest examples, how to calculate compound interest, rule of 72, compound interest monthly contributions',
+    updated: 'December 2026',
+    source: 'standard compound-interest formula',
+    readMins: 7,
+    tool: { path: '/compound', label: 'Compound Interest Calculator', cta: 'Try your own amount, rate and term' },
+    intro: 'Compound interest means you earn a return on your earlier returns, not only on what you put in. In the first few years that makes little difference. Over decades it becomes most of the result. The tables below show exactly when that switch happens, and how sensitive it is to the rate and to fees.',
     sections: [
       {
-        h2: 'Simple vs compound interest',
-        body: ['Simple interest is paid only on your original principal. Compound interest is paid on the principal plus all previously earned interest, so each year you earn a little more than the last. On £10,000 at 8% for 30 years, compounding turns it into about £100,000, far more than simple interest would.'],
-      },
-      {
-        h2: 'The Rule of 72',
-        body: ['A quick way to estimate doubling time is to divide 72 by your annual return. At 8%, money doubles roughly every 9 years; at 6%, every 12 years. It shows how higher returns and longer time horizons compound dramatically.'],
-      },
-      {
-        h2: 'Why starting early beats investing more',
-        list: [
-          'Investing £200/month from age 25 to 65 at 7% grows to roughly £525,000.',
-          'Waiting until 35 to start the same £200/month leaves you with about £245,000.',
-          'Ten extra years roughly doubles the result, time is the biggest lever.',
+        h2: 'The formula',
+        body: [
+          'A lump sum grows to P × (1 + r/n)^(n × t), where P is the amount, r the annual rate, n the number of times a year interest is added and t the number of years.',
+          '£10,000 at 5% compounded once a year becomes £16,289 after 10 years, £26,533 after 20 and £43,219 after 30. Compounded monthly instead, the 30-year figure is £44,677. How often interest is added matters much less than the rate and the time.',
         ],
       },
       {
-        h2: 'How often interest compounds',
-        body: ['Interest can compound annually, monthly or daily. More frequent compounding grows slightly faster. Most savings accounts and funds effectively compound monthly, which is what our calculator assumes.'],
+        h2: '£200 a month: what you pay in and what you end up with',
+        body: ['Monthly contributions at the end of each month, growth compounded monthly, no fees or tax. The return is an assumption, not a forecast: cash savings have recently paid around 4%, and long-run stock market returns have been higher but with large swings.'],
+        table: {
+          headers: ['Years', 'Paid in', 'At 4%', 'At 6%', 'At 8%'],
+          rows: [
+            ['10', '£24,000', '£29,450', '£32,776', '£36,589'],
+            ['20', '£48,000', '£73,355', '£92,408', '£117,804'],
+            ['30', '£72,000', '£138,810', '£200,903', '£298,072'],
+            ['40', '£96,000', '£236,392', '£398,298', '£698,202'],
+          ],
+          note: 'At 6%, growth overtakes contributions a little before year 20. At 8% over 40 years, more than 86% of the pot is growth.',
+        },
+      },
+      {
+        h2: 'What the table says',
+        list: [
+          'Time beats rate. Starting ten years earlier at 6% (40 years instead of 30) adds about £197,000. Getting 8% instead of 6% over 30 years adds about £97,000.',
+          'The early years look disappointing. After 10 years at 6% you have only £8,776 more than you put in. Most people who give up do so here.',
+          'Rates compound too. The gap between 4% and 8% is small at 10 years (£7,000) and huge at 40 (£462,000).',
+        ],
+      },
+      {
+        h2: 'The Rule of 72',
+        body: ['Divide 72 by the annual rate to estimate how many years money takes to double. At 6% the rule says 12 years and the exact answer is 11.9. At 9% it says 8 and the exact answer is 8.0. It works well between about 4% and 12% and drifts outside that range.'],
+      },
+      {
+        h2: 'Fees compound against you',
+        body: [
+          'A fee is a negative rate, so it compounds in exactly the same way. Take £200 a month for 30 years at a 7% return before charges. With fees of 0.2% a year, a typical low-cost index fund, you end with about £234,600. With 1% a year you end with about £200,900. The 0.8% difference costs about £33,700, close to half of everything you paid in.',
+          'In the UK, investing inside a stocks and shares ISA keeps growth free of tax; the ISA allowance for 2026/27 is £20,000. Outside an ISA, gains above the £3,000 capital gains allowance and dividends above £500 can be taxed, which acts like another drag on the rate.',
+        ],
       },
     ],
     faq: [
-      { q: 'What is compound interest in simple terms?', a: 'It is interest earned on your interest. Each period you earn returns on a slightly larger balance, so growth accelerates over time.' },
-      { q: 'How can I become a millionaire with compound interest?', a: 'Investing around £500 a month at a 7–8% long-term return for about 35 years can compound past £1 million. Starting earlier dramatically reduces how much you need to contribute.' },
-      { q: 'Does compound interest beat inflation?', a: 'Over long periods, investments compounding at 6–8% have historically outpaced inflation, though returns are not guaranteed and inflation reduces real spending power.' },
+      { q: 'How much will £200 a month be worth in 30 years?', a: 'About £139,000 at 4%, £201,000 at 6% and £298,000 at 8%, before fees and tax, from £72,000 paid in.' },
+      { q: 'Is monthly compounding much better than annual?', a: 'Slightly. £10,000 at 5% for 30 years is £43,219 with annual compounding and £44,677 with monthly. The rate and the number of years matter far more.' },
+      { q: 'What is the Rule of 72?', a: 'A shortcut for doubling time: 72 divided by the annual rate. At 6% money doubles in about 12 years.' },
     ],
-    related: ['what-is-a-fire-number', 'how-to-calculate-take-home-pay-uk'],
+    related: ['what-is-a-fire-number', 'what-does-1000-in-your-pension-really-cost-uk'],
   },
 
   {
@@ -937,47 +957,63 @@ export const GUIDES = [
 
   {
     slug: 'what-is-a-fire-number',
-    title: 'What Is a FIRE Number and How Do I Calculate It? | JoinCalc',
-    h1: 'What Is a FIRE Number?',
-    description: 'Learn what a FIRE number is, how the 25x rule and 4% safe withdrawal rate work, and how to estimate the pot you need to retire early.',
-    keywords: 'fire number, what is fire number, 4 percent rule, 25x rule retirement, how much to retire early, financial independence number',
-    updated: 'June 2026',
-    source: "the 4% rule methodology",
-    readMins: 6,
-    tool: { path: '/fire', label: 'FIRE Calculator', cta: 'Work out your FIRE number and target age' },
-    intro: 'FIRE stands for Financial Independence, Retire Early. Your "FIRE number" is the size of investment pot that could fund your lifestyle indefinitely from returns and withdrawals, so that paid work becomes optional. Here is how it is estimated.',
+    title: 'What Is a FIRE Number? 25x Rule, Years to Retire by Savings Rate | JoinCalc',
+    h1: 'What Is a FIRE Number, and How Long Does It Take to Reach?',
+    description: 'Your FIRE number is about 25 times your yearly spending. Saving 50% of take-home pay gets you there in about 17 years at a 5% real return. Full table, plus what the UK State Pension is worth in pot terms.',
+    keywords: 'fire number, what is a fire number, 4 percent rule uk, how long to retire early savings rate, fire uk state pension',
+    updated: 'December 2026',
+    source: 'the 4% rule methodology',
+    readMins: 7,
+    tool: { path: '/fire', label: 'FIRE Calculator', cta: 'Work out your own FIRE number and date' },
+    intro: 'FIRE stands for financial independence, retire early. Your FIRE number is the size of investment pot that could cover your spending indefinitely. The usual rule of thumb is 25 times your annual spending, which comes from a 4% withdrawal rate. The more interesting number is how long it takes to get there, and that depends on one thing more than any other: the share of your income you save.',
     sections: [
       {
-        h2: 'The 25x rule',
-        body: ['A common starting point is 25 times your annual spending. If you need £30,000 a year, your FIRE number is about £750,000. The logic comes from the 4% safe withdrawal rate, since 1 ÷ 0.04 = 25.'],
-      },
-      {
-        h2: 'The 4% rule',
-        body: ['The 4% rule suggests that withdrawing about 4% of your pot in the first year of retirement, then adjusting for inflation, has historically had a high chance of lasting 30+ years. It is a guide, not a guarantee, some choose a more cautious 3–3.5%.'],
-      },
-      {
-        h2: 'Worked example',
-        list: [
-          'Annual spending: £40,000.',
-          'FIRE number at 25x: £1,000,000.',
-          'A more cautious 30x (3.3% withdrawal): £1,200,000.',
+        h2: 'The 25x rule and where it comes from',
+        body: [
+          'US research in the 1990s, usually called the Trinity study, looked at how much retirees could withdraw from a stock and bond portfolio each year, rising with inflation, without running out over 30 years. Withdrawing 4% of the starting pot survived most historical periods. Dividing by 4% is the same as multiplying by 25, so £30,000 of spending implies a £750,000 pot.',
+          'Two cautions. The research covered 30-year retirements, and someone retiring at 40 needs the money for longer, so many people use 3.5% (about 29 times spending) instead. And it was based on US market history, which was unusually strong.',
         ],
       },
       {
-        h2: 'Variations of FIRE',
+        h2: 'Years to reach it, by savings rate',
+        body: ['Starting from nothing, saving a fixed share of take-home pay, spending the rest, and investing at a real return after inflation. The target is 25 times what you spend. Because a higher savings rate both builds the pot faster and lowers the target, the effect is much stronger than it looks.'],
+        table: {
+          headers: ['Share of take-home pay saved', 'Years at 5% real return', 'Years at 3% real return'],
+          rows: [
+            ['10%', '52', '70'],
+            ['20%', '37', '47'],
+            ['30%', '28', '35'],
+            ['40%', '22', '26'],
+            ['50%', '17', '19'],
+            ['60%', '13', '14'],
+            ['70%', '9', '10'],
+          ],
+          note: 'Income level does not appear in this table at all. Two people saving half their pay reach independence in the same time whether they earn £30,000 or £150,000.',
+        },
+      },
+      {
+        h2: 'The UK State Pension shrinks the target',
+        body: [
+          'The full new State Pension is £241.30 a week in 2026/27, about £12,548 a year, for someone with 35 qualifying years of National Insurance. Valued with the same 25x rule, that income is worth roughly £314,000 of pot.',
+          'So you need the full 25x only until State Pension age. After that, the pot only has to cover spending above the State Pension. Someone spending £25,000 a year needs £625,000 in theory, but from State Pension age only £12,452 a year has to come from savings. Plan the bridge years separately and the total required can be far lower than 25x.',
+          'Keep paying in to protect it. Years spent not working can leave gaps in your National Insurance record, and voluntary contributions to fill them are often cheap compared with the pension they buy. Check your forecast on GOV.UK.',
+        ],
+      },
+      {
+        h2: 'The UK access problem',
         list: [
-          'Lean FIRE, a smaller pot funding a frugal lifestyle.',
-          'Fat FIRE, a larger pot for a more comfortable lifestyle.',
-          'Coast FIRE, investing enough early that growth alone reaches your number by retirement age.',
+          'Private and workplace pensions cannot normally be drawn until 55, rising to 57 from April 2028. Money you need before then has to sit outside pensions.',
+          'ISAs are the usual bridge: up to £20,000 a year, with no tax on growth or withdrawals and access at any age.',
+          'Pensions still win on tax relief for money you will not touch until later, so most UK FIRE plans split saving between an ISA for the early years and a pension for after 57.',
         ],
       },
     ],
     faq: [
-      { q: 'How do I calculate my FIRE number?', a: 'Multiply your expected annual spending in retirement by 25 (the inverse of the 4% rule). For £30,000 a year that is £750,000.' },
-      { q: 'Is the 4% rule safe?', a: 'It has historically worked for 30-year retirements in most scenarios, but it is not guaranteed. Longer retirements or poor early returns may call for a lower withdrawal rate such as 3–3.5%.' },
-      { q: 'Does my pension count towards FIRE?', a: 'Yes. Pensions, ISAs and other investments all count toward your FIRE number, though access ages differ, private pensions are usually locked until your late 50s.' },
+      { q: 'How do I calculate my FIRE number?', a: 'Multiply your expected annual spending in retirement by 25, or by about 29 if you want the safer 3.5% withdrawal rate. £30,000 a year gives £750,000 or about £857,000.' },
+      { q: 'Is the 4% rule safe for early retirement?', a: 'It was tested for 30-year retirements. For 40 or 50 years many planners suggest 3 to 3.5%, or flexibility to cut spending in bad years.' },
+      { q: 'Does the State Pension count towards FIRE?', a: 'Yes, from State Pension age. The full rate of about £12,548 a year is worth roughly £314,000 at 25x, so you need less saved for the years after you can claim it.' },
     ],
-    related: ['how-compound-interest-works', 'how-to-calculate-take-home-pay-uk'],
+    related: ['how-compound-interest-works', 'what-does-1000-in-your-pension-really-cost-uk'],
   },
 
   {
@@ -1068,41 +1104,52 @@ export const GUIDES = [
 
   {
     slug: 'how-much-car-can-i-afford',
-    title: 'How Much Car Can I Afford? (2026 Guide) | JoinCalc',
-    h1: 'How Much Car Can I Afford?',
-    description: 'How to work out a car budget you can actually afford in 2026, the 20/4/10 rule, total cost of ownership, down payments, and loan term traps.',
-    keywords: 'how much car can i afford, car affordability, 20/4/10 rule, car budget, auto loan affordability',
-    updated: 'June 2026',
-    source: "standard lender affordability rules",
+    title: 'How Much Car Can I Afford on My Salary? Payments and Interest Tables | JoinCalc',
+    h1: 'How Much Car Can I Afford Based on My Income?',
+    description: 'A £20,000 car loan costs about £396 a month over five years at 7%, and £3,761 in interest. Payment tables by loan, rate and term, and a budget by take-home pay.',
+    keywords: 'how much car can i afford based on salary uk, how much car can i afford based on my income, car loan monthly payment, car finance interest cost',
+    updated: 'December 2026',
+    source: 'standard loan amortisation',
     readMins: 6,
-    tool: { path: '/auto-loan', label: 'Auto Loan Calculator', cta: 'Estimate your monthly car payment' },
-    intro: 'A car is one of the biggest purchases most people make, and the sticker price is only part of the story. Working out what you can really afford means looking at the down payment, the loan, and the running costs together. Here is a simple framework.',
+    tool: { path: '/auto-loan', label: 'Auto Loan Calculator', cta: 'Work out the payment on a specific car' },
+    intro: 'There is no official rule for how much to spend on a car. Lenders will usually approve more than is comfortable, because they look at whether you can make the payment, not at what else you want to do with your money. A practical approach is to start from the monthly cost you can carry, then see what loan that buys and what it costs in interest.',
     sections: [
       {
-        h2: 'The 20/4/10 rule',
-        list: [
-          'Put at least 20% down.',
-          'Finance for no more than 4 years (48 months).',
-          'Keep total car costs (payment + insurance) under 10% of your gross income.',
+        h2: 'Monthly payment and total interest',
+        body: ['Fixed-rate loan, equal monthly payments, no deposit, no balloon payment. Rates shown are illustrative: a personal loan for a borrower with a good record and dealer finance often fall somewhere between them.'],
+        table: {
+          headers: ['Amount borrowed', '7% over 3 years', '7% over 5 years', '11% over 5 years'],
+          rows: [
+            ['£10,000', '£309 a month, £1,116 interest', '£198 a month, £1,881 interest', '£217 a month, £3,045 interest'],
+            ['£15,000', '£463 a month, £1,674 interest', '£297 a month, £2,821 interest', '£326 a month, £4,568 interest'],
+            ['£20,000', '£618 a month, £2,232 interest', '£396 a month, £3,761 interest', '£435 a month, £6,091 interest'],
+            ['£30,000', '£926 a month, £3,347 interest', '£594 a month, £5,642 interest', '£652 a month, £9,136 interest'],
+          ],
+          note: 'Stretching from three years to five cuts the payment by about a third but adds roughly 70% to the interest.',
+        },
+      },
+      {
+        h2: 'A budget from take-home pay',
+        body: [
+          'A common rule of thumb is to keep the total cost of running a car, finance plus insurance, fuel, tax and servicing, under 15 to 20% of take-home pay, and the finance payment itself under about 10%. It is a starting point, not a regulation.',
+          'On a £30,000 salary, take-home pay in 2026/27 is about £2,093 a month after income tax and National Insurance. 10% is about £209 a month, which supports roughly £10,500 borrowed over five years at 7%. On £50,000, take-home is about £3,293, and 10% supports about £16,600.',
+          'If the car you want needs more than that, the usual levers are a bigger deposit, a cheaper or older car, or a longer term. The longer term is the only one of the three that costs you more.',
         ],
       },
       {
-        h2: 'Look at total cost of ownership',
-        body: ['The monthly loan payment is just the start. Insurance, fuel, maintenance, tax and depreciation can add as much again. A cheaper car with lower running costs often beats a pricier one that strains your budget every month.'],
-      },
-      {
-        h2: 'Why long loan terms are a trap',
-        body: ['Stretching a loan to 72 or 84 months lowers the monthly payment but means far more interest and years of "negative equity", where you owe more than the car is worth. Keeping the term to 48–60 months protects your finances.'],
-      },
-      {
-        h2: 'Down payment matters',
-        body: ['A bigger down payment lowers your monthly payment and total interest, reduces the risk of going underwater, and can unlock a better rate. Aim for 20% on a new car, or 10% on a used one as a minimum.'],
+        h2: 'PCP: lower payments, but you do not own it',
+        list: [
+          'Personal Contract Purchase keeps monthly payments low by deferring a large final "balloon" payment. If you do not pay it, you hand the car back.',
+          'Compare the total amount payable, which the finance company must show you, rather than the monthly figure.',
+          'Mileage limits and condition charges apply when you return the car.',
+          'Hire Purchase costs more per month but you own the car at the end.',
+        ],
       },
     ],
     faq: [
-      { q: 'What car payment can I afford on $60,000 a year?', a: 'Using the 10% guideline, total car costs (payment plus insurance) of around $500 a month is a reasonable ceiling on a $60,000 salary, so a loan payment of roughly $350–$400 a month.' },
-      { q: 'How much should I spend on a car?', a: 'A common rule is to keep the total price under about half your annual income, with the loan kept short and the running costs comfortably within your monthly budget.' },
-      { q: 'Is it better to buy new or used?', a: 'Used cars avoid the steepest depreciation, which happens in the first few years, so they often offer better value, but newer cars may have lower maintenance costs and better finance rates.' },
+      { q: 'How much car can I afford on £30,000?', a: 'With finance payments at about 10% of take-home pay, roughly £209 a month, which supports around £10,500 borrowed over five years at 7%, plus any deposit.' },
+      { q: 'Is a longer car loan a bad idea?', a: 'It lowers the payment but increases total interest: on £20,000 at 7%, five years costs £3,761 in interest against £2,232 over three years.' },
+      { q: 'What is the monthly payment on a £20,000 car loan?', a: 'About £396 over five years at 7%, £618 over three years at 7%, or £435 over five years at 11%.' },
     ],
     related: ['how-much-can-i-borrow-for-a-mortgage', 'how-to-pay-off-credit-card-debt-fast'],
   },
