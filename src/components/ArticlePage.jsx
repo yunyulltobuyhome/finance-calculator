@@ -1,6 +1,8 @@
 import { useParams, Link, Navigate } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { getGuide } from '../content/guides'
+import { PUBLISHED, fmtDate } from '../content/guideMeta'
+import { PAGE_DATES } from '../data/pageDates'
 
 function ToolCTA({ tool }) {
   return (
@@ -38,7 +40,8 @@ export default function ArticlePage() {
       logo: { '@type': 'ImageObject', url: 'https://joincalc.com/favicon.svg' },
     },
     mainEntityOfPage: canonical,
-    dateModified: '2026-06-30',
+    datePublished: PUBLISHED[guide.slug],
+    dateModified: PAGE_DATES[`/guides/${guide.slug}/`] || PUBLISHED[guide.slug],
   }
   const schemaFAQ = guide.faq?.length ? {
     '@context': 'https://schema.org',
@@ -86,7 +89,7 @@ export default function ArticlePage() {
 
       <h1 className="font-display text-3xl text-gray-800 leading-tight mb-2">{guide.h1}</h1>
       <p className={`text-xs text-gray-400 ${guide.source ? 'mb-1' : 'mb-5'}`}>
-        By <Link to="/about" className="underline underline-offset-2">Yunsung Nam</Link> · Updated {guide.updated} · {guide.readMins} min read
+        By <Link to="/about" className="underline underline-offset-2">Yunsung Nam</Link> · Published {fmtDate(PUBLISHED[guide.slug])}{PAGE_DATES[`/guides/${guide.slug}/`] && PAGE_DATES[`/guides/${guide.slug}/`] !== PUBLISHED[guide.slug] ? ` · Updated ${fmtDate(PAGE_DATES[`/guides/${guide.slug}/`])}` : ''} · {guide.readMins} min read
       </p>
       {guide.source && (
         <p className="text-xs text-emerald-700 bg-emerald-50 inline-flex items-center gap-1 rounded-full px-2.5 py-1 mb-5">

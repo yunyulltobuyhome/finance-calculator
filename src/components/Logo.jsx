@@ -76,7 +76,7 @@ export default function Logo({ size = 'md', theme = 'light' }) {
             letterSpacing: '2px',
             marginTop: 2,
           }}>
-            FREE FINANCIAL CALCULATORS
+            UK TAX &amp; MONEY, WORKED OUT
           </div>
         )}
       </div>

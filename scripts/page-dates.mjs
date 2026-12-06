@@ -18,13 +18,20 @@ const fixed = {
   '/tax-cliffs/': 'src/components/TaxCliffs.jsx', '/uk-tax-rates-2026/': 'src/components/TaxTablesUK.jsx',
   '/us-tax-rates-2026/': 'src/components/TaxTablesUS.jsx', '/guides/': 'src/components/GuidesIndex.jsx',
   '/state-tax-comparison/': 'src/components/StateTaxComparison.jsx',
+  '/calculators/': 'src/components/Calculators.jsx',
 }
 const guides = fs.readFileSync('src/content/guides.js', 'utf8')
-const months = { January:1,February:2,March:3,April:4,May:5,June:6,July:7,August:8,September:9,October:10,November:11,December:12 }
+// A guide's date is the last commit that touched its own block of lines in
+// guides.js (git log -L follows the block through edits), so editing one
+// article does not re-date every other article in the same file.
 const guideDate = slug => {
-  const i = guides.indexOf(`slug: '${slug}'`); if (i < 0) return null
-  const m = guides.slice(i, i + 1500).match(/updated: '(\w+) (\d{4})'/)
-  return m ? `${m[2]}-${String(months[m[1]]).padStart(2, '0')}-01` : null
+  const lines = guides.split('\n')
+  const start = lines.findIndex(l => l.includes(`slug: '${slug}'`))
+  if (start < 0) return null
+  let end = lines.findIndex((l, i) => i > start && /^\s*slug: '/.test(l))
+  if (end < 0) end = lines.length
+  const out = execSync(`git log -1 --format=%cs -L ${start + 1},${end - 1}:src/content/guides.js`, { maxBuffer: 1 << 26 }).toString()
+  return out.split('\n')[0].trim() || null
 }
 const git = f => execSync(`git log -1 --format=%cs -- ${f}`).toString().trim()
 

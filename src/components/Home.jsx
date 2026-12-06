@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
-import { GUIDES } from '../content/guides'
+import { GUIDES, getGuide } from '../content/guides'
+import { TOPICS, PUBLISHED, fmtDate } from '../content/guideMeta'
+import { PAGE_DATES } from '../data/pageDates'
 
 const TOOLS = [
   { label: 'Salary & take-home pay', path: '/salary' },
@@ -12,16 +14,21 @@ const TOOLS = [
   { label: 'Redundancy pay', path: '/redundancy' },
 ]
 
+const updated = g => PAGE_DATES[`/guides/${g.slug}/`] || PUBLISHED[g.slug]
+
 function Byline({ g }) {
   return (
     <p className="text-xs text-gray-500">
-      {g.updated} · {g.readMins} min read
+      Updated {fmtDate(updated(g))} · {g.readMins} min read
     </p>
   )
 }
 
 export default function Home() {
-  const [lead, ...rest] = GUIDES
+  // Most recently published first; the rest of the archive is grouped by topic
+  // below so the home page reads as a contents page, not a copy of /guides/.
+  const latest = [...GUIDES].sort((x, y) => PUBLISHED[y.slug].localeCompare(PUBLISHED[x.slug])).slice(0, 3)
+  const [lead, ...next] = latest
   return (
     <div>
       <section className="mb-10 pb-8 border-b border-gray-200">
@@ -37,23 +44,41 @@ export default function Home() {
       </section>
 
       <section className="mb-12">
-        <p className="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-3">Latest</p>
-        <Link to={`/guides/${lead.slug}`} className="block group mb-8">
+        <p className="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-3">Newest</p>
+        <Link to={`/guides/${lead.slug}`} className="block group mb-6">
           <h2 className="font-display text-2xl text-gray-800 group-hover:text-indigo-600 leading-snug mb-2">{lead.h1}</h2>
           <p className="text-gray-600 leading-relaxed mb-2">{lead.description}</p>
           <Byline g={lead} />
         </Link>
-        <ul className="divide-y divide-gray-200 border-t border-gray-200">
-          {rest.map(g => (
-            <li key={g.slug}>
-              <Link to={`/guides/${g.slug}`} className="block py-5 group">
-                <h3 className="font-display text-lg text-gray-800 group-hover:text-indigo-600 leading-snug mb-1">{g.h1}</h3>
-                <p className="text-sm text-gray-600 leading-relaxed mb-1.5">{g.description}</p>
-                <Byline g={g} />
-              </Link>
-            </li>
+        <div className="grid sm:grid-cols-2 gap-6 border-t border-gray-200 pt-5">
+          {next.map(g => (
+            <Link key={g.slug} to={`/guides/${g.slug}`} className="block group">
+              <h3 className="font-display text-lg text-gray-800 group-hover:text-indigo-600 leading-snug mb-1">{g.h1}</h3>
+              <Byline g={g} />
+            </Link>
           ))}
-        </ul>
+        </div>
+      </section>
+
+      <section className="mb-12">
+        <div className="flex items-baseline justify-between mb-4">
+          <h2 className="font-display text-xl text-gray-800">By topic</h2>
+          <Link to="/guides" className="text-sm text-indigo-600 hover:underline">Archive by date →</Link>
+        </div>
+        <div className="grid md:grid-cols-2 gap-x-10 gap-y-8">
+          {TOPICS.map(t => (
+            <div key={t.name}>
+              <h3 className="text-sm font-semibold text-gray-800 border-b border-gray-200 pb-1.5 mb-2">{t.name}</h3>
+              <ul className="space-y-1.5 text-sm">
+                {t.slugs.map(getGuide).map(g => (
+                  <li key={g.slug}>
+                    <Link to={`/guides/${g.slug}`} className="text-gray-700 hover:text-indigo-600 hover:underline underline-offset-2">{g.h1}</Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
       </section>
 
       <section className="mb-12 border border-gray-200 bg-white p-6 rounded">

@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { GUIDES } from '../content/guides'
+import { PUBLISHED, fmtDate } from '../content/guideMeta'
+import { PAGE_DATES } from '../data/pageDates'
 
 export default function GuidesIndex() {
   const schemaList = {
@@ -20,7 +22,7 @@ export default function GuidesIndex() {
   return (
     <div>
       <Helmet>
-        <title>Articles: UK Tax & Finance Explained | JoinCalc</title>
+        <title>Article Archive: UK Tax & Money, Newest First | JoinCalc</title>
         <meta name="description" content="Plain-English UK money guides on stamp duty, capital gains tax, National Insurance and redundancy pay, each with a free calculator to get your exact figure." />
         <meta name="keywords" content="uk tax guides, stamp duty explained, capital gains tax guide, national insurance explained, redundancy pay guide" />
         <link rel="canonical" href="https://joincalc.com/guides/" />
@@ -31,24 +33,32 @@ export default function GuidesIndex() {
         <script type="application/ld+json">{JSON.stringify(schemaList)}</script>
       </Helmet>
 
-      <h1 className="font-display text-3xl text-gray-800 mb-2">Articles</h1>
-      <p className="text-sm text-gray-500 mb-6">
-        Clear, jargon-free explanations of how UK tax and money rules actually work, updated for
-        2026. Every guide links to a free calculator so you can turn the theory into your own numbers.
+      <nav className="text-xs text-gray-400 mb-4">
+        <Link to="/" className="hover:text-indigo-500">Home</Link>
+        <span className="mx-2">›</span>
+        <span className="text-gray-600">Archive</span>
+      </nav>
+      <h1 className="font-display text-3xl text-gray-800 mb-2">Archive</h1>
+      <p className="text-sm text-gray-600 mb-6">
+        Every article, newest first, with the date it was first published and the date it was last changed.
+        Articles are revised when rates change or a reader reports an error; the{' '}
+        <Link to="/methodology" className="text-indigo-600 underline underline-offset-2">methodology page</Link> explains how.
       </p>
 
-      <div className="space-y-3">
-        {GUIDES.map(g => (
-          <Link key={g.slug} to={`/guides/${g.slug}`}
-            className="block bg-white border border-gray-200 rounded-2xl p-5 hover:border-indigo-300 hover:bg-indigo-50 transition-colors">
-            <p className="text-base font-bold text-gray-800">{g.h1}</p>
-            <p className="text-sm text-gray-500 mt-1 leading-relaxed">{g.description}</p>
-            <p className="text-xs text-indigo-500 mt-2 font-medium">
-              {g.updated} · {g.readMins} min read · includes the {g.tool.label} →
-            </p>
-          </Link>
-        ))}
-      </div>
+      <ol className="divide-y divide-gray-200 border-y border-gray-200">
+        {[...GUIDES].sort((x, y) => PUBLISHED[y.slug].localeCompare(PUBLISHED[x.slug]) || x.h1.localeCompare(y.h1)).map(g => {
+          const upd = PAGE_DATES[`/guides/${g.slug}/`]
+          return (
+            <li key={g.slug} className="py-4">
+              <Link to={`/guides/${g.slug}`} className="font-display text-lg text-gray-800 hover:text-indigo-600 leading-snug">{g.h1}</Link>
+              <p className="text-sm text-gray-600 mt-1 leading-relaxed">{g.description}</p>
+              <p className="text-xs text-gray-500 mt-1">
+                Published {fmtDate(PUBLISHED[g.slug])}{upd && upd !== PUBLISHED[g.slug] ? ` · updated ${fmtDate(upd)}` : ''} · {g.readMins} min read
+              </p>
+            </li>
+          )
+        })}
+      </ol>
     </div>
   )
 }

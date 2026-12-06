@@ -42,7 +42,6 @@ import GuidesIndex from './components/GuidesIndex'
 import ArticlePage from './components/ArticlePage'
 import NotFound from './components/NotFound'
 import EmbedCalc from './components/EmbedCalc'
-import EmbedSnippet from './components/EmbedSnippet'
 import Logo from './components/Logo'
 import ResultActions from './components/ResultActions'
 import CookieConsent from './components/CookieConsent'
@@ -393,7 +392,7 @@ function SiteFooter() {
         </button>
       </nav>
       <p className="text-xs text-gray-300 mt-3">
-        © 2026 JoinCalc, Free financial calculators for the US, UK, Canada &amp; Australia.
+        © 2026 JoinCalc. Articles and calculators on UK tax and money, with some US tools.
         Estimates only; not financial advice.
       </p>
     </footer>
@@ -609,7 +608,6 @@ export function Layout() {
                 </Link>
               )}
               <ResultActions />
-              {currentTab && <EmbedSnippet slug={currentTab.path.slice(1)} label={currentTab.label} />}
               {currentTab && <RelatedCalcs path={currentTab.path} />}
               {!ownsMeta && (
                 <>
