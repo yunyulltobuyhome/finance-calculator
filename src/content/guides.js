@@ -448,7 +448,7 @@ export const GUIDES = [
     h1: 'How Is National Insurance Calculated in the UK?',
     description: 'A clear 2026/27 guide to UK National Insurance: the £12,570 threshold, the 8% and 2% employee rates, what employers pay, and worked examples of your monthly deduction.',
     keywords: 'how is national insurance calculated, national insurance rates 2026, how much national insurance do i pay, class 1 ni 2026, ni threshold 2026',
-    updated: 'June 2026',
+    updated: 'December 2026',
     source: "HMRC",
     readMins: 6,
     tool: { path: '/national-insurance', label: 'National Insurance Calculator', cta: 'See your exact National Insurance for 2026/27' },
@@ -482,6 +482,31 @@ export const GUIDES = [
         ],
       },
       {
+        h2: 'National Insurance at common salaries',
+        body: ['Employee NI is what comes off your pay. Employer NI is the 15% your employer pays on earnings above £5,000, before any Employment Allowance. Both are 2026/27 annual figures for a steady salary.'],
+        table: {
+          headers: ['Salary', 'Your NI a year', 'Your NI a month', 'Employer NI', 'Total NI on the job'],
+          rows: [
+            ['£20,000', '£594', '£50', '£2,250', '£2,844'],
+            ['£30,000', '£1,394', '£116', '£3,750', '£5,144'],
+            ['£40,000', '£2,194', '£183', '£5,250', '£7,444'],
+            ['£50,000', '£2,994', '£250', '£6,750', '£9,744'],
+            ['£60,000', '£3,211', '£268', '£8,250', '£11,461'],
+            ['£80,000', '£3,611', '£301', '£11,250', '£14,861'],
+            ['£100,000', '£4,011', '£334', '£14,250', '£18,261'],
+          ],
+          note: 'At every salary in the table, your employer pays more NI on your job than you do.',
+        },
+      },
+      {
+        h2: 'Why a bonus month can cut your NI',
+        body: [
+          'Income tax is worked out cumulatively across the tax year. Employee NI is not: each pay period stands alone, with monthly thresholds of £1,048 and £4,189. That changes the answer when pay is uneven.',
+          'Take a £36,000 salary, £3,000 a month, plus a £10,000 bonus paid in one month. Worked out over the year, NI on £46,000 would be £2,674. Worked out month by month, as payroll actually does it, the eleven normal months cost £156 each and the bonus month £428, because most of the bonus falls above £4,189 and is charged at 2%. Total £2,145, about £530 less.',
+          'It cuts the other way too. A month paid below £1,048 does not let you use the unused part of the threshold later, so irregular low earnings can mean slightly more NI than the annual sum suggests.',
+        ],
+      },
+      {
         h2: 'What your employer pays on top',
         body: [
           'Separately from your own deduction, your employer pays Class 1 NI on your earnings above the secondary threshold of £5,000 at a rate of 15% for 2026/27. This is an employment cost to them and does not come out of your take-home pay, but it is worth knowing about when negotiating salary or working out the true cost of hiring.',
@@ -505,11 +530,11 @@ export const GUIDES = [
 
   {
     slug: 'how-much-redundancy-pay-uk',
-    title: 'How Much Redundancy Pay Am I Entitled To? UK 2026 | JoinCalc',
+    title: 'How Much Redundancy Pay Am I Entitled To? Weeks by Age and Service, 2026 | JoinCalc',
     h1: 'How Much Redundancy Pay Am I Entitled To?',
     description: 'A 2026 guide to UK statutory redundancy pay: who qualifies, the age-based formula, the £751 weekly cap, the 20-year limit, and how the first £30,000 is tax-free.',
     keywords: 'how much redundancy pay, statutory redundancy pay 2026, redundancy pay calculator uk, redundancy weekly cap 2026, is redundancy pay taxed',
-    updated: 'June 2026',
+    updated: 'December 2026',
     source: "GOV.UK",
     readMins: 6,
     tool: { path: '/redundancy', label: 'Redundancy Pay Calculator', cta: 'Work out your statutory redundancy entitlement' },
@@ -541,12 +566,30 @@ export const GUIDES = [
         ],
       },
       {
+        h2: 'Weeks of pay by age and service',
+        body: ['Find your age when made redundant and your full years of service. Multiply the weeks by your weekly pay, or by £751 if you earn more than that. The table assumes continuous service up to the redundancy date.'],
+        table: {
+          headers: ['Age at redundancy', '2 years', '5 years', '10 years', '15 years', '20 years'],
+          rows: [
+            ['25', '2', '4', '-', '-', '-'],
+            ['30', '2', '5', '9', '-', '-'],
+            ['35', '2', '5', '10', '14', '-'],
+            ['40', '2', '5', '10', '15', '19'],
+            ['45', '3', '7', '12', '17', '22'],
+            ['50', '3', '7.5', '14.5', '19.5', '24.5'],
+            ['55', '3', '7.5', '15', '22', '27'],
+            ['60', '3', '7.5', '15', '22.5', '29.5'],
+          ],
+          note: 'At the £751 cap the most anyone can get is 30 weeks, £22,530, which needs 20 years all aged 41 or over, so age 61 or older.',
+        },
+      },
+      {
         h2: 'Worked example',
         list: [
           'You are 45, with 10 full years of service, earning £900 a week.',
           'Weekly pay is capped at £751.',
-          'Years aged 41+ count at 1.5 weeks each. If all 10 years were after age 41, that is 15 weeks.',
-          'Statutory redundancy ≈ 15 × £751 = £11,265.',
+          'The years you were 41, 42, 43 and 44 count at 1.5 weeks each, which is 6 weeks. The six years from 35 to 40 count at one week each, another 6. Total 12 weeks.',
+          'Statutory redundancy: 12 × £751 = £9,012.',
         ],
       },
       {
