@@ -4,20 +4,31 @@ import { getGuide } from '../content/guides'
 import { PUBLISHED, fmtDate } from '../content/guideMeta'
 import { PAGE_DATES } from '../data/pageDates'
 
-function ToolCTA({ tool }) {
-  return (
-    <div className="bg-indigo-50 border border-indigo-200 rounded-xl p-5 my-6">
-      <p className="font-bold text-indigo-800 mb-1">{tool.cta}</p>
-      <p className="text-indigo-700 text-xs mb-3">
-        Skip the maths, get an instant, up-to-date figure with our free calculator.
-      </p>
-      <Link to={tool.path}
-        className="inline-block bg-indigo-600 text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">
-        Open the {tool.label} →
-      </Link>
-    </div>
-  )
-}
+// Questions that add something the body does not already say. The rest of each
+// article's old FAQ block restated its own tables, which read as filler.
+const KEEP_QUESTIONS = new Set([
+  'Is it worth turning down a pay rise to avoid the 60% trap?',
+  'How much can I pay into a pension and still get tax relief?',
+  'When do I have to pay stamp duty?',
+  'Is stamp duty different in Scotland and Wales?',
+  'Can I add stamp duty to my mortgage?',
+  'Do I pay CGT when I sell my home?',
+  'Do I pay National Insurance after State Pension age?',
+  'Does National Insurance count towards my pension?',
+  'Does my employer have to pay enhanced redundancy?',
+  'Should I pay off my credit card or save?',
+  'Does a balance transfer hurt my credit score?',
+  'Should I include my mortgage or student loan?',
+  'What if I cannot afford the minimums?',
+  'Is a workplace pension taxed when I draw it?',
+  'Do employer pension contributions count towards NI?',
+  'Do I have to tell HMRC I got a new job after redundancy?',
+  'Does redundancy pay affect my tax code at my new job?',
+  'Is redundancy pay taxed differently if I retire instead of getting a new job?',
+  'Is it always better to take dividends than salary?',
+  'Can I choose to repay less after a pay rise?',
+  'Does overpaying my student loan voluntarily reduce future repayments?',
+])
 
 export default function ArticlePage() {
   const { slug } = useParams()
@@ -43,15 +54,6 @@ export default function ArticlePage() {
     datePublished: PUBLISHED[guide.slug],
     dateModified: PAGE_DATES[`/guides/${guide.slug}/`] || PUBLISHED[guide.slug],
   }
-  const schemaFAQ = guide.faq?.length ? {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: guide.faq.map(f => ({
-      '@type': 'Question',
-      name: f.q,
-      acceptedAnswer: { '@type': 'Answer', text: f.a },
-    })),
-  } : null
   const schemaBreadcrumb = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -75,7 +77,6 @@ export default function ArticlePage() {
         <meta property="og:description" content={guide.description} />
         <meta property="og:url" content={canonical} />
         <script type="application/ld+json">{JSON.stringify(schemaArticle)}</script>
-        {schemaFAQ && <script type="application/ld+json">{JSON.stringify(schemaFAQ)}</script>}
         <script type="application/ld+json">{JSON.stringify(schemaBreadcrumb)}</script>
       </Helmet>
 
@@ -99,11 +100,8 @@ export default function ArticlePage() {
 
       <p className="text-base text-gray-600 leading-relaxed mb-2">{guide.intro}</p>
 
-      {/* Top-of-page funnel CTA — capture intent early */}
-      <ToolCTA tool={guide.tool} />
-
       <div className="space-y-7">
-        {guide.sections.map((s, i) => (
+        {[...guide.sections, ...(guide.faq || []).filter(f => KEEP_QUESTIONS.has(f.q)).map(f => ({ h2: f.q, body: [f.a] }))].map((s, i) => (
           <section key={i}>
             <h2 className="text-lg font-bold text-gray-800 mb-2">{s.h2}</h2>
             {s.body?.map((p, j) => (
@@ -141,28 +139,15 @@ export default function ArticlePage() {
         ))}
       </div>
 
-      {/* FAQ */}
-      {guide.faq?.length > 0 && (
-        <div className="mt-8">
-          <h2 className="text-lg font-bold text-gray-800 mb-3">Frequently Asked Questions</h2>
-          <div className="space-y-3">
-            {guide.faq.map((f, i) => (
-              <div key={i} className="bg-gray-50 rounded-lg p-4">
-                <p className="font-semibold text-gray-700 mb-1 text-sm">{f.q}</p>
-                <p className="text-gray-600 text-xs leading-relaxed">{f.a}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
-
-      {/* Bottom funnel CTA — convert readers who scrolled the whole way */}
-      <ToolCTA tool={guide.tool} />
+      <p className="text-sm text-gray-600 leading-relaxed mt-8">
+        To run this with your own numbers, use the{' '}
+        <Link to={guide.tool.path} className="text-indigo-600 underline underline-offset-2">{guide.tool.label}</Link>.
+      </p>
 
       {/* Related guides — internal linking + extra pageviews per session */}
       {related.length > 0 && (
         <div className="mt-8 border-t border-gray-100 pt-6">
-          <h2 className="text-base font-bold text-gray-800 mb-3">Related Guides</h2>
+          <h2 className="text-base font-bold text-gray-800 mb-3">Read next</h2>
           <div className="grid sm:grid-cols-2 gap-3">
             {related.map(r => (
               <Link key={r.slug} to={`/guides/${r.slug}`}
@@ -175,13 +160,10 @@ export default function ArticlePage() {
         </div>
       )}
 
-      <div className="mt-6 bg-amber-50 border border-amber-200 rounded-xl p-4">
-        <p className="text-xs text-amber-800 leading-relaxed">
-          ⚠️ <strong>Disclaimer:</strong> This guide is for general information only and does not
-          constitute financial, tax, or legal advice. Rates and thresholds can change, always check
-          the latest figures on GOV.UK and consult a qualified professional before making decisions.
-        </p>
-      </div>
+      <p className="mt-8 text-xs text-gray-500 leading-relaxed border-t border-gray-200 pt-4">
+        General information, not advice. Rates and thresholds change; check GOV.UK for the current figures before
+        you act on anything here, and see an accountant or adviser for your own circumstances.
+      </p>
     </article>
   )
 }

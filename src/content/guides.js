@@ -19,7 +19,7 @@ export const GUIDES = [
     source: 'HMRC',
     readMins: 6,
     tool: { path: '/stamp-duty', label: 'Stamp Duty Calculator', cta: 'Price not in the table? Enter it here' },
-    intro: 'Most people searching for stamp duty want one number: the bill on the price they are looking at. So here are the numbers first, for thirty common prices and three kinds of buyer, then the three points in the rules where the bill does something odd. All figures are for England and Northern Ireland at the rates in force since 1 April 2025. Scotland and Wales have their own taxes and are not covered.',
+    intro: 'Most people searching for stamp duty want one number: the bill on the price they are looking at. So the table comes first: twenty-seven prices, three kinds of buyer. After it are the three places where the rules make the bill jump. All figures are for England and Northern Ireland at the rates in force since 1 April 2025. Scotland and Wales have their own taxes and are not covered.',
     sections: [
       {
         h2: 'Stamp duty by price',
@@ -110,11 +110,11 @@ export const GUIDES = [
     source: 'GOV.UK',
     readMins: 7,
     tool: { path: '/pay-rise', label: 'Pay Rise Calculator', cta: 'Check how much of your own pay rise you would keep' },
-    intro: 'The headline rates, 20%, 40% and 45%, are not what the next pound you earn is taxed at. National Insurance sits on top, the personal allowance disappears between £100,000 and £125,140, and a student loan adds another 9%. Put together, the rate on your next pound ranges from 0% to 71% depending on where you sit. This article lays out the whole curve for 2026/27 and shows where the odd steps come from.',
+    intro: 'The headline rates, 20%, 40% and 45%, are not what the next pound you earn is taxed at. National Insurance sits on top, the personal allowance disappears between £100,000 and £125,140, and a student loan adds another 9%. Put together, the rate on your next pound ranges from 0% to 71% depending on where you sit.',
     sections: [
       {
         h2: 'The table',
-        body: ['Each figure below is the share of an extra £1,000 of gross pay that goes to income tax, employee National Insurance and, where marked, a Plan 2 student loan. I worked them out by running the same engine the salary calculator uses, adding £1,000 at each income and comparing take-home pay. They assume a standard 1257L tax code and England, Wales or Northern Ireland rates. Scottish bands differ and are not modelled here.'],
+        body: ['Each figure is the share of an extra £1,000 of gross pay that goes to income tax, employee National Insurance and, where marked, a Plan 2 student loan. I worked them out by running the same engine the salary calculator uses, adding £1,000 at each income and comparing take-home pay. They assume a standard 1257L tax code and England, Wales or Northern Ireland rates. Scottish bands differ and are not modelled here.'],
         table: {
           headers: ['Income band', 'No student loan', 'With Plan 2 loan'],
           rows: [
@@ -182,7 +182,7 @@ export const GUIDES = [
     source: 'GOV.UK',
     readMins: 7,
     tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Enter a pension contribution and see your take-home pay change' },
-    intro: 'When you put £1,000 into your pension, your pay packet does not fall by £1,000. It falls by less, and how much less depends on your income and on how the pension is set up. Here is what it costs at different salaries under the two arrangements most people have, with the reasoning behind each number.',
+    intro: 'When you put £1,000 into your pension, your pay packet does not fall by £1,000. It falls by less, and how much less depends on your income and on how the pension is set up. It depends on your income and on how your pension is set up, and the spread is wider than most people assume: from £800 down to £380 for the same £1,000.',
     sections: [
       {
         h2: 'The three ways relief works',
@@ -252,7 +252,7 @@ export const GUIDES = [
     source: 'GOV.UK',
     readMins: 5,
     tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Work out take-home pay for your own salary' },
-    intro: 'This is a reference table, not a tutorial. It shows what lands in your bank account at common salaries in 2026/27, with the deductions split out so you can see where the money goes. A few patterns in the numbers are worth pointing out, and the limits of the table are listed at the end.',
+    intro: 'What lands in your bank account at ten common salaries in 2026/27, with income tax and National Insurance split out. The interesting part is not any single row but how fast the share you keep falls as pay goes up.',
     sections: [
       {
         h2: 'Take-home pay by salary',
@@ -317,13 +317,13 @@ export const GUIDES = [
     source: "HMRC",
     readMins: 6,
     tool: { path: '/stamp-duty', label: 'Stamp Duty Calculator', cta: 'Calculate your exact stamp duty in seconds' },
-    intro: 'Stamp Duty Land Tax (SDLT) is the tax you pay when you buy a home or land in England or Northern Ireland above a certain price. It catches a lot of buyers by surprise because it is not a single flat percentage, it is charged in slices, like income tax. This guide explains exactly how it is calculated for the 2026 rates, with worked examples for first-time buyers, home movers and people buying an additional property.',
+    intro: 'Stamp Duty Land Tax (SDLT) is the tax you pay when you buy a home or land in England or Northern Ireland above a certain price. It is not one flat percentage. It is charged in slices, like income tax, which is why multiplying the price by a single rate always overstates it.',
     sections: [
       {
         h2: 'Stamp duty is charged in bands, not all at once',
         body: [
-          'The single most important thing to understand is that SDLT is "progressive". You do not pay one rate on the whole purchase price. Instead, each slice of the price falls into a band, and you pay that band\'s rate only on the portion of the price inside it.',
-          'So if you buy a £300,000 home as a standard buyer, you pay 0% on the first £125,000, 2% on the next £125,000, and 5% only on the final £50,000, not 5% on the whole £300,000. This is why a quick "price × rate" sum almost always overstates the bill.',
+          'Each slice of the price falls into a band, and that band\'s rate applies only to the part of the price inside it.',
+          'So if you buy a £300,000 home as a standard buyer, you pay 0% on the first £125,000, 2% on the next £125,000, and 5% only on the final £50,000, not 5% on the whole £300,000.',
         ],
       },
       {
@@ -361,7 +361,7 @@ export const GUIDES = [
         h2: 'The additional property surcharge',
         body: [
           'If you are buying a second home, a buy-to-let, or any additional residential property, a surcharge of 5 percentage points is added to every band. So the first £125,000 is taxed at 5% (instead of 0%), the next band at 7%, and so on.',
-          'The surcharge can usually be reclaimed if you are replacing your main residence and sell your previous home within the time limit set by HMRC.',
+          'If you buy your next home before selling the old one, you pay the surcharge at first and can reclaim it if the old home is sold within three years.',
         ],
       },
     ],
@@ -384,7 +384,7 @@ export const GUIDES = [
     source: 'GOV.UK',
     readMins: 8,
     tool: { path: '/capital-gains', label: 'Capital Gains Tax Calculator', cta: 'Work out the tax on your own gain' },
-    intro: 'Capital Gains Tax is charged on the profit when you sell something that has gone up in value: shares outside an ISA, a second home, crypto, a business. The rates are the same in 2025/26 and 2026/27, 18% and 24%, with a £3,000 tax-free allowance. Which rate you pay depends on your income, and the bill on a given gain can vary by a third between two people. The tables below show by how much.',
+    intro: 'Capital Gains Tax is charged on the profit when you sell something that has gone up in value: shares outside an ISA, a second home, crypto, a business. The rates are the same in 2025/26 and 2026/27, 18% and 24%, with a £3,000 tax-free allowance. Which rate you pay depends on your income, and the bill on a given gain can vary by a third between two people.',
     sections: [
       {
         h2: 'The rules in four lines',
@@ -452,7 +452,7 @@ export const GUIDES = [
     source: "HMRC",
     readMins: 6,
     tool: { path: '/national-insurance', label: 'National Insurance Calculator', cta: 'See your exact National Insurance for 2026/27' },
-    intro: 'National Insurance (NI) is a deduction from your pay that builds up your entitlement to the State Pension and certain benefits. Most employees pay Class 1 NI, taken automatically through PAYE. This guide explains how it is worked out for 2026/27, what the thresholds and rates are, and how to estimate your own monthly deduction.',
+    intro: 'National Insurance (NI) is a deduction from your pay that builds up your entitlement to the State Pension and certain benefits. Most employees pay Class 1 NI through PAYE. Unlike income tax it is worked out one pay period at a time, which is why a bonus month can cost less NI than you would expect.',
     sections: [
       {
         h2: 'National Insurance is banded, like income tax',
@@ -538,7 +538,7 @@ export const GUIDES = [
     source: "GOV.UK",
     readMins: 6,
     tool: { path: '/redundancy', label: 'Redundancy Pay Calculator', cta: 'Work out your statutory redundancy entitlement' },
-    intro: 'If you are made redundant after at least two years with an employer, you are usually entitled to statutory redundancy pay. The amount depends on your age, your length of service and your weekly pay: within set caps. This guide explains the 2026 formula and how the payment is taxed.',
+    intro: 'If you are made redundant after at least two years with an employer, you are usually entitled to statutory redundancy pay. The amount depends on your age, your length of service and your weekly pay, which is capped at £751 for the calculation.',
     sections: [
       {
         h2: 'Who qualifies for statutory redundancy pay',
@@ -677,7 +677,7 @@ export const GUIDES = [
     source: 'GOV.UK',
     readMins: 6,
     tool: { path: '/vat', label: 'VAT Calculator', cta: 'Add or remove VAT from any amount' },
-    intro: 'The UK has three VAT rates. Most things are 20%, a short list is 5%, and a longer list is 0%. The 20% rate has applied since 4 January 2011, when it rose from 17.5%. This page covers what falls under each, the one bit of arithmetic people most often get wrong, and why a small business turning over £95,000 can end up with less than one turning over £89,000.',
+    intro: 'The UK has three VAT rates. Most things are 20%, a short list is 5%, and a longer list is 0%. The 20% rate has applied since 4 January 2011, when it rose from 17.5%. Most people get the arithmetic of removing it wrong, and small businesses near the registration threshold can end up worse off for growing.',
     sections: [
       {
         h2: 'The three rates',
@@ -722,7 +722,7 @@ export const GUIDES = [
         body: [
           'A plumber, hairdresser or market trader whose customers are mostly households cannot usually add 20% to their prices without losing work. If prices stay the same, VAT comes out of the business\'s own takings.',
           'A sole trader turning over £89,999 unregistered keeps all of it before costs. Registered and charging the same prices on £100,000 of takings, one sixth, £16,667, is VAT, leaving £83,333. Takings have to reach about £108,000 before the registered business is back to £89,999.',
-          'Reclaiming VAT on costs narrows the gap. £10,000 of standard-rated costs, VAT included, carries £1,667 of VAT the business can recover, though a labour-heavy business has little to reclaim. The VAT Flat Rate Scheme can also help some small businesses. The point is to plan for the threshold, not to be surprised by it.',
+          'Reclaiming VAT on costs narrows the gap. £10,000 of standard-rated costs, VAT included, carries £1,667 of VAT the business can recover, though a labour-heavy business has little to reclaim. The VAT Flat Rate Scheme can also help some small businesses.',
         ],
       },
     ],
@@ -745,7 +745,7 @@ export const GUIDES = [
     source: 'standard compound-interest formula',
     readMins: 7,
     tool: { path: '/compound', label: 'Compound Interest Calculator', cta: 'Try your own amount, rate and term' },
-    intro: 'Compound interest means you earn a return on your earlier returns, not only on what you put in. In the first few years that makes little difference. Over decades it becomes most of the result. The tables below show exactly when that switch happens, and how sensitive it is to the rate and to fees.',
+    intro: 'Compound interest means you earn a return on your earlier returns, not only on what you put in. In the first few years that makes little difference. Over decades it becomes most of the result.',
     sections: [
       {
         h2: 'The formula',
@@ -886,7 +886,7 @@ export const GUIDES = [
     source: 'standard lender affordability rules',
     readMins: 7,
     tool: { path: '/mortgage', label: 'Mortgage Affordability Calculator', cta: 'Put in your own income, deposit and rate' },
-    intro: 'There are two ways to answer this, and they often give different numbers. Lenders start from a multiple of your income. You might prefer to start from the monthly payment you can live with. This article gives both, as tables, and then shows what a full-size mortgage actually does to a monthly budget, which the lender figure does not tell you.',
+    intro: 'There are two ways to answer this, and they often give different numbers. Lenders start from a multiple of your income. You might prefer to start from the monthly payment you can live with. Neither tells you what a full-size mortgage does to your monthly budget, and that is what decides whether the payments feel comfortable.',
     sections: [
       {
         h2: 'By salary: the lender view',
@@ -1034,7 +1034,7 @@ export const GUIDES = [
     source: 'standard loan amortisation',
     readMins: 6,
     tool: { path: '/credit-card-payoff', label: 'Credit Card Payoff Calculator', cta: 'Put in your own balance, rate and payment' },
-    intro: 'The single biggest lever on credit card debt is the monthly payment, and the minimum payment is set up to keep you paying for a very long time. Here is what one balance costs at different payments, worked out month by month, followed by the moves that shorten it.',
+    intro: 'The single biggest lever on credit card debt is the monthly payment, and the minimum payment is set up to keep you paying for a very long time. On a typical balance the difference between paying the minimum and paying a fixed £150 is thirteen years.',
     sections: [
       {
         h2: '£3,000 at 24% APR: payment against time and cost',
@@ -1398,7 +1398,7 @@ export const GUIDES = [
         h2: 'What crossing the line actually costs',
         body: [
           'On £55,000 the slice above £50,270 is £4,730. That slice pays 40% income tax, £1,892, where it would have paid £946 at 20%. The difference, £946 a year, is what being a higher rate taxpayer costs at this salary. National Insurance moves the other way on that slice, from 8% to 2%, which gives back £284.',
-          'Put another way, the next £1,000 you earn below £50,270 leaves you £720. Above it, £580.',
+          'The next £1,000 you earn below £50,270 leaves you £720. Above it, £580.',
         ],
       },
       {
@@ -1440,7 +1440,7 @@ export const GUIDES = [
     source: 'GOV.UK',
     readMins: 8,
     tool: { path: '/dividend', label: 'Dividend Income Calculator', cta: 'Work out the tax on your own dividends' },
-    intro: 'Dividends from your own limited company are taxed on you personally, at dividend rates that are lower than income tax on salary, with no National Insurance. But the company has already paid Corporation Tax on the profit before it can pay a dividend, so the comparison is never just 10.75% against 20%. This page works it through for a single-director company at four profit levels.',
+    intro: 'Dividends from your own limited company are taxed on you personally, at dividend rates that are lower than income tax on salary, with no National Insurance. But the company has already paid Corporation Tax on the profit before it can pay a dividend, so the comparison is never just 10.75% against 20%.',
     sections: [
       {
         h2: 'The rates that apply in 2026/27',
