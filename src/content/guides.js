@@ -704,17 +704,85 @@ export const GUIDES = [
 
   {
     slug: 'student-loan-repayments-explained',
-    title: 'UK Student Loan Repayments: Plans 1, 2, 4, 5 & PG | JoinCalc',
-    h1: 'UK Student Loan Repayments Explained',
-    description: 'How UK student loan repayments work in 2026: the repayment thresholds for Plan 1, 2, 4, 5 and Postgraduate loans, the 9% rate, and when loans are written off.',
-    keywords: 'student loan repayment uk, plan 2 student loan threshold, when do i repay student loan, student loan plan 5, postgraduate loan repayment',
-    updated: 'June 2026',
-    source: "GOV.UK",
-    readMins: 6,
-    tool: { path: '/student-loan', label: 'Student Loan Repayment Calculator', cta: 'Estimate your monthly student loan repayment' },
-    intro: 'UK student loan repayments are income-contingent: you only repay once you earn above your plan\'s threshold, and the amount is a percentage of income above it, not the size of your debt. This guide explains the thresholds for each plan and how repayments and write-off work.',
+    title: 'UK Student Loan Repayments: Thresholds and What You Repay in Total | JoinCalc',
+    h1: 'UK Student Loan Repayments: Monthly Amounts and What You Repay in Total',
+    description: 'Plan 2 repayments are 9% above £29,385. On a £50,000 loan, a graduate starting on £40,000 repays about £64,000 and still has the rest written off; one starting on £75,000 repays about £79,000 and clears it.',
+    keywords: 'student loan repayment uk, plan 2 student loan threshold, how much student loan will i repay, should i overpay student loan, plan 5 repayment',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 8,
+    tool: { path: '/student-loan', label: 'Student Loan Repayment Calculator', cta: 'Project your own loan' },
+    intro: 'The monthly repayment is easy to work out: 9% of what you earn above your plan threshold. The more useful question is how much you will repay in total, because for most graduates on Plan 2 the answer is not the balance. It depends almost entirely on your salary, and the relationship is not the one most people expect. Middle earners repay the most.',
     sections: [
       {
+        h2: 'Thresholds and rates for 2026/27',
+        table: {
+          headers: ['Plan', 'Threshold a year', 'You repay', 'Written off after'],
+          rows: [
+            ['Plan 1', '£26,900', '9% above threshold', '25 years, or age 65 for older loans'],
+            ['Plan 2', '£29,385', '9% above threshold', '30 years'],
+            ['Plan 4 (Scotland)', '£33,795', '9% above threshold', '30 years, or age 65 for older loans'],
+            ['Plan 5', '£25,000', '9% above threshold', '40 years'],
+            ['Postgraduate', '£21,000', '6% above threshold', '30 years'],
+          ],
+          note: 'Plan 2 is for courses in England or Wales started from September 2012 to July 2023; Plan 5 is for courses in England started from August 2023.',
+        },
+      },
+      {
+        h2: 'Monthly repayment at common salaries (Plan 2)',
+        list: [
+          '£30,000: about £5 a month.',
+          '£35,000: about £42 a month.',
+          '£40,000: about £80 a month.',
+          '£50,000: about £155 a month.',
+          '£60,000: about £230 a month.',
+        ],
+        body: ['Each figure is 9% of salary above £29,385, divided by twelve. The balance on your statement does not change the monthly amount at all.'],
+      },
+      {
+        h2: 'What you repay in total',
+        body: [
+          'The table follows a £50,000 balance over the life of the loan. Salary grows 3% a year, thresholds 2% a year, and interest stays at the 2026/27 levels: on Plan 2, 4.1% at or below the lower threshold rising to 6% at £52,885 and above; on Plan 5, 4.1%. Real interest will move with inflation, so treat this as a shape, not a forecast.',
+        ],
+        table: {
+          headers: ['Starting salary', 'Plan 2: total repaid', 'Plan 2: outcome', 'Plan 5: total repaid', 'Plan 5: outcome'],
+          rows: [
+            ['£25,000', '£4,000', 'Rest written off', '£34,000', 'Rest written off'],
+            ['£30,000', '£21,000', 'Rest written off', '£68,000', 'Rest written off'],
+            ['£35,000', '£43,000', 'Rest written off', '£102,000', 'Rest written off'],
+            ['£40,000', '£64,000', 'Rest written off', '£117,000', 'Cleared in year 37'],
+            ['£50,000', '£107,000', 'Rest written off', '£84,000', 'Cleared in year 24'],
+            ['£60,000', '£104,000', 'Cleared in year 24', '£72,000', 'Cleared in year 17'],
+            ['£75,000', '£79,000', 'Cleared in year 15', '£64,000', 'Cleared in year 12'],
+          ],
+        },
+      },
+      {
+        h2: 'Why middle earners repay the most',
+        body: [
+          'A low earner repays little and has most of the loan written off. A high earner repays fast, so interest has less time to build, and clears it early. In between, a graduate earns enough to repay a lot every year but not enough to get ahead of the interest, and keeps paying until the write-off date. On Plan 2 the peak in this model is a starting salary around £50,000, repaying more than twice the original balance.',
+          'Plan 5 moves the peak down and makes it bigger. The threshold is lower and the term is ten years longer, so a graduate starting on £35,000 to £40,000 repays over £100,000 on a £50,000 loan, more than twice what a £35,000 starter repays on Plan 2.',
+        ],
+      },
+      {
+        h2: 'Should you overpay?',
+        list: [
+          'If your projected outcome is "written off", every pound you overpay is a pound you would never have had to pay. On these numbers that covers most Plan 2 graduates starting below about £50,000.',
+          'If you are on track to clear the loan, overpaying saves interest at the plan rate, up to 6% on Plan 2. Compare that with what the money would earn elsewhere, and keep it accessible until you are sure.',
+          'Plan 5 graduates on middle incomes are the group most likely to clear the loan eventually, which makes the overpayment question closer than it is on Plan 2.',
+          'The monthly repayment is not a debt in the usual sense: it does not appear on your credit file, but lenders do count it in mortgage affordability checks.',
+        ],
+      },
+    ],
+    faq: [
+      { q: 'How much will I repay on a £35,000 salary?', a: 'On Plan 2, about £505 a year, or £42 a month. Over the life of a £50,000 loan with 3% pay rises, that adds up to roughly £43,000 before the rest is written off.' },
+      { q: 'Will my Plan 2 loan be written off?', a: 'For most graduates, yes. In the projection above it is written off for starting salaries up to about £50,000 and repaid in full above that.' },
+      { q: 'Is it worth overpaying a Plan 2 student loan?', a: 'Usually not if you are on track for a write-off, because the overpayment simply reduces the amount that would have been cancelled. It can be worth it for high earners who would clear the loan anyway.' },
+    ],
+    related: ['does-a-pay-rise-affect-my-student-loan-repayment', 'uk-marginal-tax-rate-by-income-2026'],
+  },
+
+  {
         h2: 'You repay a percentage of income above a threshold',
         body: ['For undergraduate plans you repay 9% of everything you earn above the repayment threshold. Postgraduate loans are 6%. Earn below the threshold and you repay nothing that month. The balance does not affect your monthly repayment.'],
       },

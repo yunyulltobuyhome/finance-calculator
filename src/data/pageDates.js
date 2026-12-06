@@ -50,7 +50,7 @@ export const PAGE_DATES = {
   "/guides/how-to-calculate-take-home-pay-uk/": "2026-06-01",
   "/guides/uk-vat-rates-explained/": "2026-06-01",
   "/guides/how-compound-interest-works/": "2026-06-01",
-  "/guides/student-loan-repayments-explained/": "2026-06-01",
+  "/guides/student-loan-repayments-explained/": "2026-12-01",
   "/guides/how-much-can-i-borrow-for-a-mortgage/": "2026-12-01",
   "/guides/what-is-a-fire-number/": "2026-06-01",
   "/guides/how-to-pay-off-credit-card-debt-fast/": "2026-06-01",
