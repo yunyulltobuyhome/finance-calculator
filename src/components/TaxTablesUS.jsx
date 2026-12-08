@@ -47,16 +47,16 @@ export default function TaxTablesUS() {
   return (
     <div className="max-w-2xl">
       <Helmet>
-        <title>US Tax Brackets & Limits 2026: All Tables | JoinCalc</title>
-        <meta name="description" content="Every headline US federal tax figure for 2026 on one page: income tax brackets (single & married), standard deduction, FICA, capital gains, 401(k) limits and estate tax." />
+        <title>US Tax Brackets 2026: Single 10% to $12,400, 22% to $105,700 | JoinCalc</title>
+        <meta name="description" content="2026 federal brackets from IRS Rev. Proc. 2025-32: single 10% to $12,400, 12% to $50,400, 22% to $105,700; married filing jointly is double each of those. Standard deduction $16,100 single, $32,200 married. Plus capital gains, FICA and 401(k) limits." />
         <meta name="keywords" content="2026 tax brackets, us tax rates 2026, standard deduction 2026, 401k limit 2026, capital gains brackets 2026, fica rates 2026" />
         <link rel="canonical" href="https://joincalc.com/us-tax-rates-2026/" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
-        <meta property="og:title" content="US Tax Brackets & Limits 2026: All Tables | JoinCalc" />
-        <meta property="og:description" content="Every headline US federal tax figure for 2026 on one page: income tax brackets (single & married), standard deduction, FICA, capital gains, 401(k) limits and estate tax." />
+        <meta property="og:title" content="US Tax Brackets 2026: Single 10% to $12,400, 22% to $105,700 | JoinCalc" />
+        <meta property="og:description" content="2026 federal brackets from IRS Rev. Proc. 2025-32: single 10% to $12,400, 12% to $50,400, 22% to $105,700; married filing jointly is double each of those. Standard deduction $16,100 single, $32,200 married. Plus capital gains, FICA and 401(k) limits." />
         <meta property="og:url" content="https://joincalc.com/us-tax-rates-2026/" />
-        <meta name="twitter:title" content="US Tax Brackets & Limits 2026: All Tables | JoinCalc" />
-        <meta name="twitter:description" content="Every headline US federal tax figure for 2026 on one page: income tax brackets (single & married), standard deduction, FICA, capital gains, 401(k) limits and estate tax." />
+        <meta name="twitter:title" content="US Tax Brackets 2026: Single 10% to $12,400, 22% to $105,700 | JoinCalc" />
+        <meta name="twitter:description" content="2026 federal brackets from IRS Rev. Proc. 2025-32: single 10% to $12,400, 12% to $50,400, 22% to $105,700; married filing jointly is double each of those. Standard deduction $16,100 single, $32,200 married. Plus capital gains, FICA and 401(k) limits." />
       </Helmet>
 
       <h1 className="text-2xl font-black text-gray-800 mb-2">US Tax Brackets &amp; Limits 2026</h1>

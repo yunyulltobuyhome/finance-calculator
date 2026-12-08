@@ -1297,39 +1297,50 @@ export const GUIDES = [
 
   {
     slug: 'do-i-pay-national-insurance-on-my-pension',
-    title: 'Do I Pay National Insurance on My Pension? | JoinCalc',
+    title: 'Do You Pay National Insurance on Pension Income? Under 67, Retiring Early, Working On | JoinCalc',
     h1: 'Do I Pay National Insurance on My Pension?',
-    description: 'No, pension income is not subject to National Insurance in the UK, though it is still taxed. See exactly what is and isn\'t deducted from your pension.',
-    keywords: 'do i pay national insurance on my pension, is pension income taxed, ni on pension uk, tax on private pension 2026',
-    updated: 'July 2026',
-    source: "HMRC",
-    readMins: 4,
-    tool: { path: '/retirement', label: '401k & Pension Calculator', cta: 'Project your pension pot and income' },
-    intro: 'No. Once you start drawing your pension, whether it\'s the State Pension, a workplace pension or a private pension, you do not pay National Insurance on that income, regardless of your age. This is one of the few genuine tax advantages of retirement income over employment income.',
+    description: 'No. Pension income carries no National Insurance at any age, including before State Pension age. NI only applies to earnings from work, and stops at State Pension age. Income tax still applies.',
+    keywords: 'do you pay ni on pension income, do you pay national insurance on pension if under 67, ni on pension income before state pension age, are pension contributions exempt from ni',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/national-insurance', label: 'National Insurance Calculator', cta: 'Check the NI on your earnings' },
+    intro: 'No. National Insurance is charged on earnings from work. Pension income is not earnings, so a workplace pension, a private pension or the State Pension has no NI taken from it, whether you are 55, 62 or 70. That is true before State Pension age as well as after. Income tax is a different matter: pension income is taxable in the normal way.',
     sections: [
       {
-        h2: 'Why pension income is NI-free',
-        body: ['National Insurance is charged on earnings from work, employment or self-employment. Pension income is treated as "unearned" for NI purposes, so Class 1 (employee) and Class 4 (self-employed) National Insurance simply do not apply to it, even if you are under State Pension age when you start drawing a private pension.'],
+        h2: 'Under State Pension age and still working',
+        body: [
+          'If you draw a pension before State Pension age and keep a job, NI applies to the wages only. The pension sits outside it.',
+          'Someone of 62 earning £30,000 who also takes £10,000 a year from a pension pays employee NI of £1,394, the same as on the salary alone. If the whole £40,000 were salary, NI would be £2,194. The pension half saves £800 a year in NI. Income tax is £5,486 either way, because tax counts both incomes together.',
+        ],
       },
       {
-        h2: 'But Income Tax still applies',
-        body: ['Pension income is not NI-free of all deductions, it is still subject to Income Tax in the normal way, using your personal allowance (£12,570 for 2026/27) and the standard 20%/40%/45% bands. If your total income from the State Pension, a workplace pension and any part-time work exceeds your allowance, you pay tax on the excess.'],
+        h2: 'When NI stops altogether',
+        body: ['GOV.UK says employees stop paying Class 1 NI when they reach State Pension age, and self-employed people stop paying Class 4 from the 6 April after they reach it. From then on, wages from a job carry no employee NI either, although an employer still pays its own NI on your pay.'],
       },
       {
-        h2: 'What if I keep working after taking my pension?',
+        h2: 'Contributions going in are a different question',
         list: [
-          'Employment income is still subject to NI, even while you are also drawing a pension, the two income types are assessed separately for NI purposes.',
-          'Once you reach State Pension age, you stop paying employee NI on any earnings, whether or not you have also started your pension.',
-          'The 25% pension tax-free lump sum, when taken, is not subject to Income Tax or NI.',
+          'Employer contributions to your pension carry no tax or NI for you.',
+          'Your own contributions taken through a net pay arrangement reduce income tax, but NI is still charged on your full pay.',
+          'Contributions made through salary sacrifice reduce your pay before NI is worked out, so they save NI as well as tax.',
+          'Contributions to a personal pension from your take-home pay get basic-rate tax relief added by the provider but no NI saving.',
+        ],
+      },
+      {
+        h2: 'The tax side, briefly',
+        list: [
+          'You can usually take 25% of a pension tax-free, up to a lifetime lump sum allowance of £268,275.',
+          'The rest is added to your income for the year and taxed at your normal rates, using your personal allowance first.',
+          'The first flexible withdrawal is often taxed on an emergency code and can be far too high. HMRC has forms to reclaim it within the tax year (P55, P53Z or P50Z, depending on what you took), or it is corrected after the year ends.',
         ],
       },
     ],
     faq: [
-      { q: 'Do I pay NI on the State Pension?', a: 'No. The State Pension is never subject to National Insurance, and by the time you can claim it you have already reached State Pension age, at which point NI stops on any income.' },
       { q: 'Is a workplace pension taxed when I draw it?', a: 'Yes, for Income Tax, it is added to your taxable income and taxed at your normal rate above the personal allowance. It is just exempt from National Insurance.' },
       { q: 'Do employer pension contributions count towards NI?', a: 'Employer pension contributions are not subject to NI for either the employer or employee, which is one reason salary sacrifice into a pension is tax-efficient.' },
     ],
-    related: ['how-is-national-insurance-calculated-uk', 'how-to-calculate-take-home-pay-uk'],
+    related: ['how-is-national-insurance-calculated-uk', 'what-does-1000-in-your-pension-really-cost-uk'],
   },
 
   {
