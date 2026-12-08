@@ -106,7 +106,7 @@ export default function SelfEmployedCalc() {
           Estimate your Income Tax and Class 4 National Insurance as a sole trader or freelancer.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ 2026/27 rates, Class 4 NI 6%/2% | Income Tax 20%/40%/45%
+          2026/27 rates, Class 4 NI 6%/2% | Income Tax 20%/40%/45%
         </p>
       </div>
 

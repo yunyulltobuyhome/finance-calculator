@@ -1,6 +1,6 @@
 export const SALARY_TAX_DATA = {
   US: {
-    name: '🇺🇸 United States',
+    name: 'United States',
     currency: 'USD',
     // 2026 single-filer brackets, applied to income after the standard
     // deduction. Mirrors the figures published on /us-tax-rates-2026/.
@@ -60,7 +60,7 @@ export const SALARY_TAX_DATA = {
     ],
   },
   UK: {
-    name: '🇬🇧 United Kingdom',
+    name: 'United Kingdom',
     currency: 'GBP',
     brackets: [
       { min: 0, max: 12570, rate: 0 },
@@ -92,7 +92,7 @@ export const SALARY_TAX_DATA = {
     ],
   },
   CA: {
-    name: '🇨🇦 Canada',
+    name: 'Canada',
     currency: 'CAD',
     federalBrackets: [
       { min: 0, max: 15705, rate: 0.15 },
@@ -122,7 +122,7 @@ export const SALARY_TAX_DATA = {
     ei: 0.0163,
   },
   AU: {
-    name: '🇦🇺 Australia',
+    name: 'Australia',
     currency: 'AUD',
     brackets: [
       { min: 0, max: 18200, rate: 0 },

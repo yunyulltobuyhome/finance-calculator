@@ -131,7 +131,7 @@ export default function MortgageAffordabilityCalc() {
       <div className="mb-5">
         <label className="block text-sm font-semibold text-gray-700 mb-2">Country</label>
         <div className="grid grid-cols-2 gap-2">
-          {[{ value: 'us', label: '🇺🇸 United States' }, { value: 'uk', label: '🇬🇧 United Kingdom' }].map(opt => (
+          {[{ value: 'us', label: 'United States' }, { value: 'uk', label: 'United Kingdom' }].map(opt => (
             <button key={opt.value} onClick={() => { setCountry(opt.value); setResult(null) }}
               className={`py-2 px-3 rounded-lg text-sm font-medium border transition-all ${country === opt.value ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-gray-600 border-gray-200 hover:bg-gray-50'}`}>
               {opt.label}
@@ -383,8 +383,8 @@ export default function MortgageAffordabilityCalc() {
               <thead>
                 <tr className="bg-gray-50">
                   <th className="text-left p-2 border border-gray-200 font-semibold">Rule</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold">🇺🇸 United States</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold">🇬🇧 United Kingdom</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold">United States</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold">United Kingdom</th>
                 </tr>
               </thead>
               <tbody>

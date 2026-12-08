@@ -177,7 +177,7 @@ export default function Calculators() {
           )}
           {calcMatches.length === 0 && guideMatches.length === 0 && (
             <div className="text-center py-10 text-gray-500">
-              <p className="text-3xl mb-2">🔍</p>
+              <p className="text-3xl mb-2"></p>
               <p className="text-sm">No calculators or guides match “{q.trim()}”.</p>
               <button onClick={() => onSearch('')} className="text-sm text-indigo-600 font-semibold hover:underline mt-2">
                 Clear search

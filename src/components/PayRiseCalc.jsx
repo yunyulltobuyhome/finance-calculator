@@ -51,7 +51,7 @@ export default function PayRiseCalc() {
       <div className="mb-6">
         <h1 className="text-xl font-bold text-gray-800 mb-1">Pay Rise Calculator UK 2026</h1>
         <p className="text-sm text-gray-500">See your new salary and how much of a pay rise you actually keep after tax and National Insurance.</p>
-        <p className="text-xs text-gray-400 mt-1">✓ 2026/27 income tax &amp; NI</p>
+        <p className="text-xs text-gray-400 mt-1">2026/27 income tax &amp; NI</p>
       </div>
 
       <div className="space-y-4">

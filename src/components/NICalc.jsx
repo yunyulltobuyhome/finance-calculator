@@ -68,7 +68,7 @@ export default function NICalc() {
           Estimate your Class 1 National Insurance contributions as an employee.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ Rates updated April 2026, Employee 8% / 2% | Employer 15%
+          Rates updated April 2026, Employee 8% / 2% | Employer 15%
         </p>
       </div>
 

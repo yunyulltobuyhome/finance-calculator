@@ -67,7 +67,7 @@ export default function CorporationTaxCalc() {
           Estimate your Corporation Tax liability including Marginal Relief for profits between £50,000 and £250,000.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ 2026/27 rates, 19% small profits | 25% main rate | Marginal Relief
+          2026/27 rates, 19% small profits | 25% main rate | Marginal Relief
         </p>
       </div>
 

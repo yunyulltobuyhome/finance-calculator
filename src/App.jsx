@@ -613,7 +613,7 @@ export function Layout() {
                 <>
                   <div className="bg-amber-50 border border-amber-200 rounded-xl p-4">
                     <p className="text-xs text-amber-800 leading-relaxed">
-                      ⚠️ <strong>Disclaimer:</strong> {DISCLAIMER}
+                      <strong>Disclaimer:</strong> {DISCLAIMER}
                     </p>
                   </div>
                   <p className="text-xs text-gray-400 text-center">

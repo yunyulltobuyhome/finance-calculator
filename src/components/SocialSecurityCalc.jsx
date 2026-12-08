@@ -96,7 +96,7 @@ export default function SocialSecurityCalc() {
           Estimate your monthly Social Security retirement benefit based on your Full Retirement Age benefit and claim age.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ 2026 rates, FRA age 67 for those born 1960+ | Delayed credits 8%/year
+          2026 rates, FRA age 67 for those born 1960+ | Delayed credits 8%/year
         </p>
       </div>
 
@@ -239,7 +239,7 @@ export default function SocialSecurityCalc() {
           </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-800">
-            ⚠️ <strong>Important:</strong> These are simplified estimates for illustrative purposes only.
+            <strong>Important:</strong> These are simplified estimates for illustrative purposes only.
             Your actual Social Security benefit is calculated by the SSA based on your 35 highest
             earning years. For your personal benefit estimate, log in to{' '}
             <a href="https://www.ssa.gov/myaccount" target="_blank" rel="noopener noreferrer"

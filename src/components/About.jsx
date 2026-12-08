@@ -78,18 +78,18 @@ export default function About() {
           </p>
           <div className="grid grid-cols-1 gap-2">
             {[
-              { country: '🇺🇸 United States', sources: [
+              { country: 'United States', sources: [
                 { name: 'IRS, Tax Brackets & 401(k) Limits', url: 'https://www.irs.gov' },
                 { name: 'Freddie Mac, Mortgage Rate Survey', url: 'https://www.freddiemac.com/pmms' },
               ]},
-              { country: '🇬🇧 United Kingdom', sources: [
+              { country: 'United Kingdom', sources: [
                 { name: 'HMRC, Income Tax & NI Rates', url: 'https://www.gov.uk/government/organisations/hm-revenue-customs' },
                 { name: 'GOV.UK, Stamp Duty & IHT Rates', url: 'https://www.gov.uk/stamp-duty-land-tax' },
               ]},
-              { country: '🇨🇦 Canada', sources: [
+              { country: 'Canada', sources: [
                 { name: 'CRA, Federal & Provincial Tax Rates', url: 'https://www.canada.ca/en/revenue-agency.html' },
               ]},
-              { country: '🇦🇺 Australia', sources: [
+              { country: 'Australia', sources: [
                 { name: 'ATO, Income Tax & Medicare Levy', url: 'https://www.ato.gov.au' },
               ]},
             ].map((item) => (
@@ -127,7 +127,7 @@ export default function About() {
         <section>
           <h2 className="text-base font-bold text-gray-800 mb-3">Important Disclaimer</h2>
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-800 leading-relaxed">
-            <p className="font-bold mb-2">⚠️ For informational purposes only</p>
+            <p className="font-bold mb-2">For informational purposes only</p>
             <p>
               JoinCalc calculators provide estimates based on standard tax rules and publicly available rates.
               They do not constitute financial, tax, or legal advice, and are not produced by a qualified

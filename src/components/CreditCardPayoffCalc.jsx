@@ -83,7 +83,7 @@ export default function CreditCardPayoffCalc() {
         <div className="mt-5 space-y-3">
           {result.fixed.never ? (
             <div className="bg-red-50 border border-red-200 rounded-xl p-4 text-sm text-red-700">
-              ⚠️ Your payment is lower than the monthly interest, so the balance would never reduce. Increase the monthly payment above {fmt(result.balance * (+form.apr / 100 / 12))}.
+              Your payment is lower than the monthly interest, so the balance would never reduce. Increase the monthly payment above {fmt(result.balance * (+form.apr / 100 / 12))}.
             </div>
           ) : (
             <>

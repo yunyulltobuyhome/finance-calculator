@@ -70,7 +70,7 @@ export default function TermsOfService() {
 
         <div className="bg-red-50 border border-red-200 rounded-xl p-4 mt-6">
           <p className="text-xs text-red-700 font-semibold">
-            ⚠️ IMPORTANT: JoinCalc is NOT a substitute for professional financial, tax, or legal advice. The consequences of incorrect tax calculations can be severe. Please consult a qualified professional for your specific situation.
+            IMPORTANT: JoinCalc is NOT a substitute for professional financial, tax, or legal advice. The consequences of incorrect tax calculations can be severe. Please consult a qualified professional for your specific situation.
           </p>
         </div>
       </div>

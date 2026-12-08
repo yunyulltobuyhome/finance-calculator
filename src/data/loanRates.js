@@ -1,6 +1,6 @@
 export const LOAN_DATA = {
   US: {
-    name: '🇺🇸 United States',
+    name: 'United States',
     currency: 'USD',
     types: [
       { name: 'Mortgage (30-year)', rate: 0.069, term: 30 },
@@ -12,7 +12,7 @@ export const LOAN_DATA = {
     repaymentMethods: ['Fixed-Rate', 'Interest-Only', 'Balloon Payment'],
   },
   UK: {
-    name: '🇬🇧 United Kingdom',
+    name: 'United Kingdom',
     currency: 'GBP',
     types: [
       { name: 'Mortgage (25-year)', rate: 0.058, term: 25 },
@@ -24,7 +24,7 @@ export const LOAN_DATA = {
     repaymentMethods: ['Fixed-Rate', 'Interest-Only'],
   },
   CA: {
-    name: '🇨🇦 Canada',
+    name: 'Canada',
     currency: 'CAD',
     types: [
       { name: 'Mortgage (25-year)', rate: 0.059, term: 25 },
@@ -36,7 +36,7 @@ export const LOAN_DATA = {
     repaymentMethods: ['Fixed-Rate', 'Interest-Only'],
   },
   AU: {
-    name: '🇦🇺 Australia',
+    name: 'Australia',
     currency: 'AUD',
     types: [
       { name: 'Mortgage (30-year)', rate: 0.063, term: 30 },

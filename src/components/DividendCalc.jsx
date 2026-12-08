@@ -101,7 +101,7 @@ export default function DividendCalc() {
             className={`flex-1 py-1.5 rounded-lg text-sm font-medium border transition-all ${
               region === r ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-gray-600 border-gray-200 hover:bg-gray-50'
             }`}>
-            {r === 'UK' ? '🇬🇧 United Kingdom' : r === 'US' ? '🇺🇸 United States' : '🇪🇺 Europe'}
+            {r === 'UK' ? 'United Kingdom' : r === 'US' ? 'United States' : 'Europe'}
           </button>
         ))}
       </div>
@@ -200,7 +200,7 @@ export default function DividendCalc() {
           </div>
 
           <div className="bg-indigo-50 rounded-xl p-3 mb-3 text-xs text-indigo-700">
-            💡 Effective tax rate: <strong>{result.taxRate}%</strong>
+            Effective tax rate: <strong>{result.taxRate}%</strong>
             {region === 'US' && ` (Federal ${FEDERAL_TAX}% + ${state.name} ${state.stateTax}%)`}
             {region === 'Europe' && ` (${country.name} withholding)`}
           </div>
@@ -257,12 +257,12 @@ export default function DividendCalc() {
               </thead>
               <tbody>
                 {[
-                  ['🇺🇸 US (qualified dividends)', '15% federal + state', 'Held 60+ days; lower rate than ordinary income'],
-                  ['🇬🇧 United Kingdom', '0–39.35%', '£500 dividend allowance; 10.75% / 35.75% / 39.35% by bracket'],
-                  ['🇩🇪 Germany', '25% + solidarity', 'Flat withholding tax (Abgeltungsteuer)'],
-                  ['🇫🇷 France', '30% flat', 'PFU (Prélèvement Forfaitaire Unique) flat tax'],
-                  ['🇳🇱 Netherlands', '15%', 'One of the lowest in Europe'],
-                  ['🇨🇭 Switzerland', '35%', 'High withholding, but partially refundable via treaty'],
+                  ['US (qualified dividends)', '15% federal + state', 'Held 60+ days; lower rate than ordinary income'],
+                  ['United Kingdom', '0–39.35%', '£500 dividend allowance; 10.75% / 35.75% / 39.35% by bracket'],
+                  ['Germany', '25% + solidarity', 'Flat withholding tax (Abgeltungsteuer)'],
+                  ['France', '30% flat', 'PFU (Prélèvement Forfaitaire Unique) flat tax'],
+                  ['Netherlands', '15%', 'One of the lowest in Europe'],
+                  ['Switzerland', '35%', 'High withholding, but partially refundable via treaty'],
                 ].map(([country, rate, notes], i) => (
                   <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                     <td className="p-2 border border-gray-200 font-medium">{country}</td>

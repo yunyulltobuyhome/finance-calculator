@@ -123,7 +123,7 @@ export default function RothIRACalc() {
           Compare Roth and Traditional IRA projected values based on your tax situation and timeline.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ 2026 IRS limits, $7,500 (under 50) | $8,600 (age 50+)
+          2026 IRS limits, $7,500 (under 50) | $8,600 (age 50+)
         </p>
       </div>
 
@@ -133,9 +133,9 @@ export default function RothIRACalc() {
           <label className="block text-sm font-semibold text-gray-700 mb-2">Filing Status</label>
           <div className="grid grid-cols-3 gap-2">
             {[
-              { value: 'single', label: '👤 Single' },
-              { value: 'mfj', label: '👫 Married Filing Jointly' },
-              { value: 'mfs', label: '💔 Married Filing Separately' },
+              { value: 'single', label: 'Single' },
+              { value: 'mfj', label: 'Married Filing Jointly' },
+              { value: 'mfs', label: 'Married Filing Separately' },
             ].map(opt => (
               <button key={opt.value} onClick={() => { setFilingStatus(opt.value); setResult(null) }}
                 className={`py-2 px-2 rounded-lg text-xs font-medium border transition-all ${
@@ -250,13 +250,13 @@ export default function RothIRACalc() {
           {/* Eligibility alerts */}
           {!result.rothEligibility.eligible && (
             <div className="bg-red-50 border border-red-200 rounded-xl p-3 text-xs text-red-700">
-              ⚠️ Your income of {fmt(result.inc)} exceeds the 2026 Roth IRA limit for {filingStatus === 'single' ? 'single filers' : 'your filing status'}.
+              Your income of {fmt(result.inc)} exceeds the 2026 Roth IRA limit for {filingStatus === 'single' ? 'single filers' : 'your filing status'}.
               You may not be able to contribute directly to a Roth IRA, consider a backdoor Roth conversion (consult a tax adviser).
             </div>
           )}
           {result.rothEligibility.reduced && (
             <div className="bg-orange-50 border border-orange-200 rounded-xl p-3 text-xs text-orange-700">
-              ⚠️ Your Roth IRA contribution limit may be reduced due to your income level (~{result.rothEligibility.reductionPct}% phase-out applied).
+              Your Roth IRA contribution limit may be reduced due to your income level (~{result.rothEligibility.reductionPct}% phase-out applied).
               Consult a tax adviser for your exact reduced limit.
             </div>
           )}
@@ -270,20 +270,20 @@ export default function RothIRACalc() {
           {/* Winner banner */}
           <div className={`rounded-xl p-5 border ${result.rothBetter ? 'bg-blue-50 border-blue-200' : 'bg-green-50 border-green-200'}`}>
             <p className={`text-sm font-bold mb-1 ${result.rothBetter ? 'text-blue-700' : 'text-green-700'}`}>
-              📊 Based on your inputs, {result.rothBetter ? 'Roth IRA' : 'Traditional IRA'} projects a higher after-tax value
+              Based on your inputs, {result.rothBetter ? 'Roth IRA' : 'Traditional IRA'} projects a higher after-tax value
             </p>
             <p className="text-xs text-gray-500 mb-3">
               Estimated difference: {fmt(result.difference)} at retirement (illustrative, see disclaimer below)
             </p>
             <div className="grid grid-cols-2 gap-3">
               <div className={`rounded-lg p-3 border ${result.rothBetter ? 'bg-blue-100 border-blue-300' : 'bg-white border-gray-200'}`}>
-                <p className="text-xs font-bold text-blue-700 mb-1">🔵 Roth IRA</p>
+                <p className="text-xs font-bold text-blue-700 mb-1">Roth IRA</p>
                 <p className="text-xl font-black text-blue-800">{fmt(result.roth.afterTaxValue)}</p>
                 <p className="text-xs text-gray-500">After-tax at retirement</p>
                 <p className="text-xs text-gray-400 mt-1">Pre-tax: {fmt(result.roth.balance)}</p>
               </div>
               <div className={`rounded-lg p-3 border ${!result.rothBetter ? 'bg-green-100 border-green-300' : 'bg-white border-gray-200'}`}>
-                <p className="text-xs font-bold text-green-700 mb-1">🟢 Traditional IRA</p>
+                <p className="text-xs font-bold text-green-700 mb-1">Traditional IRA</p>
                 <p className="text-xl font-black text-green-800">{fmt(result.trad.afterTaxValue)}</p>
                 <p className="text-xs text-gray-500">After-tax at retirement</p>
                 <p className="text-xs text-gray-400 mt-1">Pre-tax: {fmt(result.trad.balance)}</p>
@@ -312,7 +312,7 @@ export default function RothIRACalc() {
 
           {/* Break-even */}
           <div className="bg-indigo-50 border border-indigo-100 rounded-xl p-4 text-xs text-indigo-700">
-            <p className="font-bold mb-1">💡 Break-Even Tax Rate</p>
+            <p className="font-bold mb-1">Break-Even Tax Rate</p>
             <p>
               Based on these projections, if your retirement tax rate is above approximately{' '}
               <strong>{result.breakEvenRate}%</strong>, Roth IRA may produce a higher after-tax outcome.
@@ -332,7 +332,7 @@ export default function RothIRACalc() {
           </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-800">
-            ⚠️ <strong>Important Disclaimer:</strong> These projections are illustrative estimates only
+            <strong>Important Disclaimer:</strong> These projections are illustrative estimates only
             and do not constitute financial, tax, or investment advice. Actual outcomes depend on
             investment returns, future tax law changes, your full tax situation, and many personal factors.
             The comparison assumes consistent contributions and a fixed return rate.
@@ -365,8 +365,8 @@ export default function RothIRACalc() {
               <thead>
                 <tr className="bg-gray-50">
                   <th className="text-left p-2 border border-gray-200 font-semibold">Feature</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold text-blue-600">🔵 Roth IRA</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold text-green-600">🟢 Traditional IRA</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold text-blue-600">Roth IRA</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold text-green-600">Traditional IRA</th>
                 </tr>
               </thead>
               <tbody>

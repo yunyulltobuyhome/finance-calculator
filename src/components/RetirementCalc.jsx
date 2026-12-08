@@ -84,7 +84,7 @@ export default function RetirementCalc() {
       <div className="mb-5">
         <label className="block text-sm font-semibold text-gray-700 mb-2">Plan Type</label>
         <div className="grid grid-cols-2 gap-2">
-          {[{ value: 'us', label: '🇺🇸 US 401(k)' }, { value: 'uk', label: '🇬🇧 UK Pension' }].map(opt => (
+          {[{ value: 'us', label: 'US 401(k)' }, { value: 'uk', label: 'UK Pension' }].map(opt => (
             <button key={opt.value} onClick={() => { setCountry(opt.value); setResult(null) }}
               className={`py-2 px-3 rounded-lg text-sm font-medium border transition-all ${country === opt.value ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-gray-600 border-gray-200 hover:bg-gray-50'}`}>
               {opt.label}
@@ -172,7 +172,7 @@ export default function RetirementCalc() {
         <div className="mt-6 space-y-4">
           {result.isOverLimit && (
             <div className="bg-red-50 border border-red-200 rounded-xl p-3 text-xs text-red-700">
-              ⚠️ Your contribution ({fmt(result.employeeAnnual)}/yr) exceeds the 2026 {country === 'us' ? 'IRS' : 'HMRC'} limit of {fmt(result.limit)}.
+              Your contribution ({fmt(result.employeeAnnual)}/yr) exceeds the 2026 {country === 'us' ? 'IRS' : 'HMRC'} limit of {fmt(result.limit)}.
             </div>
           )}
 
@@ -279,13 +279,13 @@ export default function RetirementCalc() {
               </thead>
               <tbody>
                 {[
-                  ['🇺🇸 401(k) under 50',     '$24,500/yr',                  'Employee contributions only'],
-                  ['🇺🇸 401(k) age 50+',      '$32,500/yr',                  '+$8,000 catch-up contribution'],
-                  ['🇺🇸 401(k) age 60–63',    '$35,750/yr',                  'Super catch-up (SECURE 2.0)'],
-                  ['🇺🇸 Total incl. employer', '$72,000/yr',                  'Employee + employer combined'],
-                  ['🇬🇧 UK Annual Allowance',  '£60,000/yr',                  'Employee + employer + tax relief'],
-                  ['🇬🇧 Auto-enrolment min.',  '8% of qualifying earnings',   '5% employee + 3% employer'],
-                  ['🇬🇧 State Pension (2026)', '£230.25/week',                '35 qualifying NI years needed'],
+                  ['401(k) under 50',     '$24,500/yr',                  'Employee contributions only'],
+                  ['401(k) age 50+',      '$32,500/yr',                  '+$8,000 catch-up contribution'],
+                  ['401(k) age 60–63',    '$35,750/yr',                  'Super catch-up (SECURE 2.0)'],
+                  ['Total incl. employer', '$72,000/yr',                  'Employee + employer combined'],
+                  ['UK Annual Allowance',  '£60,000/yr',                  'Employee + employer + tax relief'],
+                  ['Auto-enrolment min.',  '8% of qualifying earnings',   '5% employee + 3% employer'],
+                  ['State Pension (2026)', '£230.25/week',                '35 qualifying NI years needed'],
                 ].map(([plan, limit, notes], i) => (
                   <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                     <td className="p-2 border border-gray-200 font-medium">{plan}</td>

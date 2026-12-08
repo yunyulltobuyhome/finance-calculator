@@ -31,7 +31,7 @@ export default function Contact() {
           <h2 className="text-base font-bold text-gray-800 mb-3">What to contact us about</h2>
           <ul className="space-y-2">
             {[
-              ['📊 Rate corrections', 'Found a tax rate or threshold that looks out of date? Tell us the calculator and the correct figure with a source, and we\'ll fix it quickly.'],
+              ['Rate corrections', 'Found a tax rate or threshold that looks out of date? Tell us the calculator and the correct figure with a source, and we\'ll fix it quickly.'],
               ['Calculator requests', 'Need a calculator we don\'t offer yet? Suggestions help us decide what to build next.'],
               ['Advertising & partnerships', 'For advertising or partnership enquiries, email us with details of your proposal.'],
               ['Privacy requests', 'Questions about how we handle data, cookies, or advertising, or a request relating to your privacy, are always welcome.'],

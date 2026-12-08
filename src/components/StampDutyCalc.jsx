@@ -30,9 +30,9 @@ export default function StampDutyCalc() {
         <label className="block text-sm font-semibold text-gray-700 mb-2">Buyer Type</label>
         <div className="grid grid-cols-3 gap-2">
           {[
-            { value: 'standard',   label: '🏠 Standard Buyer' },
-            { value: 'first_time', label: '🔑 First-Time Buyer' },
-            { value: 'additional', label: '🏢 Additional Property' },
+            { value: 'standard',   label: 'Standard Buyer' },
+            { value: 'first_time', label: 'First-Time Buyer' },
+            { value: 'additional', label: 'Additional Property' },
           ].map(opt => (
             <button key={opt.value} onClick={() => setBuyerType(opt.value)}
               className={`py-2 px-3 rounded-lg text-sm font-medium border transition-all ${
@@ -77,7 +77,7 @@ export default function StampDutyCalc() {
                 <p className="text-2xl font-bold text-gray-700">{result.effectiveRate}%</p>
               </div>
             </div>
-            {result.tax === 0 && <p className="mt-3 text-sm text-green-600 font-semibold">✅ No Stamp Duty to pay!</p>}
+            {result.tax === 0 && <p className="mt-3 text-sm text-green-600 font-semibold">No Stamp Duty to pay!</p>}
           </div>
 
           <div className="bg-gray-50 rounded-xl p-4">

@@ -99,7 +99,7 @@ export default function PensionCreditCalc() {
           Estimate your Pension Credit entitlement: Guarantee Credit and Savings Credit.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ 2026/27 rates, Single £238.00/wk | Couple £363.25/wk standard minimum
+          2026/27 rates, Single £238.00/wk | Couple £363.25/wk standard minimum
         </p>
       </div>
 
@@ -108,8 +108,8 @@ export default function PensionCreditCalc() {
           <label className="block text-sm font-semibold text-gray-700 mb-2">Your Situation</label>
           <div className="grid grid-cols-2 gap-2">
             {[
-              { value: 'single', label: '👤 Single' },
-              { value: 'couple', label: '👫 Couple' },
+              { value: 'single', label: 'Single' },
+              { value: 'couple', label: 'Couple' },
             ].map(opt => (
               <button key={opt.value} onClick={() => { setSituation(opt.value); setResult(null) }}
                 className={`py-2 px-3 rounded-lg text-sm font-medium border transition-all ${
@@ -249,7 +249,7 @@ export default function PensionCreditCalc() {
           </div>
 
           <div className="bg-green-50 border border-green-200 rounded-xl p-4 text-xs text-green-700">
-            <p className="font-bold mb-1">📞 How to Claim</p>
+            <p className="font-bold mb-1">How to Claim</p>
             <p>Call the Pension Credit claim line: <strong>0800 99 1234</strong> (free, Mon–Fri 8am–6pm)</p>
             <p className="mt-1">Or apply online at <a href="https://www.gov.uk/pension-credit/how-to-claim" target="_blank" rel="noopener noreferrer" className="underline">gov.uk/pension-credit</a></p>
           </div>

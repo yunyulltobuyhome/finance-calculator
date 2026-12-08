@@ -40,7 +40,7 @@ export default function CapitalGainsCalc() {
       <div className="mb-4">
         <label className="block text-sm font-semibold text-gray-700 mb-2">Country</label>
         <div className="grid grid-cols-2 gap-2">
-          {[{ value: 'us', label: '🇺🇸 United States' }, { value: 'uk', label: '🇬🇧 United Kingdom' }].map(opt => (
+          {[{ value: 'us', label: 'United States' }, { value: 'uk', label: 'United Kingdom' }].map(opt => (
             <button key={opt.value} onClick={() => { setCountry(opt.value); setResult(null) }}
               className={`py-2 px-3 rounded-lg text-sm font-medium border transition-all ${country === opt.value ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-gray-600 border-gray-200 hover:bg-gray-50'}`}>
               {opt.label}
@@ -54,7 +54,7 @@ export default function CapitalGainsCalc() {
           <div className="mb-4">
             <label className="block text-sm font-semibold text-gray-700 mb-2">Holding Period</label>
             <div className="grid grid-cols-2 gap-2">
-              {[{ value: 'long', label: '📅 Long-Term (>1 year)' }, { value: 'short', label: '⚡ Short-Term (≤1 year)' }].map(opt => (
+              {[{ value: 'long', label: 'Long-Term (>1 year)' }, { value: 'short', label: 'Short-Term (≤1 year)' }].map(opt => (
                 <button key={opt.value} onClick={() => setHoldingType(opt.value)}
                   className={`py-2 px-3 rounded-lg text-sm font-medium border transition-all ${holdingType === opt.value ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-gray-600 border-gray-200 hover:bg-gray-50'}`}>
                   {opt.label}
@@ -65,7 +65,7 @@ export default function CapitalGainsCalc() {
           <div className="mb-4">
             <label className="block text-sm font-semibold text-gray-700 mb-2">Filing Status</label>
             <div className="grid grid-cols-2 gap-2">
-              {[{ value: 'single', label: '👤 Single' }, { value: 'mfj', label: '👫 Married Filing Jointly' }].map(opt => (
+              {[{ value: 'single', label: 'Single' }, { value: 'mfj', label: 'Married Filing Jointly' }].map(opt => (
                 <button key={opt.value} onClick={() => setFilingStatus(opt.value)}
                   className={`py-2 px-3 rounded-lg text-sm font-medium border transition-all ${filingStatus === opt.value ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-gray-600 border-gray-200 hover:bg-gray-50'}`}>
                   {opt.label}
@@ -112,7 +112,7 @@ export default function CapitalGainsCalc() {
         <div className="mt-6 space-y-4">
           {result.loss ? (
             <div className="bg-green-50 border border-green-200 rounded-xl p-5 text-center">
-              <p className="text-green-600 font-bold text-lg">📉 Capital Loss</p>
+              <p className="text-green-600 font-bold text-lg">Capital Loss</p>
               <p className="text-green-700 font-black text-3xl mt-1">{fmt(Math.abs(result.gain))}</p>
               <p className="text-sm text-green-600 mt-2">No CGT to pay. You may be able to offset this loss against other gains.</p>
             </div>
@@ -218,8 +218,8 @@ export default function CapitalGainsCalc() {
               <thead>
                 <tr className="bg-gray-50">
                   <th className="text-left p-2 border border-gray-200 font-semibold">Type</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold">🇺🇸 US Rate</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold">🇬🇧 UK Rate</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold">US Rate</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold">UK Rate</th>
                 </tr>
               </thead>
               <tbody>

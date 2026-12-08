@@ -51,7 +51,7 @@ export default function RedundancyCalc() {
           Estimate your statutory redundancy entitlement based on age, service length, and weekly pay.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ Rates updated April 2026, GB cap £751/wk | NI cap £749/wk
+          Rates updated April 2026, GB cap £751/wk | NI cap £749/wk
         </p>
       </div>
 
@@ -61,8 +61,8 @@ export default function RedundancyCalc() {
           <label className="block text-sm font-semibold text-gray-700 mb-2">Region</label>
           <div className="grid grid-cols-2 gap-2">
             {[
-              { value: 'gb', label: '🏴󠁧󠁢󠁥󠁮󠁧󠁿 England, Scotland & Wales' },
-              { value: 'ni', label: '🇬🇧 Northern Ireland' },
+              { value: 'gb', label: '󠁧󠁢󠁥󠁮󠁧󠁿 England, Scotland & Wales' },
+              { value: 'ni', label: 'Northern Ireland' },
             ].map(opt => (
               <button key={opt.value} onClick={() => { setRegion(opt.value); setResult(null) }}
                 className={`py-2 px-3 rounded-lg text-sm font-medium border transition-all ${

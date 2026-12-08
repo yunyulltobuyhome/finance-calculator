@@ -19,10 +19,10 @@ export default function BuyVsRentCalc() {
   const [result, setResult] = useState(null)
 
   const currencies = {
-    US: { symbol: '$', name: '🇺🇸 United States' },
-    UK: { symbol: '£', name: '🇬🇧 United Kingdom' },
-    CA: { symbol: 'C$', name: '🇨🇦 Canada' },
-    AU: { symbol: 'A$', name: '🇦🇺 Australia' },
+    US: { symbol: '$', name: 'United States' },
+    UK: { symbol: '£', name: 'United Kingdom' },
+    CA: { symbol: 'C$', name: 'Canada' },
+    AU: { symbol: 'A$', name: 'Australia' },
   }
 
   const curr = currencies[country]
@@ -197,16 +197,16 @@ export default function BuyVsRentCalc() {
               <thead>
                 <tr className="bg-gray-50">
                   <th className="text-left p-2 border border-gray-200 font-semibold">Factor</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold">🏠 Buying</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold">🏢 Renting</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold">Buying</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold">Renting</th>
                 </tr>
               </thead>
               <tbody>
                 {[
                   ['Upfront cost',     'High (down payment, closing costs)', 'Low (deposit + first month)'],
                   ['Monthly cost',     'Fixed mortgage + tax + maintenance', 'Predictable rent'],
-                  ['Wealth building',  '✅ Builds equity over time',         '❌ No equity'],
-                  ['Flexibility',      '❌ Hard to move quickly',            '✅ Easy to relocate'],
+                  ['Wealth building',  'Builds equity over time',         'No equity'],
+                  ['Flexibility',      'Hard to move quickly',            'Easy to relocate'],
                   ['Maintenance',      'Your responsibility (1–2% /yr)',     'Landlord responsibility'],
                   ['Best for',         'Long-term stay (5+ years)',          'Short-term or uncertain plans'],
                 ].map(([factor, buy, rent], i) => (

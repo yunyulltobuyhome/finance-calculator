@@ -66,7 +66,7 @@ export default function Privacy() {
 
       <div className="mt-8 bg-yellow-50 border border-yellow-200 rounded-xl p-4">
         <p className="text-xs text-yellow-700 leading-relaxed">
-          ⚠️ <strong>Disclaimer:</strong> All calculators on this site are for informational and educational purposes only.
+          <strong>Disclaimer:</strong> All calculators on this site are for informational and educational purposes only.
           Results do not constitute financial, tax, or legal advice. Tax rates shown are approximate.
           Always consult a qualified financial advisor before making financial decisions.
         </p>

@@ -40,7 +40,7 @@ export default function EmbedSnippet({ slug, label }) {
             className="w-full text-xs font-mono bg-gray-50 border border-gray-200 rounded-lg p-2 text-gray-600 focus:outline-none focus:ring-2 focus:ring-indigo-300" />
           <button onClick={copy}
             className="mt-2 inline-flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold px-3 py-2 rounded-lg transition-colors">
-            {copied ? '✓ Copied!' : 'Copy embed code'}
+            {copied ? 'Copied!' : 'Copy embed code'}
           </button>
         </div>
       )}

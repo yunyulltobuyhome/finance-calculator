@@ -182,7 +182,7 @@ export default function LoanCalc() {
                 ))}
               </div>
               <div className="bg-orange-50 rounded-xl p-3 text-xs text-orange-700">
-                💡 You pay only interest for {result.payoffYears} years, then {fmt(result.balloonAmount)} balloon payment at the end.
+                You pay only interest for {result.payoffYears} years, then {fmt(result.balloonAmount)} balloon payment at the end.
               </div>
             </>
           )}
@@ -207,8 +207,8 @@ export default function LoanCalc() {
               <thead>
                 <tr className="bg-gray-50">
                   <th className="text-left p-2 border border-gray-200 font-semibold">Loan Type</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold">🇺🇸 US Rate</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold">🇬🇧 UK Rate</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold">US Rate</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold">UK Rate</th>
                   <th className="text-left p-2 border border-gray-200 font-semibold">Typical Term</th>
                 </tr>
               </thead>

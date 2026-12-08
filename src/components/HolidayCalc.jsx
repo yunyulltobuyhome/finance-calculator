@@ -68,7 +68,7 @@ export default function HolidayCalc() {
           Estimate your statutory annual leave entitlement based on your working pattern.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ Based on Working Time Regulations 1998, 5.6 weeks statutory minimum
+          Based on Working Time Regulations 1998, 5.6 weeks statutory minimum
         </p>
       </div>
 
@@ -78,9 +78,9 @@ export default function HolidayCalc() {
           <label className="block text-sm font-semibold text-gray-700 mb-2">Working Pattern</label>
           <div className="grid grid-cols-1 gap-2">
             {[
-              { value: 'fulltime', label: '🏢 Full-Time (fixed days/week)', desc: '5 days/week, regular hours' },
+              { value: 'fulltime', label: 'Full-Time (fixed days/week)', desc: '5 days/week, regular hours' },
               { value: 'parttime', label: '⏰ Part-Time (fixed days/week)', desc: 'Fewer than 5 days/week' },
-              { value: 'irregular', label: '🔄 Irregular / Zero Hours', desc: 'Variable hours each week' },
+              { value: 'irregular', label: 'Irregular / Zero Hours', desc: 'Variable hours each week' },
             ].map(opt => (
               <button key={opt.value}
                 onClick={() => { setEmploymentType(opt.value); setResult(null) }}

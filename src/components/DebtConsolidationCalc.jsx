@@ -75,7 +75,7 @@ export default function DebtConsolidationCalc() {
         <div className="mt-5 space-y-3">
           {result.current.never ? (
             <div className="bg-red-50 border border-red-200 rounded-xl p-4 text-sm text-red-700">
-              ⚠️ Your current monthly payment doesn&apos;t cover the interest on this balance, so it would never be repaid on the current path, consolidation (or a higher payment) is essential here.
+              Your current monthly payment doesn&apos;t cover the interest on this balance, so it would never be repaid on the current path, consolidation (or a higher payment) is essential here.
             </div>
           ) : (
             <div className={`rounded-xl p-5 border ${result.totalSavings > 0 ? 'bg-emerald-50 border-emerald-200' : 'bg-amber-50 border-amber-200'}`}>

@@ -125,7 +125,7 @@ export default function FIRECalc() {
               </div>
             ) : (
               <p className="text-center text-sm text-indigo-700">
-                💡 Increase savings or lower expenses to reach FIRE sooner
+                Increase savings or lower expenses to reach FIRE sooner
               </p>
             )}
           </div>
@@ -156,7 +156,7 @@ export default function FIRECalc() {
                     <div className="flex-1 bg-gray-200 rounded-full h-4 overflow-hidden">
                       <div className={`h-full rounded-full flex items-center px-1 text-white text-xs font-medium ${pct >= 100 ? 'bg-green-500' : 'bg-indigo-400'}`}
                         style={{ width: `${Math.max(5, pct)}%` }}>
-                        {pct >= 100 ? '✓' : ''}
+                        {pct >= 100 ? '' : ''}
                       </div>
                     </div>
                     <span className="text-xs text-gray-600 w-24 text-right">{fmt(s.balance)}</span>

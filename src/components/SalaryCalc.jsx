@@ -339,7 +339,7 @@ export default function SalaryCalc() {
             </div>
             {result.cliff && (
               <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-lg p-3 mt-3 leading-relaxed">
-                ⚠️ {result.cliff}
+                {result.cliff}
               </p>
             )}
           </div>
@@ -400,10 +400,10 @@ export default function SalaryCalc() {
               </thead>
               <tbody>
                 {[
-                  ['🇺🇸 United States', '37% (federal)', '6.2% SS + 1.45% Medicare', 'Standard deduction $16,100'],
-                  ['🇬🇧 United Kingdom', '45% (additional rate)', '8% National Insurance', 'Personal allowance £12,570'],
-                  ['🇨🇦 Canada', '33% (federal)', 'CPP + EI contributions', 'Basic personal amount ~$16,129'],
-                  ['🇦🇺 Australia', '45% (top rate)', 'Medicare levy 2%', 'Tax-free threshold A$18,200'],
+                  ['United States', '37% (federal)', '6.2% SS + 1.45% Medicare', 'Standard deduction $16,100'],
+                  ['United Kingdom', '45% (additional rate)', '8% National Insurance', 'Personal allowance £12,570'],
+                  ['Canada', '33% (federal)', 'CPP + EI contributions', 'Basic personal amount ~$16,129'],
+                  ['Australia', '45% (top rate)', 'Medicare levy 2%', 'Tax-free threshold A$18,200'],
                 ].map(([country, top, ss, allowance], i) => (
                   <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                     <td className="p-2 border border-gray-200 font-medium">{country}</td>
@@ -461,7 +461,7 @@ export default function SalaryCalc() {
         <h2 className="text-base font-bold text-gray-800 mb-3">Popular Salary Lookups</h2>
         <div className="space-y-4 text-sm">
           <div>
-            <p className="text-xs font-semibold text-gray-400 uppercase mb-2">🇬🇧 UK After Tax</p>
+            <p className="text-xs font-semibold text-gray-400 uppercase mb-2">UK After Tax</p>
             <div className="flex flex-wrap gap-2">
               {[20000, 25000, 30000, 35000, 40000, 50000, 60000, 75000, 100000].map(a => (
                 <a key={a} href={`/salary/${a}-after-tax-uk`}
@@ -472,7 +472,7 @@ export default function SalaryCalc() {
             </div>
           </div>
           <div>
-            <p className="text-xs font-semibold text-gray-400 uppercase mb-2">🇺🇸 US After Tax</p>
+            <p className="text-xs font-semibold text-gray-400 uppercase mb-2">US After Tax</p>
             <div className="flex flex-wrap gap-2">
               {[40000, 50000, 60000, 70000, 80000, 100000, 120000, 150000].map(a => (
                 <a key={a} href={`/salary/${a}-after-tax-us`}

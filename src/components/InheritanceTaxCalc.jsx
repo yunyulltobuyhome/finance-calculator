@@ -60,7 +60,7 @@ export default function InheritanceTaxCalc() {
       <div className="mb-5">
         <label className="block text-sm font-semibold text-gray-700 mb-2">Country</label>
         <div className="grid grid-cols-2 gap-2">
-          {[{ value: 'uk', label: '🇬🇧 United Kingdom (IHT)' }, { value: 'us', label: '🇺🇸 United States (Estate Tax)' }].map(opt => (
+          {[{ value: 'uk', label: 'United Kingdom (IHT)' }, { value: 'us', label: 'United States (Estate Tax)' }].map(opt => (
             <button key={opt.value} onClick={() => { setCountry(opt.value); setResult(null) }}
               className={`py-2 px-3 rounded-lg text-sm font-medium border transition-all ${country === opt.value ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-gray-600 border-gray-200 hover:bg-gray-50'}`}>
               {opt.label}
@@ -176,7 +176,7 @@ export default function InheritanceTaxCalc() {
             <div className="flex justify-between items-center">
               <div>
                 <p className={`text-sm font-semibold mb-1 ${result.tax === 0 ? 'text-green-600' : 'text-indigo-600'}`}>
-                  {result.tax === 0 ? '✅ No Tax Due' : 'Estimated Tax Due'}
+                  {result.tax === 0 ? 'No Tax Due' : 'Estimated Tax Due'}
                 </p>
                 <p className={`text-4xl font-black ${result.tax === 0 ? 'text-green-700' : 'text-indigo-700'}`}>{fmt(result.tax)}</p>
               </div>
@@ -251,8 +251,8 @@ export default function InheritanceTaxCalc() {
               <thead>
                 <tr className="bg-gray-50">
                   <th className="text-left p-2 border border-gray-200 font-semibold">Feature</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold">🇬🇧 UK IHT</th>
-                  <th className="text-left p-2 border border-gray-200 font-semibold">🇺🇸 US Estate Tax</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold">UK IHT</th>
+                  <th className="text-left p-2 border border-gray-200 font-semibold">US Estate Tax</th>
                 </tr>
               </thead>
               <tbody>

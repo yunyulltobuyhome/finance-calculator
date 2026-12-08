@@ -108,7 +108,7 @@ export default function StudentLoanCalc() {
           Estimate your monthly student loan repayments across Plan 1, 2, 4, 5 and Postgraduate loans.
         </p>
         <p className="text-xs text-gray-400 mt-1">
-          ✓ Updated for 2026/27 thresholds, Plan 5 PAYE deductions began April 2026
+          Updated for 2026/27 thresholds, Plan 5 PAYE deductions began April 2026
         </p>
       </div>
 
@@ -177,7 +177,7 @@ export default function StudentLoanCalc() {
           {/* No repayment */}
           {result.annualRepayment === 0 ? (
             <div className="bg-green-50 border border-green-200 rounded-xl p-5 text-center">
-              <p className="text-green-600 font-bold text-lg mb-1">✅ No Repayments Due</p>
+              <p className="text-green-600 font-bold text-lg mb-1">No Repayments Due</p>
               <p className="text-sm text-gray-600">
                 Your salary of {fmt(result.salary)} is below the {result.plan.label} repayment
                 threshold of {fmt(result.plan.threshold)}/yr.
@@ -239,7 +239,7 @@ export default function StudentLoanCalc() {
                   </div>
                   {result.balanceGrowing && (
                     <p className="text-xs text-orange-600 mt-1">
-                      ⚠️ Your balance is estimated to be growing, this is common on Plan 2/5 at average salaries.
+                      Your balance is estimated to be growing, this is common on Plan 2/5 at average salaries.
                       The loan will still be written off after {result.plan.writeOffYears} years.
                     </p>
                   )}
@@ -259,7 +259,7 @@ export default function StudentLoanCalc() {
               {/* Write-off info */}
               {result.writtenOff && result.balance > 0 && (
                 <div className="bg-blue-50 border border-blue-100 rounded-xl p-4 text-xs text-blue-700">
-                  <p className="font-bold mb-1">📋 Write-Off Projection (illustrative)</p>
+                  <p className="font-bold mb-1">Write-Off Projection (illustrative)</p>
                   <p>
                     Based on your current salary, your remaining balance is estimated to be written off
                     after {result.plan.writeOffYears} years rather than repaid in full
@@ -286,7 +286,7 @@ export default function StudentLoanCalc() {
           </div>
 
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-800">
-            ⚠️ <strong>Important:</strong> These are simplified estimates for illustrative purposes only.
+            <strong>Important:</strong> These are simplified estimates for illustrative purposes only.
             Actual repayments depend on exact pay periods, PAYE rounding, and interest rate changes.
             Interest rates for Plan 2/5 are linked to RPI and change annually.
             For your actual balance and repayment history, log in to the{' '}

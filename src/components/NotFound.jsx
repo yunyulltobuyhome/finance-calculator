@@ -24,7 +24,7 @@ export default function NotFound() {
         <link rel="canonical" href="https://joincalc.com/" />
       </Helmet>
 
-      <p className="text-6xl mb-4">🧮</p>
+      <p className="text-6xl mb-4"></p>
       <h1 className="text-2xl font-black text-gray-800 mb-2">Page not found</h1>
       <p className="text-sm text-gray-500 mb-8">
         The page you're looking for doesn't exist or has moved. Try one of our popular free calculators instead.
