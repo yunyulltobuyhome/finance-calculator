@@ -22,10 +22,10 @@ const RETIREMENT_LABEL = {
 }
 
 export default function SalaryCalc() {
-  const [country, setCountry] = useState('US')
+  const [country, setCountry] = useState('UK')
   const [state, setState] = useState('California')
   const [province, setProvince] = useState('Ontario')
-  const [annualSalary, setAnnualSalary] = useState(100000)
+  const [annualSalary, setAnnualSalary] = useState(35000)
   const [loanPlan, setLoanPlan] = useState('None')
   const [retirementPct, setRetirementPct] = useState(0)
   const [payFrequency, setPayFrequency] = useState('monthly')

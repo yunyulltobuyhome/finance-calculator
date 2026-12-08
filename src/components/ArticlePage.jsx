@@ -65,7 +65,7 @@ export default function ArticlePage() {
   }
 
   return (
-    <article>
+    <article className="max-w-[700px] mx-auto">
       <Helmet>
         <title>{guide.title}</title>
         <meta name="description" content={guide.description} />
@@ -88,7 +88,7 @@ export default function ArticlePage() {
         <span className="text-gray-600">{guide.h1}</span>
       </nav>
 
-      <h1 className="font-display text-3xl text-gray-800 leading-tight mb-2">{guide.h1}</h1>
+      <h1 className="font-display text-[2rem] md:text-[2.5rem] font-extrabold text-gray-900 leading-[1.15] mb-3">{guide.h1}</h1>
       <p className={`text-xs text-gray-400 ${guide.source ? 'mb-1' : 'mb-5'}`}>
         By <Link to="/about" className="underline underline-offset-2">Yunsung Nam</Link> · Published {fmtDate(PUBLISHED[guide.slug])}{PAGE_DATES[`/guides/${guide.slug}/`] && PAGE_DATES[`/guides/${guide.slug}/`] !== PUBLISHED[guide.slug] ? ` · Updated ${fmtDate(PAGE_DATES[`/guides/${guide.slug}/`])}` : ''} · {guide.readMins} min read
       </p>
@@ -98,23 +98,28 @@ export default function ArticlePage() {
         </p>
       )}
 
-      <p className="text-base text-gray-600 leading-relaxed mb-2">{guide.intro}</p>
+      <div className="border-l-4 border-indigo-600 bg-indigo-50 px-5 py-4 my-6">
+        <p className="text-xs font-bold uppercase tracking-wider text-indigo-800 mb-1">The short answer</p>
+        <p className="text-base leading-relaxed text-gray-900">{guide.description}</p>
+      </div>
 
-      <div className="space-y-7">
+      <div className="prose-article"><p className="mb-4">{guide.intro}</p></div>
+
+      <div className="prose-article space-y-9">
         {[...guide.sections, ...(guide.faq || []).filter(f => KEEP_QUESTIONS.has(f.q)).map(f => ({ h2: f.q, body: [f.a] }))].map((s, i) => (
           <section key={i}>
-            <h2 className="text-lg font-bold text-gray-800 mb-2">{s.h2}</h2>
+            <h2 className="text-2xl font-bold text-gray-900 leading-snug mb-3">{s.h2}</h2>
             {s.body?.map((p, j) => (
-              <p key={j} className="text-sm text-gray-600 leading-relaxed mb-2">{p}</p>
+              <p key={j} className="mb-4">{p}</p>
             ))}
             {s.list && (
-              <ul className="list-disc pl-5 space-y-1 text-sm text-gray-600 leading-relaxed">
+              <ul className="list-disc pl-6 space-y-2 mb-4">
                 {s.list.map((item, j) => <li key={j}>{item}</li>)}
               </ul>
             )}
             {s.table && (
               <div className="overflow-x-auto mt-2">
-                <table className="w-full text-xs border-collapse">
+                <table className="w-full text-sm border-collapse">
                   <thead>
                     <tr className="bg-gray-50">
                       {s.table.headers.map((h, j) => (
@@ -139,7 +144,7 @@ export default function ArticlePage() {
         ))}
       </div>
 
-      <p className="text-sm text-gray-600 leading-relaxed mt-8">
+      <p className="mt-8 font-serif text-lg text-gray-800">
         To run this with your own numbers, use the{' '}
         <Link to={guide.tool.path} className="text-indigo-600 underline underline-offset-2">{guide.tool.label}</Link>.
       </p>

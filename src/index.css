@@ -3,11 +3,27 @@
 @tailwind utilities;
 
 @layer base {
-  /* Headings carry the site's character; body text stays a plain reading face. */
-  h1, h2 {
-    font-family: theme('fontFamily.display');
-    letter-spacing: -0.011em;
+  body {
+    font-family: theme('fontFamily.sans');
+    color: theme('colors.gray.800');
+    -webkit-font-smoothing: antialiased;
   }
+
+  h1, h2, h3 {
+    font-family: theme('fontFamily.display');
+    font-weight: 700;
+    letter-spacing: -0.015em;
+  }
+
+  /* Long-form reading text: serif, 18px, generous leading, as on the money
+     pages of the major UK and US publications. */
+  .prose-article p, .prose-article li {
+    font-family: theme('fontFamily.serif');
+    font-size: 1.125rem;
+    line-height: 1.7;
+    color: theme('colors.gray.800');
+  }
+  .prose-article a { text-decoration: underline; text-underline-offset: 2px; }
 
   /* Money lines up. Every figure on this site sits in a column next to another
      figure, so proportional digits are the wrong default for it. */

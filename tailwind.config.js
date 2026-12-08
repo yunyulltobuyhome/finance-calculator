@@ -13,19 +13,19 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Deep petrol — a considered, ledger-ish blue-green that suits tax and
-        // money without reaching for the default purple every Tailwind site uses.
+                // Money green: the accent English-language personal finance sites
+        // use most, read as trustworthy and calm rather than salesy.
         indigo: {
-          50:  '#EDF4F6',
-          100: '#D6E6EB',
-          200: '#AECCD5',
-          300: '#79A9B7',
-          400: '#4A8497',
-          500: '#2C6A7E',
-          600: '#1C5268',
-          700: '#164254',
-          800: '#103240',
-          900: '#0B242E',
+          50:  '#ECF7F2',
+          100: '#D2EEE1',
+          200: '#A6DCC4',
+          300: '#6FC2A0',
+          400: '#3BA27C',
+          500: '#1E8763',
+          600: '#0F6E50',
+          700: '#0B5940',
+          800: '#084532',
+          900: '#053324',
         },
       },
       borderRadius: {
@@ -39,10 +39,13 @@ export default {
         '3xl': '6px',
       },
       fontFamily: {
-        // A serif display face carries more authority for tax content than
-        // another geometric sans, and uses faces already on the device so it
-        // costs no network request and cannot flash a fallback.
-        display: ['ui-serif', 'Georgia', 'Cambria', '"Times New Roman"', 'serif'],
+        // Public Sans (from the US Web Design System) for headings and UI:
+        // plain, sturdy, very legible at small sizes in tables and forms.
+        // Source Serif 4 for article body text, the newspaper reading face
+        // UK and US readers associate with long-form money journalism.
+        sans: ['"Public Sans"', 'ui-sans-serif', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'Arial', 'sans-serif'],
+        serif: ['"Source Serif 4"', 'Georgia', 'Cambria', '"Times New Roman"', 'serif'],
+        display: ['"Public Sans"', 'ui-sans-serif', 'system-ui', 'Arial', 'sans-serif'],
       },
     },
   },
