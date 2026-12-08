@@ -10,6 +10,67 @@
 
 export const GUIDES = [
   {
+    slug: 'is-marriage-allowance-worth-it-uk',
+    title: 'Is Marriage Allowance Worth It? £252 a Year, Up to £1,260 Backdated (2026/27) | JoinCalc',
+    h1: 'Is Marriage Allowance Worth It?',
+    description: 'Marriage Allowance saves a couple up to £252 a year, and you can backdate it to April 2022, so a first claim can be worth £1,260. When it pays the full amount, when it pays less, and when it is worth nothing.',
+    keywords: 'is marriage allowance worth it, how much does marriage allowance save, marriage allowance backdated, how does marriage allowance work uk, marriage tax allowance 2026',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check each partner\'s tax' },
+    intro: 'Marriage Allowance lets the lower earner in a married couple or civil partnership hand £1,260 of their personal allowance to the other. GOV.UK puts the saving at up to £252 a year. For couples where one earns little or nothing and the other is a basic rate taxpayer, it is close to free money, and HMRC will pay the missed years too. It stops being worth anything at two specific income levels.',
+    sections: [
+      {
+        h2: 'Who qualifies',
+        list: [
+          'You are married or in a civil partnership. Living together is not enough.',
+          'The lower earner has income below their personal allowance, normally £12,570.',
+          'The higher earner pays income tax at the basic rate only, which usually means income between £12,571 and £50,270. In Scotland the limit is £43,662.',
+          'Either of you can be receiving a pension or living abroad, as long as you get a personal allowance.',
+        ],
+      },
+      {
+        h2: 'How much you save depends on the lower earner\'s income',
+        body: ['Giving away £1,260 of allowance leaves the lower earner with £11,310. If their income is above that, they start paying 20% on the excess, which eats into the couple\'s saving. GOV.UK\'s own example is a lower earner on £11,500, where the couple saves £214 instead of £252.'],
+        table: {
+          headers: ['Lower earner\'s income', 'Couple saves a year'],
+          rows: [
+            ['Up to £11,310', '£252'],
+            ['£11,500', '£214'],
+            ['£11,800', '£154'],
+            ['£12,000', '£114'],
+            ['£12,300', '£54'],
+            ['£12,570 or more', 'Nothing'],
+          ],
+          note: 'Assumes the higher earner has at least £13,830 of income, so the full £1,260 reduces their tax.',
+        },
+      },
+      {
+        h2: 'The other edge: a higher earner on a low income',
+        body: ['The transfer only helps if the higher earner has £1,260 of taxable income for it to cover. On £13,000 they pay tax on £430, so the saving is £86. The full £252 needs at least £13,830. Above £50,270 the claim is not allowed at all.'],
+      },
+      {
+        h2: 'Backdating is where most of the money is',
+        body: [
+          'GOV.UK says you can backdate a claim to 6 April 2022 for any year you were eligible. The transfer was £1,260 in each of those years, so a couple who qualified throughout can get up to £1,008 for 2022/23 to 2025/26, plus £252 for 2026/27: £1,260 in all.',
+          'Each year that passes, the oldest year falls out of the window. Waiting a year to claim costs one year of backdating.',
+        ],
+      },
+      {
+        h2: 'Things that catch people out',
+        list: [
+          'The lower earner should make the claim, online on GOV.UK. It renews each year automatically until you cancel it or stop qualifying.',
+          'If the lower earner has savings interest or dividends, check their total income, not just wages, before claiming.',
+          'If either of you was born before 6 April 1935, Married Couple\'s Allowance is usually worth more, and you cannot have both.',
+          'Divorce, separation or bereavement ends it; tell HMRC.',
+        ],
+      },
+    ],
+    related: ['how-much-can-i-earn-before-40-percent-tax-uk', 'how-to-calculate-take-home-pay-uk'],
+  },
+
+  {
     slug: 'stamp-duty-on-every-house-price-uk-2026',
     title: 'How Much Stamp Duty on £300k, £350k, £400k? Every Price, 2026 | JoinCalc',
     h1: 'How Much Stamp Duty Will I Pay? Every Common Price From £100k to £2m',
