@@ -10,6 +10,71 @@
 
 export const GUIDES = [
   {
+    slug: 'why-is-my-tax-code-br-0t-or-lower-than-1257l',
+    title: 'Why Is My Tax Code BR, 0T, K or Not 1257L? What Each Costs a Month | JoinCalc',
+    h1: 'Why Is My Tax Code BR, 0T, K, or Not 1257L?',
+    description: 'On a £30,000 job, 1257L takes £290.50 a month in tax. BR or 0T takes £500 and D0 takes £1,000. What each code means, why HMRC gave it to you, and what to do if it is wrong.',
+    keywords: 'why is my tax code br, why is my tax code 0t, why is my tax code not 1257l, why is my tax code so low, tax code k meaning, tax code 1263l',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check what your pay should be' },
+    intro: 'Most people with one job have the tax code 1257L, which gives them the standard £12,570 tax-free. Anything else on your payslip means HMRC or your employer has applied a different rule to that job. Some codes are right and cost you nothing extra over the year. Others are wrong and can take hundreds of pounds a month too much. The difference is easy to see once you know what each one does to a normal payslip.',
+    sections: [
+      {
+        h2: 'What each code does to a £30,000 job',
+        body: ['Income tax a month on steady pay of £2,500, England, Wales or Northern Ireland, 2026/27. National Insurance is not affected by your tax code.'],
+        table: {
+          headers: ['Code', 'What GOV.UK says it means', 'Tax a month'],
+          rows: [
+            ['1257L', 'Standard personal allowance', '£290.50'],
+            ['1383M', 'You received Marriage Allowance from your partner', '£269.50'],
+            ['1263L', 'Allowance slightly above standard, usually an allowed job expense', '£289.50'],
+            ['1231L', 'Allowance cut by £260, for example to collect tax you underpaid last year', '£294.83'],
+            ['1100L', 'Allowance cut by £1,570, for example for a company benefit', '£316.67'],
+            ['BR', 'All pay from this job taxed at 20%, normally a second job or pension', '£500.00'],
+            ['0T', 'No tax-free pay on this job, or a new job without your details yet', '£500.00'],
+            ['D0', 'All pay from this job taxed at 40%, for a second job of a higher-rate taxpayer', '£1,000.00'],
+            ['K475', 'You owe tax on £4,750 more than your allowance covers', '£579.17'],
+          ],
+          note: 'BR and 0T give the same answer here only because £30,000 sits inside the basic rate band. On a higher salary 0T pushes part of the pay into 40%; BR never does.',
+        },
+      },
+      {
+        h2: 'Why the number is lower than 1257',
+        body: [
+          'The number is your tax-free pay for this job with the last digit dropped. HMRC starts at £12,570 and takes off anything it wants to tax through your wages: taxable benefits such as a company car or medical insurance, untaxed income such as some savings interest or rental profit, and tax you underpaid in an earlier year.',
+          'Underpaid tax is collected by shrinking the allowance. To collect £52 from a basic rate taxpayer, HMRC removes £260 of allowance, because 20% of £260 is £52. That is how you end up with an odd code like 1231L. It goes back to normal the next April.',
+        ],
+      },
+      {
+        h2: 'Why the number is higher than 1257',
+        body: ['A higher number means extra tax-free pay. M is the most common reason: your partner transferred £1,260 of their allowance to you under Marriage Allowance. Small increases, such as 1263L, usually mean HMRC has allowed a work expense you claimed, for example for tools or a uniform you have to clean yourself.'],
+      },
+      {
+        h2: 'BR and 0T: right on a second job, wrong on your main one',
+        body: [
+          'If you have two jobs, your £12,570 can only be used once, so the second job usually gets BR and is taxed at 20% from the first pound. That is correct and costs you nothing over the year.',
+          'The same code on your only or main job is a mistake that costs about £210 a month on £30,000. It usually happens when you start a job without a P45 or switch which job is your main one. GOV.UK says HMRC usually updates a new starter\'s code within 35 days. If it has not, change it in your personal tax account or the HMRC app, and the overpaid tax comes back through payroll.',
+        ],
+      },
+      {
+        h2: 'K codes',
+        body: ['A K code means the things HMRC is taxing through your pay are worth more than your whole allowance, so instead of tax-free pay you get extra taxable pay. GOV.UK lists the usual causes: tax owed from an earlier year, the State Pension or taxable benefits being collected through a job or private pension, company benefits, and savings interest above your Personal Savings Allowance. By law an employer cannot take more than half your pre-tax pay in tax under a K code.'],
+      },
+      {
+        h2: 'Checking yours',
+        list: [
+          'Look at your latest payslip and find the code. Note whether it ends in W1, M1, X or says NONCUM: those are emergency codes.',
+          'Sign in to your personal tax account on GOV.UK or the HMRC app. It shows each job\'s code and how HMRC worked it out.',
+          'If a benefit has ended or the wrong job has your allowance, update it there. Corrections on a normal cumulative code are refunded through your next payslips.',
+        ],
+      },
+    ],
+    related: ['how-to-calculate-take-home-pay-uk', 'is-marriage-allowance-worth-it-uk'],
+  },
+
+  {
     slug: 'is-marriage-allowance-worth-it-uk',
     title: 'Is Marriage Allowance Worth It? £252 a Year, Up to £1,260 Backdated (2026/27) | JoinCalc',
     h1: 'Is Marriage Allowance Worth It?',
