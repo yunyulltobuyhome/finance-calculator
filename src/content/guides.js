@@ -10,6 +10,75 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-tax-on-savings-interest-uk',
+    title: 'Do I Pay Tax on Savings Interest? How Much You Can Save Tax-Free (2026/27) | JoinCalc',
+    h1: 'Do I Pay Tax on Savings Interest?',
+    description: 'Basic rate taxpayers get £1,000 of interest tax-free, higher rate £500, additional rate nothing. At 4% that is £25,000 or £12,500 of savings. ISAs are tax-free, and low earners can get £5,000 more.',
+    keywords: 'do i pay tax on savings interest, personal savings allowance 2026, how much savings before tax uk, starting rate for savings, tax on isa interest',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/compound', label: 'Compound Interest Calculator', cta: 'See what your savings earn' },
+    intro: 'Only if your interest goes over your allowances. GOV.UK sets a Personal Savings Allowance of £1,000 a year for basic rate taxpayers, £500 for higher rate and nothing for additional rate, and interest inside an ISA is not taxed at all. At a 4% rate, the basic rate allowance runs out at £25,000 of savings and the higher rate allowance at £12,500.',
+    sections: [
+      {
+        h2: 'The three allowances, in the order HMRC uses them',
+        list: [
+          'Your personal allowance, if wages or pension have not used all £12,570 of it.',
+          'The starting rate for savings: up to £5,000 of interest tax-free if your other income is under £17,570. Each £1 of other income above £12,570 reduces it by £1.',
+          'The Personal Savings Allowance: £1,000, £500 or £0 depending on your tax band, worked out with the interest added to your other income.',
+        ],
+        body: ['Interest above all of these is taxed at your normal income tax rate: 20%, 40% or 45%.'],
+      },
+      {
+        h2: 'How much you can have saved before tax is due',
+        body: ['The balance at which interest reaches the Personal Savings Allowance, at different rates, outside an ISA. Rates are illustrative; use your own account\'s rate.'],
+        table: {
+          headers: ['Interest rate', 'Basic rate taxpayer (£1,000)', 'Higher rate taxpayer (£500)'],
+          rows: [
+            ['3%', '£33,333', '£16,667'],
+            ['4%', '£25,000', '£12,500'],
+            ['4.5%', '£22,222', '£11,111'],
+            ['5%', '£20,000', '£10,000'],
+          ],
+          note: 'Additional rate taxpayers have no Personal Savings Allowance, so all interest outside an ISA is taxable.',
+        },
+      },
+      {
+        h2: 'Tax on £1,800 of interest',
+        body: ['£40,000 earning 4.5% pays £1,800 a year. What that costs depends entirely on your other income.'],
+        table: {
+          headers: ['Other income', 'Allowances that apply', 'Tax on the interest'],
+          rows: [
+            ['£14,000 wages', 'Starting rate £3,570 left, plus £1,000', '£0'],
+            ['£35,000 wages', '£1,000 Personal Savings Allowance', '£160'],
+            ['£60,000 wages', '£500 Personal Savings Allowance', '£520'],
+            ['£130,000 wages', 'None', '£810'],
+          ],
+          note: 'GOV.UK\'s own example: a basic rate taxpayer with £1,300 of interest pays 20% on the £300 above £1,000, which is £60.',
+        },
+      },
+      {
+        h2: 'How HMRC collects it',
+        body: [
+          'You usually do not have to do anything. After 5 April your bank tells HMRC how much interest you earned. If tax is due and you are employed or get a pension, GOV.UK says HMRC sends a tax calculation, usually between June and the end of November, and collects the tax through your tax code. Your code may also include an estimate of this year\'s interest, based on last year\'s.',
+          'If you already file Self Assessment, interest goes on your return. If your interest is over £10,000, you must report it through Self Assessment. If you owe tax and have not heard from HMRC by the end of November, GOV.UK says you must contact them.',
+        ],
+      },
+      {
+        h2: 'Keeping interest out of tax',
+        list: [
+          'Cash ISAs and stocks and shares ISAs: interest and growth are not taxed, up to £20,000 paid in each tax year.',
+          'Joint accounts: HMRC splits the interest equally, so each holder uses their own allowance on half.',
+          'Couples can hold savings in the name of the partner with the larger unused allowance.',
+          'If HMRC\'s estimate of your interest is too high, you can ask them to update it and get a new tax code.',
+        ],
+      },
+    ],
+    related: ['how-much-can-i-earn-before-40-percent-tax-uk', 'how-compound-interest-works'],
+  },
+
+  {
     slug: 'how-much-tax-on-a-second-job-uk',
     title: 'How Much Tax Will I Pay on a Second Job? BR, D0 and the NI Saving (2026/27) | JoinCalc',
     h1: 'How Much Tax Will I Pay on a Second Job?',

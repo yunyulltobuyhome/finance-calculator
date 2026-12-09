@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-tax-on-savings-interest-uk': {
+    h2: 'Three savers, worked through',
+    cases: [
+      { title: 'A pensioner with the full State Pension and £5,000 of interest', body: 'The State Pension of about £12,548 leaves £22 of personal allowance. Other income is below £12,570, so the full £5,000 starting rate is available, plus the £1,000 allowance: up to £6,022 of interest is tax-free. The £5,000 costs nothing.' },
+      { title: 'Wages of £49,800 and £1,500 of interest', body: 'Added together that is £51,300, which makes this person a higher rate taxpayer for savings purposes, so the allowance is £500, not £1,000. The tax on the interest is £400. With £470 of interest or less, total income would stay within the basic rate band and the interest would be tax-free.' },
+      { title: 'A higher rate taxpayer with £50,000 at 4.5%', body: 'Interest of £2,250 is taxed at 40% above £500: £700 a year. Moving £20,000 into a cash ISA leaves £1,350 of taxable interest and a bill of £340, saving £360 a year at the same rate.' },
+    ],
+  },
   'how-much-can-i-earn-before-40-percent-tax-uk': {
     h2: 'Three situations where the line matters',
     cases: [
