@@ -37,6 +37,7 @@ export const PAGE_DATES = {
   "/us-tax-rates-2026/": "2026-12-08",
   "/calculators/": "2026-12-08",
   "/guides/": "2026-12-06",
+  "/guides/how-much-tax-on-a-second-job-uk/": "2026-12-09",
   "/guides/why-is-my-tax-code-br-0t-or-lower-than-1257l/": "2026-12-08",
   "/guides/is-marriage-allowance-worth-it-uk/": "2026-12-08",
   "/guides/stamp-duty-on-every-house-price-uk-2026/": "2026-12-06",

@@ -5,6 +5,7 @@ import { PUBLISHED, fmtDate } from '../content/guideMeta'
 import { PAGE_DATES } from '../data/pageDates'
 import BarChart from './BarChart'
 import { CHARTS } from '../content/charts'
+import { SCENARIOS } from '../content/scenarios'
 
 // Questions that add something the body does not already say. The rest of each
 // article's old FAQ block restated its own tables, which read as filler.
@@ -146,6 +147,21 @@ export default function ArticlePage() {
           </section>
         ))}
       </div>
+
+      {SCENARIOS[guide.slug] && (
+        <section className="mt-10">
+          <h2 className="text-2xl font-bold text-gray-900 leading-snug mb-1">{SCENARIOS[guide.slug].h2}</h2>
+          <p className="text-sm text-gray-500 mb-4">Illustrative examples, not real people. The figures follow the 2026/27 rules set out above.</p>
+          <div className="space-y-4">
+            {SCENARIOS[guide.slug].cases.map(c => (
+              <div key={c.title} className="border-l-4 border-indigo-200 pl-4">
+                <h3 className="text-lg font-bold text-gray-900 mb-1">{c.title}</h3>
+                <p className="font-serif text-lg leading-relaxed text-gray-800">{c.body}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       <p className="mt-8 font-serif text-lg text-gray-800">
         To run this with your own numbers, use the{' '}

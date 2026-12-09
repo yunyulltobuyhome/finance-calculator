@@ -1,0 +1,66 @@
+// Illustrative worked cases added to articles. They are hypothetical and are
+// labelled as such on the page: no names, no claim that any of this happened
+// to a real reader. Every figure is worked out with the engines in src/lib
+// (or the plain arithmetic shown) at 2026/27 rates.
+export const SCENARIOS = {
+  'how-much-can-i-earn-before-40-percent-tax-uk': {
+    h2: 'Three situations where the line matters',
+    cases: [
+      { title: 'A £4,000 pay rise from £48,000', body: 'The rise takes pay to £52,000. The first £2,270 of it stays below £50,270 and keeps 72p in the pound; the remaining £1,730 keeps 58p. Take-home pay goes up by about £2,637 a year, not the £2,880 the same rise would leave someone further down the band.' },
+      { title: 'Earning £56,000 and wanting to stay under', body: 'Salary sacrifice of £5,730 brings taxed pay back to exactly £50,270. Take-home pay falls by about £3,323, while £5,730 goes into the pension. Every pound of that sacrifice came out of the 40% band.' },
+      { title: 'One parent on £62,000 with two children', body: 'Child Benefit for two children is about £2,337 a year. At £62,000 of adjusted net income the charge is 10% of it, about £234. A pension contribution that brings adjusted net income down to £60,000 removes the charge as well as saving 40% tax on the amount contributed.' },
+    ],
+  },
+  'do-i-pay-national-insurance-on-my-pension': {
+    h2: 'Two examples',
+    cases: [
+      { title: 'Stopping work at 58 and drawing a pension', body: 'With no earnings and £15,000 a year taken as taxable pension income, there is no National Insurance at all. Income tax is 20% of the £2,430 above the personal allowance: £486 a year.' },
+      { title: 'Working part-time at 62 while drawing a pension', body: 'The wages are assessed for NI exactly as before, job by job. The pension income sits outside NI entirely, even though the person is still five years from State Pension age. Income tax looks at both incomes added together.' },
+    ],
+  },
+  'is-marriage-allowance-worth-it-uk': {
+    h2: 'How it works out for three couples',
+    cases: [
+      { title: 'One partner at home, the other on £32,000', body: 'The full £1,260 transfers and the couple saves £252 this year. If they qualified every year since April 2022 and claim the backdated years too, the first claim is worth up to £1,260 in total.' },
+      { title: 'One partner working part-time on £11,800', body: 'After giving away £1,260 of allowance the lower earner pays 20% on £490 of their own income, so the couple\'s saving shrinks to about £154.' },
+      { title: 'One partner with no income, the other on £52,000', body: 'Not eligible. The higher earner has to be a basic rate taxpayer, and £52,000 is above £50,270. Having one partner on nothing does not change that.' },
+    ],
+  },
+  'why-is-my-tax-code-br-0t-or-lower-than-1257l': {
+    h2: 'Three situations that change a code',
+    cases: [
+      { title: 'Starting a new £30,000 job without a P45', body: 'Payroll may use 0T until HMRC has your details, taking £500 of tax a month instead of £290.50, about £209.50 too much. Once the code is corrected the overpayment normally comes back through the following payslips.' },
+      { title: 'Getting a company car worth £3,000 a year as a benefit', body: 'HMRC takes £3,000 off the allowance, giving 957L. On a basic rate salary that is £600 more tax a year, about £50 a month, collected through pay rather than a bill.' },
+      { title: 'Owing £150 from last year', body: 'To collect £150 at 20%, HMRC removes £750 of allowance for one year: 1257L becomes 1182L, then returns to normal the April after.' },
+    ],
+  },
+  'how-much-tax-on-a-second-job-uk': {
+    h2: 'Two more cases',
+    cases: [
+      { title: 'Two part-time jobs paying £9,000 and £8,000', body: 'Total pay is £17,000, so £4,430 is above the allowance and the tax for the year is £886 once the allowance is split correctly. Neither job reaches the NI threshold on its own, so there is no employee NI. One job paying £17,000 would have cost about £354 in NI.' },
+      { title: 'A £48,000 salary plus a £6,000 weekend job', body: 'Together that is £54,000, and £3,730 of it falls in the 40% band. The true tax on the weekend job is £1,946, but a BR code takes £1,200, leaving about £746 to be collected later unless HMRC adjusts a code during the year.' },
+    ],
+  },
+  'student-loan-repayments-explained': {
+    h2: 'What it looks like for three graduates',
+    cases: [
+      { title: 'Starting on £28,000 on Plan 2', body: 'Nothing is repaid while pay stays below £29,385. Interest still builds at 4.1%, which is why the balance on the statement keeps rising in the first years.' },
+      { title: 'Earning £45,000 on Plan 2', body: 'Repayments are 9% of £15,615, about £117 a month. On the projection in the table above, this graduate is still paying when the loan is written off.' },
+      { title: 'Earning £75,000 and thinking about overpaying', body: 'On the same projection the loan is cleared in about 15 years anyway, so an overpayment saves interest at up to 6%. That is the group for whom overpaying can make sense.' },
+    ],
+  },
+  'do-i-pay-tax-on-a-bonus-uk': {
+    h2: 'Two bonuses, worked through',
+    cases: [
+      { title: 'A £3,000 bonus on a £49,000 salary', body: 'The first £1,270 stays below £50,270 and the rest falls into the 40% band. Of the £3,000, about £1,917 reaches the bank account.' },
+      { title: 'A £5,000 bonus on a £98,000 salary', body: 'The first £2,000 is taxed at 40% plus 2% NI; the last £3,000 lands between £100,000 and £125,140, where the real rate is 62%. About £2,300 is kept. Putting that top £3,000 into a pension by bonus sacrifice costs only £1,140 of take-home pay.' },
+    ],
+  },
+  'stamp-duty-on-every-house-price-uk-2026': {
+    h2: 'Two buyers near the edges',
+    cases: [
+      { title: 'A first-time buyer choosing between £495,000 and £505,000', body: 'At £495,000 the bill is £9,750. At £505,000 first-time buyer relief disappears and the bill is £15,250. The more expensive home costs £10,000 more and £5,500 more in tax.' },
+      { title: 'Buying a £400,000 home before the old one sells', body: 'Owning two homes on completion day means the additional property rate: £30,000 instead of £10,000. If the old home is sold within three years, the £20,000 difference can be reclaimed from HMRC.' },
+    ],
+  },
+}
