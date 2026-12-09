@@ -34,7 +34,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | # | Question cluster (autocomplete evidence) | Angle |
 |---|---|---|
 | done | why is my tax code BR / 0T / so low / 1263L / wrong | One page per common code is thin; one page covering what each code does to a £30k payslip, and how to fix it |
-| 2 | how much tax on a second job / second job calculator | BR code on job two, what it costs, when to move the allowance |
+| done | how much tax on a second job / second job calculator | BR code on job two, what it costs, when to move the allowance |
 | 3 | do I pay tax on savings interest / ISA interest | Personal Savings Allowance by band, starting rate for savings, interest at today's rates that uses it up |
 | 4 | do I pay tax on side hustle / Vinted / eBay / tips | £1,000 trading allowance, platform reporting to HMRC, worked examples |
 | 5 | how is rental income taxed UK / NI on rental income | Property allowance, mortgage interest 20% credit, worked example by band |

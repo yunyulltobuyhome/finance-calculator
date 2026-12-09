@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-tax-on-a-second-job-uk': {
+    after: 1, format: gbp, title: 'Income tax due on £10,000 from a second job, by main salary',
+    bars: [
+      { label: 'Main job £30,000', value: 2000 }, { label: 'Main job £45,000', value: 2946, highlight: true },
+      { label: 'Main job £55,000', value: 4000 },
+    ],
+  },
   'uk-marginal-tax-rate-by-income-2026': {
     after: 0, format: pct, title: 'Tax and NI on the next £1,000 you earn, 2026/27 (no student loan)',
     bars: [

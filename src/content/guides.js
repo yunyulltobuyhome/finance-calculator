@@ -10,6 +10,66 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-tax-on-a-second-job-uk',
+    title: 'How Much Tax Will I Pay on a Second Job? BR, D0 and the NI Saving (2026/27) | JoinCalc',
+    h1: 'How Much Tax Will I Pay on a Second Job?',
+    description: 'A second job is usually taxed at 20% from the first pound under code BR, or 40% under D0. But NI is worked out per job, so £10,000 on the side can cost £800 less NI than the same pay in one job.',
+    keywords: 'how much tax on second job uk, second job tax code br, do i pay national insurance on second job, second job tax calculator, two jobs personal allowance',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check your main job' },
+    intro: 'You pay the same income tax on a second job as on any other pay, but it usually feels higher because your £12,570 personal allowance is already used by your main job. HMRC\'s guidance says the second job then normally gets code BR, taxed at 20% from the first pound, or D0 at 40% if your total income puts you in the higher rate band. National Insurance works the other way round: each job is assessed on its own, so a second job often carries little or no NI at all.',
+    sections: [
+      {
+        h2: 'Why the second job has no tax-free pay',
+        body: [
+          'GOV.UK is explicit that you only get one personal allowance a year, however many jobs you have, and that it is usually allocated to the job that pays the most. Everything from the other job is then taxable. If your main job pays less than £12,570, the unused part can be moved to the second job; GOV.UK\'s own example has jobs paying £8,000 and £7,000, where £4,570 of allowance moves across and the second job pays £486 a year.',
+          'When you start a second job you will not have a P45 from your first one. GOV.UK says you fill in a starter checklist instead, and ticking that you already have another job is what lets payroll use the right code from your first payday.',
+        ],
+      },
+      {
+        h2: 'What a second job actually costs',
+        body: ['Income tax and employee National Insurance on the second job for a year, 2026/27, England, Wales and Northern Ireland. "NI if it were one job" is the extra NI the same pay would cost if your main employer paid it instead.'],
+        table: {
+          headers: ['Main job', 'Second job', 'Code on second job', 'Tax on second job', 'NI on second job', 'NI if it were one job'],
+          rows: [
+            ['£30,000', '£5,000', 'BR', '£1,000', '£0', '£400'],
+            ['£30,000', '£10,000', 'BR', '£2,000', '£0', '£800'],
+            ['£30,000', '£15,000', 'BR', '£3,000', '£194', '£1,200'],
+            ['£45,000', '£10,000', 'BR', '£2,000 through payroll, £2,946 due', '£0', '£516'],
+            ['£55,000', '£10,000', 'D0', '£4,000', '£0', '£200'],
+          ],
+          note: 'NI on a job is 8% of its pay between £12,570 and £50,270 a year, worked out for that job alone. A second job paying under £12,570 a year, about £242 a week, has no employee NI.',
+        },
+      },
+      {
+        h2: 'The £45,000 row: when BR is not enough',
+        body: [
+          'A £45,000 salary leaves £5,270 of the basic rate band. A £10,000 second job fills that and runs £4,730 into the 40% band, so the true extra tax is £2,946. A BR code only takes 20% of all of it, £2,000, leaving about £946 unpaid.',
+          'GOV.UK says HMRC checks the total tax across all your jobs after the tax year ends. Underpaid tax like this is normally collected by lowering your tax-free amount the following year, or HMRC may change a code to D0 or adjust your main job\'s code during the year. If your combined pay is close to £50,270, setting aside the difference avoids a surprise.',
+        ],
+      },
+      {
+        h2: 'The NI advantage, and its limits',
+        body: [
+          'Because each job has its own NI threshold, splitting the same total pay across two employers can mean less NI. £30,000 plus £10,000 costs £800 less NI than £40,000 from one employer. It is a side effect of the rules, not a reason to take a job, and it applies to employment only: self-employed side income is assessed separately for Class 4 NI on its own profits.',
+          'GOV.UK says pay between £129 and £242 a week from one job is treated as if NI had been paid, so it still counts towards your State Pension. Below £129 a week it does not, and the test is applied job by job.',
+        ],
+      },
+      {
+        h2: 'If you think the code is wrong',
+        list: [
+          'Check each job\'s code in your personal tax account or the HMRC app.',
+          'If your main job pays less than £12,570 and your hours vary, GOV.UK suggests contacting HMRC to see if your allowance can be split between jobs.',
+          'When you leave one of the jobs, tell HMRC through the same account so the remaining job gets your allowance back.',
+        ],
+      },
+    ],
+    related: ['why-is-my-tax-code-br-0t-or-lower-than-1257l', 'how-is-national-insurance-calculated-uk'],
+  },
+
+  {
     slug: 'why-is-my-tax-code-br-0t-or-lower-than-1257l',
     title: 'Why Is My Tax Code BR, 0T, K or Not 1257L? What Each Costs a Month | JoinCalc',
     h1: 'Why Is My Tax Code BR, 0T, K, or Not 1257L?',
