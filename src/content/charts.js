@@ -1,0 +1,79 @@
+// Charts shown in articles. Every value here also appears in the article's own
+// table or text, worked out with the engines in src/lib; `after` is the index
+// of the section the chart sits in, above that section's table.
+const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
+const pct = v => v + '%'
+
+export const CHARTS = {
+  'uk-marginal-tax-rate-by-income-2026': {
+    after: 0, format: pct, title: 'Tax and NI on the next £1,000 you earn, 2026/27 (no student loan)',
+    bars: [
+      { label: 'Up to £12,570', value: 0 },
+      { label: '£12,570-£50,270', value: 28 },
+      { label: '£50,270-£100,000', value: 42 },
+      { label: '£100,000-£125,140', value: 62, highlight: true },
+      { label: 'Over £125,140', value: 47 },
+    ],
+  },
+  'take-home-pay-on-30k-40k-50k-60k-uk-2026': {
+    after: 0, format: v => v.toFixed(1) + '%', title: 'Share of salary you keep after income tax and NI, 2026/27',
+    bars: [
+      { label: '£25,000', value: 86.1 }, { label: '£30,000', value: 83.7 }, { label: '£40,000', value: 80.8 },
+      { label: '£50,000', value: 79.0 }, { label: '£60,000', value: 75.6 }, { label: '£80,000', value: 71.2 },
+      { label: '£100,000', value: 68.6 },
+    ],
+  },
+  'student-loan-repayments-explained': {
+    after: 2, format: gbp, title: 'Total repaid on a £50,000 Plan 2 loan, by starting salary',
+    note: 'Projection: 3% pay rises, thresholds up 2% a year, 2026/27 interest rules held constant.',
+    bars: [
+      { label: '£25,000', value: 4000 }, { label: '£30,000', value: 21000 }, { label: '£35,000', value: 43000 },
+      { label: '£40,000', value: 64000 }, { label: '£50,000', value: 107000, highlight: true },
+      { label: '£60,000', value: 104000 }, { label: '£75,000', value: 79000 },
+    ],
+  },
+  'how-compound-interest-works': {
+    after: 1, format: gbp, title: '£200 a month at 6%: what the pot is worth',
+    bars: [
+      { label: 'After 10 years', value: 32776 }, { label: 'After 20 years', value: 92408 },
+      { label: 'After 30 years', value: 200903 }, { label: 'After 40 years', value: 398298, highlight: true },
+    ],
+  },
+  'stamp-duty-on-every-house-price-uk-2026': {
+    after: 0, format: gbp, title: 'Stamp duty for a home mover, England and Northern Ireland',
+    bars: [
+      { label: '£200,000', value: 1500 }, { label: '£250,000', value: 2500 }, { label: '£300,000', value: 5000 },
+      { label: '£350,000', value: 7500 }, { label: '£400,000', value: 10000 }, { label: '£500,000', value: 15000 },
+      { label: '£750,000', value: 27500 }, { label: '£1,000,000', value: 43750 },
+    ],
+  },
+  'how-much-capital-gains-tax-uk': {
+    after: 1, format: gbp, title: 'CGT on a £20,000 gain in 2026/27, by income',
+    bars: [
+      { label: '£25,000 income', value: 3060 }, { label: '£40,000 income', value: 3464 },
+      { label: '£50,000 income', value: 4064 }, { label: '£60,000 income', value: 4080 },
+    ],
+  },
+  'what-does-1000-in-your-pension-really-cost-uk': {
+    after: 1, format: gbp, title: 'Take-home pay given up for £1,000 into a pension (salary sacrifice)',
+    bars: [
+      { label: '£25,000-£50,000', value: 720 }, { label: '£60,000-£100,000', value: 580 },
+      { label: '£105,000-£120,000', value: 380, highlight: true },
+    ],
+  },
+  'is-marriage-allowance-worth-it-uk': {
+    after: 1, format: gbp, title: 'Couple\'s yearly saving, by the lower earner\'s income',
+    bars: [
+      { label: 'Up to £11,310', value: 252, highlight: true }, { label: '£11,500', value: 214 },
+      { label: '£11,800', value: 154 }, { label: '£12,000', value: 114 }, { label: '£12,300', value: 54 },
+      { label: '£12,570+', value: 0 },
+    ],
+  },
+  'why-is-my-tax-code-br-0t-or-lower-than-1257l': {
+    after: 0, format: v => '£' + v.toFixed(2), title: 'Income tax a month on a £30,000 job, by tax code',
+    bars: [
+      { label: '1383M', value: 269.5 }, { label: '1257L', value: 290.5, highlight: true }, { label: '1100L', value: 316.67 },
+      { label: 'BR or 0T', value: 500 }, { label: 'K475', value: 579.17 }, { label: 'D0', value: 1000 },
+    ],
+  },
+}

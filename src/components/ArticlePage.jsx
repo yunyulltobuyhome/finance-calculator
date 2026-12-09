@@ -3,6 +3,8 @@ import { Helmet } from 'react-helmet-async'
 import { getGuide } from '../content/guides'
 import { PUBLISHED, fmtDate } from '../content/guideMeta'
 import { PAGE_DATES } from '../data/pageDates'
+import BarChart from './BarChart'
+import { CHARTS } from '../content/charts'
 
 // Questions that add something the body does not already say. The rest of each
 // article's old FAQ block restated its own tables, which read as filler.
@@ -117,6 +119,7 @@ export default function ArticlePage() {
                 {s.list.map((item, j) => <li key={j}>{item}</li>)}
               </ul>
             )}
+            {CHARTS[guide.slug] && CHARTS[guide.slug].after === i && <BarChart chart={CHARTS[guide.slug]} />}
             {s.table && (
               <div className="overflow-x-auto mt-2">
                 <table className="w-full text-sm border-collapse">
@@ -165,7 +168,12 @@ export default function ArticlePage() {
         </div>
       )}
 
-      <p className="mt-8 text-xs text-gray-500 leading-relaxed border-t border-gray-200 pt-4">
+      <p className="mt-8 text-sm text-gray-700">
+        Spotted a figure that looks wrong, or a question this does not answer?{' '}
+        <Link to="/contact" className="text-indigo-700 underline underline-offset-2">Tell me</Link>; corrections are
+        made and dated on the page.
+      </p>
+      <p className="mt-4 text-xs text-gray-500 leading-relaxed border-t border-gray-200 pt-4">
         General information, not advice. Rates and thresholds change; check GOV.UK for the current figures before
         you act on anything here, and see an accountant or adviser for your own circumstances.
       </p>
