@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-is-rental-income-taxed-uk': {
+    after: 1, format: gbp, title: 'Tax on a £12,000 buy-to-let profit with £6,000 of mortgage interest, by salary',
+    bars: [
+      { label: '£30,000 salary', value: 1200 }, { label: '£45,000 salary', value: 2546 },
+      { label: '£60,000 salary', value: 3600 }, { label: '£130,000 salary', value: 4200, highlight: true },
+    ],
+  },
   'do-i-pay-tax-on-side-hustle-income-uk': {
     after: 2, format: gbp, title: 'Income tax on side income for a £30,000 employee, cheaper method',
     bars: [

@@ -10,6 +10,65 @@
 
 export const GUIDES = [
   {
+    slug: 'how-is-rental-income-taxed-uk',
+    title: 'How Is Rental Income Taxed in the UK? Buy-to-Let Tax by Salary (2026/27) | JoinCalc',
+    h1: 'How Is Rental Income Taxed in the UK?',
+    description: 'Rental profit is added to your other income and taxed at 20%, 40% or 45%. Mortgage interest only earns a 20% tax credit, so a £12,000 buy-to-let profit costs £1,200 to £4,200 depending on salary.',
+    keywords: 'how is rental income taxed uk, buy to let tax calculator, mortgage interest tax relief landlords, do i pay national insurance on rental income, property allowance 1000',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 7,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check the tax band your salary puts you in' },
+    intro: 'Rental profit is added to your salary and any other income, and taxed at your normal income tax rates. The first £1,000 of rental income is tax-free under the property allowance, and a lodger in your own home can bring in up to £7,500 tax-free under the Rent a Room Scheme. For a buy-to-let with a mortgage, the rule that matters most is that mortgage interest is not deducted from the rent: it earns a tax credit at 20%, whatever rate you pay.',
+    sections: [
+      {
+        h2: 'From rent to taxable profit',
+        list: [
+          'Start with all the rent you received in the tax year, from every UK property you let, treated as one business.',
+          'Take off allowable running costs, such as letting agent fees, insurance, repairs that restore the property, and costs between lets. Improvements, such as an extension or putting a run-down property into a fit state to let, are capital costs and are not deducted.',
+          'Do not take off mortgage interest. Since April 2020 it is handled separately as a 20% tax reduction.',
+        ],
+        body: ['GOV.UK\'s rule for the reduction is 20% of the lowest of three figures: your finance costs, your property profit, or your income above the personal allowance. Any unused part carries forward to the next year, but it cannot create a refund.'],
+      },
+      {
+        h2: 'What one buy-to-let costs at different salaries',
+        body: ['A flat let at £1,200 a month, £14,400 a year, with £2,400 of running costs and £6,000 of mortgage interest. Property profit is £12,000; the interest earns a £1,200 tax credit. Figures for 2026/27, England, Wales and Northern Ireland.'],
+        table: {
+          headers: ['Salary', 'Tax on the £12,000 profit', 'Less 20% interest credit', 'Tax to pay', 'If interest were simply deducted'],
+          rows: [
+            ['£30,000', '£2,400', '£1,200', '£1,200', '£1,200'],
+            ['£45,000', '£3,746', '£1,200', '£2,546', '£1,346'],
+            ['£60,000', '£4,800', '£1,200', '£3,600', '£2,400'],
+            ['£130,000', '£5,400', '£1,200', '£4,200', '£2,700'],
+          ],
+          note: 'The last column is how the bill would look under the pre-2017 rules, when interest came straight off the rent. The restriction was phased in from 2017 and fully applies from 2020/21.',
+        },
+      },
+      {
+        h2: 'Why basic rate landlords barely notice, and higher rate landlords do',
+        body: [
+          'For a basic rate taxpayer a 20% credit is worth the same as deducting the interest, so the two right-hand columns match. A higher rate taxpayer gets 20% back on interest that would otherwise have saved 40%, which costs £1,200 a year here.',
+          'The £45,000 row shows a second effect. Because the interest is no longer deducted, the full £12,000 profit is added to salary, pushing £6,730 of it into the 40% band. A landlord who thinks of themselves as basic rate can end up paying higher rate tax because of the rent.',
+        ],
+      },
+      {
+        h2: 'When you need to tell HMRC',
+        list: [
+          'Rental income of £1,000 or less in a year is covered by the property allowance and does not need reporting.',
+          'Between £1,000 and £2,500, GOV.UK says to contact HMRC.',
+          'You must file a Self Assessment return if rental income is more than £2,500 after allowable expenses or £10,000 before them.',
+          'If you do not usually file a return, register by 5 October after the end of the tax year in which you had the income.',
+        ],
+      },
+      {
+        h2: 'National Insurance on rent',
+        body: ['Renting out property is not normally treated as self-employment, so there is usually no Class 4 National Insurance on rental profit. GOV.UK says landlords who count as gainfully employed, for example where letting is their main job or they let several properties, can choose to pay voluntary Class 2 contributions to protect their State Pension; others may be able to pay voluntary Class 3.'],
+      },
+    ],
+    related: ['how-much-capital-gains-tax-uk', 'how-much-can-i-earn-before-40-percent-tax-uk'],
+  },
+
+  {
     slug: 'do-i-pay-tax-on-side-hustle-income-uk',
     title: 'Do I Pay Tax on a Side Hustle, Vinted or eBay Sales? The £1,000 Rule (2026/27) | JoinCalc',
     h1: 'Do I Pay Tax on Side Hustle Income, Vinted or eBay Sales?',

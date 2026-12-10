@@ -37,7 +37,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | how much tax on a second job / second job calculator | BR code on job two, what it costs, when to move the allowance |
 | done | do I pay tax on savings interest / ISA interest | Personal Savings Allowance by band, starting rate for savings, interest at today's rates that uses it up |
 | done | do I pay tax on side hustle / Vinted / eBay / tips | £1,000 trading allowance, platform reporting to HMRC, worked examples |
-| 5 | how is rental income taxed UK / NI on rental income | Property allowance, mortgage interest 20% credit, worked example by band |
+| done | how is rental income taxed UK / NI on rental income | Property allowance, mortgage interest 20% credit, worked example by band |
 | 6 | do I pay tax on redundancy / NI on redundancy pay | Already partly covered; add NI on redundancy and PILON specifically |
 | 7 | is statutory sick pay / maternity pay / holiday pay taxed | One page: which statutory payments are taxable and NIC-able |
 | 8 | when do I pay self assessment / payments on account | Dates and the January double payment, worked example |

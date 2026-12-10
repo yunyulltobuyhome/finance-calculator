@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-is-rental-income-taxed-uk': {
+    h2: 'Three ways people end up with rental income',
+    cases: [
+      { title: 'A lodger paying £600 a month', body: 'That is £7,200 a year for a room in your own home, under the £7,500 Rent a Room limit, so it is tax-free. If two of you share the income, the limit is £3,750 each.' },
+      { title: 'Letting out a driveway for £75 a month', body: '£900 a year is within the £1,000 property allowance, so there is nothing to report and no tax to pay, as long as it is your only property income.' },
+      { title: 'Keeping an old flat after moving in with a partner', body: 'Rent of £10,800, running costs of £1,800 and £4,800 of mortgage interest, on top of a £55,000 salary. The £9,000 profit is taxed at 40%, £3,600, less a £960 interest credit: £2,640 a year. Under the old rules it would have been £1,680.' },
+    ],
+  },
   'do-i-pay-tax-on-side-hustle-income-uk': {
     h2: 'Three people selling online',
     cases: [
