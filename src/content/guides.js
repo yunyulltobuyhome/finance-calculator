@@ -10,6 +10,62 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-tax-on-side-hustle-income-uk',
+    title: 'Do I Pay Tax on a Side Hustle, Vinted or eBay Sales? The £1,000 Rule (2026/27) | JoinCalc',
+    h1: 'Do I Pay Tax on Side Hustle Income, Vinted or eBay Sales?',
+    description: 'Selling your own used things is usually tax-free. Selling for profit or doing paid work is trading: the first £1,000 a year is tax-free, above that you register for Self Assessment. Worked figures.',
+    keywords: 'do i pay tax on side hustle uk, do i pay tax on vinted sales, ebay selling tax uk, trading allowance 1000, do i need to tell hmrc about side income',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/self-employed', label: 'Self-Employed Tax Calculator', cta: 'Work out tax on your side income' },
+    intro: 'It depends on what you are selling. GOV.UK says that if you are selling personal possessions, such as clothes or furniture you no longer want, you probably do not have to pay income tax, however many items you sell. If you buy things to resell, make things to sell, or are paid for a service, that is trading: the first £1,000 of it each tax year is covered by the trading allowance, and above that you need to tell HMRC through Self Assessment.',
+    sections: [
+      {
+        h2: 'Clearing out or trading?',
+        list: [
+          'Selling your own used possessions online or at a car boot sale usually means no income tax. A single item, or a set, sold for more than £6,000 may bring Capital Gains Tax.',
+          'Selling goods you bought to sell at a profit, or made to sell, including hobby crafts, counts as trading.',
+          'Being paid for services such as dog walking, tutoring, cleaning, delivery driving or hiring out equipment is trading.',
+          'Income from online content such as videos or podcasts is trading too, and is added to any other trading income.',
+        ],
+        body: ['GOV.UK adds that online platforms may have to collect your details and report your sales to HMRC, so trading income on them is visible whether or not you declare it.'],
+      },
+      {
+        h2: 'The £1,000 trading allowance',
+        body: [
+          'If your total gross trading income for the tax year is £1,000 or less, GOV.UK says you usually do not need to tell HMRC. Gross means what customers paid you, before any costs.',
+          'Above £1,000 you register for Self Assessment and choose one of two methods: deduct the £1,000 allowance from your income, or deduct your actual expenses. You cannot do both. The allowance is better when your costs are under £1,000; real expenses are better when they are over it.',
+        ],
+      },
+      {
+        h2: 'What a side income costs on a £30,000 salary',
+        body: ['Income tax at 20% for a basic rate employee, plus Class 4 National Insurance. Class 4 is charged at 6% on self-employed profits above £12,570, worked out on the side income alone, so most side hustles pay none.'],
+        table: {
+          headers: ['Gross side income', 'Costs', 'Tax using the £1,000 allowance', 'Tax using real expenses', 'Better choice'],
+          rows: [
+            ['£800', '£200', '£0, nothing to report', 'Not needed', 'Allowance'],
+            ['£2,500', '£300', '£300', '£440', 'Allowance'],
+            ['£6,000', '£2,500', '£1,000', '£700', 'Expenses'],
+            ['£15,000', '£1,500', '£2,800 + £86 NI', '£2,700 + £56 NI', 'Expenses'],
+          ],
+          note: 'A higher rate taxpayer pays 40% instead: £2,000 of taxable side profit on top of a £55,000 salary costs £800.',
+        },
+      },
+      {
+        h2: 'Records, payment and your State Pension',
+        list: [
+          'GOV.UK says you must keep records of trading income even when it is under £1,000.',
+          'Keep receipts for costs if you might claim real expenses.',
+          'Most people pay the tax and any Class 4 NI through Self Assessment after the tax year ends.',
+          'Profits of £7,105 or more protect your State Pension record without any Class 2 payment; below that you can choose to pay voluntary Class 2 at £3.65 a week.',
+        ],
+      },
+    ],
+    related: ['how-much-tax-on-a-second-job-uk', 'why-is-my-tax-code-br-0t-or-lower-than-1257l'],
+  },
+
+  {
     slug: 'do-i-pay-tax-on-savings-interest-uk',
     title: 'Do I Pay Tax on Savings Interest? How Much You Can Save Tax-Free (2026/27) | JoinCalc',
     h1: 'Do I Pay Tax on Savings Interest?',

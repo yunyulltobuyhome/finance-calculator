@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-tax-on-side-hustle-income-uk': {
+    h2: 'Three people selling online',
+    cases: [
+      { title: 'Clearing out a wardrobe for £1,400', body: 'Selling your own used clothes is selling personal possessions, and none of them is worth anywhere near £6,000. GOV.UK says it is unlikely you need to tell HMRC or pay any tax, however many items you sell.' },
+      { title: 'Buying from charity shops to resell', body: 'Sales of £1,400 from stock that cost £600 is trading, and it is over £1,000, so it goes on a tax return. With the trading allowance the taxable profit is £400 and the tax £80 for a basic rate taxpayer; claiming the £600 of costs instead would leave £800 taxable and £160 to pay.' },
+      { title: 'Weekend dog walking alongside a £45,000 job', body: 'Takings of £9,000 with small costs, so the allowance leaves £8,000 taxable. The first £5,270 fills the rest of the basic rate band and the remaining £2,730 is taxed at 40%: £2,146 in total. The profit is under £12,570, so there is no Class 4 NI.' },
+    ],
+  },
   'do-i-pay-tax-on-savings-interest-uk': {
     h2: 'Three savers, worked through',
     cases: [

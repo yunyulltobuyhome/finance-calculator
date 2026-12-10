@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-pay-tax-on-side-hustle-income-uk': {
+    after: 2, format: gbp, title: 'Income tax on side income for a £30,000 employee, cheaper method',
+    bars: [
+      { label: '£800 takings', value: 0 }, { label: '£2,500 takings', value: 300 },
+      { label: '£6,000 takings', value: 700 }, { label: '£15,000 takings', value: 2700, highlight: true },
+    ],
+  },
   'do-i-pay-tax-on-savings-interest-uk': {
     after: 2, format: gbp, title: 'Tax on £1,800 of savings interest, by other income',
     bars: [
