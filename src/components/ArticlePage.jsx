@@ -1,7 +1,7 @@
 import { useParams, Link, Navigate } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { getGuide } from '../content/guides'
-import { PUBLISHED, fmtDate } from '../content/guideMeta'
+import { PUBLISHED, fmtDate, topicOf } from '../content/guideMeta'
 import { PAGE_DATES } from '../data/pageDates'
 import BarChart from './BarChart'
 import { CHARTS } from '../content/charts'
@@ -55,6 +55,7 @@ export default function ArticlePage() {
     },
     mainEntityOfPage: canonical,
     datePublished: PUBLISHED[guide.slug],
+    articleSection: topicOf(guide.slug)?.name,
     dateModified: PAGE_DATES[`/guides/${guide.slug}/`] || PUBLISHED[guide.slug],
   }
   const schemaBreadcrumb = {
@@ -62,7 +63,9 @@ export default function ArticlePage() {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://joincalc.com' },
-      { '@type': 'ListItem', position: 2, name: 'Articles', item: 'https://joincalc.com/guides' },
+      topicOf(guide.slug)
+        ? { '@type': 'ListItem', position: 2, name: topicOf(guide.slug).name, item: `https://joincalc.com/topics/${topicOf(guide.slug).slug}/` }
+        : { '@type': 'ListItem', position: 2, name: 'Articles', item: 'https://joincalc.com/guides/' },
       { '@type': 'ListItem', position: 3, name: guide.h1, item: canonical },
     ],
   }
@@ -86,7 +89,9 @@ export default function ArticlePage() {
       <nav className="text-xs text-gray-400 mb-4">
         <Link to="/" className="hover:text-indigo-500">Home</Link>
         <span className="mx-2">›</span>
-        <Link to="/guides" className="hover:text-indigo-500">Articles</Link>
+        {topicOf(guide.slug)
+          ? <Link to={`/topics/${topicOf(guide.slug).slug}`} className="hover:text-indigo-500">{topicOf(guide.slug).name}</Link>
+          : <Link to="/guides" className="hover:text-indigo-500">Articles</Link>}
         <span className="mx-2">›</span>
         <span className="text-gray-600">{guide.h1}</span>
       </nav>

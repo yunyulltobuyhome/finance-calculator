@@ -29,6 +29,9 @@ import Methodology from './components/Methodology'
 import TaxCliffs from './components/TaxCliffs'
 import Home from './components/Home'
 import Calculators from './components/Calculators'
+import TopicPage from './components/TopicPage'
+import Corrections from './components/Corrections'
+import { TOPICS, topicOf } from './content/guideMeta'
 import VATCalc from './components/VATCalc'
 import PayRiseCalc from './components/PayRiseCalc'
 import CreditCardPayoffCalc from './components/CreditCardPayoffCalc'
@@ -325,7 +328,7 @@ const NAV = [
 ]
 
 const allTabs = NAV.flatMap(g => g.items)
-const STATIC_PAGES = ['/privacy', '/terms', '/about', '/contact', '/methodology', '/tax-cliffs', '/calculators', '/uk-tax-rates-2026', '/us-tax-rates-2026']
+const STATIC_PAGES = ['/privacy', '/terms', '/about', '/contact', '/methodology', '/tax-cliffs', '/calculators', '/corrections', '/uk-tax-rates-2026', '/us-tax-rates-2026']
 
 const CALC_CATEGORY = {}
 NAV.forEach(g => g.items.forEach(it => { CALC_CATEGORY[it.path] = g.category }))
@@ -376,7 +379,9 @@ function SiteFooter() {
     <footer className="no-print border-t border-gray-100 mt-10 pt-6 pb-8 text-center">
       <nav className="flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs text-gray-400">
         <Link to="/" className="hover:text-indigo-500">Articles</Link>
+        {TOPICS.map(t => <Link key={t.slug} to={`/topics/${t.slug}`} className="hover:text-indigo-500">{t.short}</Link>)}
         <Link to="/calculators" className="hover:text-indigo-500">Calculators</Link>
+        <Link to="/corrections" className="hover:text-indigo-500">Corrections</Link>
                 <Link to="/uk-tax-rates-2026" className="hover:text-indigo-500">2026 Tax Tables</Link>
         <Link to="/tax-cliffs" className="hover:text-indigo-500">Tax Cliffs</Link>
         <Link to="/methodology" className="hover:text-indigo-500">How We Calculate</Link>
@@ -410,7 +415,7 @@ export function Layout() {
   const isHome = path === '/'
   // Guide articles own their own <Helmet>, heading and disclaimer, so they
   // render without the calculator card chrome.
-  const isGuide = path === '/guides' || path.startsWith('/guides/')
+  const isGuide = path === '/guides' || path.startsWith('/guides/') || path.startsWith('/topics/')
   // Static pages (about/contact/privacy/terms) set their own <Helmet>, so the
   // layout must not also emit title/description/canonical for them.
   const ownsMeta = isGuide || isStatic
@@ -503,14 +508,13 @@ export function Layout() {
 
       <div>
         <header className="no-print bg-white border-b border-gray-200">
-          <div className="max-w-3xl mx-auto px-4 md:px-8 py-4 flex flex-wrap items-center gap-x-6 gap-y-2">
+          <div className="max-w-3xl mx-auto px-4 md:px-8 pt-4 pb-2 flex flex-wrap items-center gap-x-6 gap-y-2">
             <Link to="/" className="mr-auto"><Logo size="md" theme="light" /></Link>
             <nav className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm">
               {[
-                { to: '/', label: 'Articles', on: isHome || isGuide },
                 { to: '/calculators', label: 'Calculators', on: path === '/calculators' || !!currentTab },
                 { to: '/uk-tax-rates-2026', label: 'Tax tables', on: path.includes('-tax-rates-') },
-                { to: '/about', label: 'About', on: path === '/about' || path === '/methodology' || path === '/contact' },
+                { to: '/about', label: 'About', on: ['/about', '/methodology', '/contact', '/corrections'].includes(path) },
               ].map(l => (
                 <Link key={l.to} to={l.to}
                   className={l.on ? 'text-indigo-700 font-semibold' : 'text-gray-600 hover:text-indigo-600'}>
@@ -519,6 +523,18 @@ export function Layout() {
               ))}
             </nav>
           </div>
+          {/* Topic sections, as on a publication's masthead. */}
+          <nav aria-label="Topics" className="max-w-3xl mx-auto px-4 md:px-8 pb-3 flex gap-x-5 gap-y-1 text-sm font-semibold overflow-x-auto whitespace-nowrap">
+            {TOPICS.map(t => {
+              const activeTopic = path.startsWith('/topics/') ? path.slice(8) : topicOf(path.replace(/^\/guides\//, ''))?.slug
+              return (
+                <Link key={t.slug} to={`/topics/${t.slug}`}
+                  className={activeTopic === t.slug ? 'text-indigo-700 border-b-2 border-indigo-700 pb-0.5' : 'text-gray-800 hover:text-indigo-700 pb-0.5'}>
+                  {t.short}
+                </Link>
+              )
+            })}
+          </nav>
         </header>
 
         {!isHome && !isStatic && currentTab && (
@@ -553,6 +569,8 @@ export function Layout() {
             <Routes>
               <Route path="/"                   element={<Home />} />
               <Route path="/calculators"        element={<Calculators />} />
+              <Route path="/topics/:topic"      element={<TopicPage />} />
+              <Route path="/corrections"        element={<Corrections />} />
               <Route path="/vat"                element={<VATCalc />} />
               <Route path="/pay-rise"           element={<PayRiseCalc />} />
               <Route path="/credit-card-payoff" element={<CreditCardPayoffCalc />} />

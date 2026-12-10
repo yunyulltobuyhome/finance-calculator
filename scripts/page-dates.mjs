@@ -19,6 +19,7 @@ const fixed = {
   '/us-tax-rates-2026/': 'src/components/TaxTablesUS.jsx', '/guides/': 'src/components/GuidesIndex.jsx',
   '/state-tax-comparison/': 'src/components/StateTaxComparison.jsx',
   '/calculators/': 'src/components/Calculators.jsx',
+  '/corrections/': 'src/components/Corrections.jsx',
 }
 const guides = fs.readFileSync('src/content/guides.js', 'utf8')
 // A guide's date is the last commit that touched its own block of lines in
@@ -42,6 +43,7 @@ for (const p of locs) {
   if (fixed[p]) d = git(fixed[p])
   else if (calc[seg]) d = git(calc[seg])
   else if (seg.startsWith('guides/')) d = guideDate(seg.slice(7))
+  else if (seg.startsWith('topics/')) d = git('src/content/guideMeta.js')
   if (!d) { unmapped.push(p); d = git('src/App.jsx') }
   out[p] = d
 }

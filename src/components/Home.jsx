@@ -68,7 +68,7 @@ export default function Home() {
         <div className="grid md:grid-cols-2 gap-x-10 gap-y-8">
           {TOPICS.map(t => (
             <div key={t.name}>
-              <h3 className="text-sm font-semibold text-gray-800 border-b border-gray-200 pb-1.5 mb-2">{t.name}</h3>
+              <h3 className="text-sm font-semibold text-gray-800 border-b border-gray-200 pb-1.5 mb-2"><Link to={`/topics/${t.slug}`} className="hover:text-indigo-700">{t.name} →</Link></h3>
               <ul className="space-y-1.5 text-sm">
                 {t.slugs.map(getGuide).map(g => (
                   <li key={g.slug}>
