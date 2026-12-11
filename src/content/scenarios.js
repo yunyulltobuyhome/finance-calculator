@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-tax-and-ni-on-redundancy-pay-uk': {
+    h2: 'Three leaving packages, worked through',
+    cases: [
+      { title: 'A £45,000 package after earning £30,000 since April', body: 'The first £30,000 is tax-free. The other £15,000 is added to the year\'s £30,000 of pay, taking income to £45,000, still inside the basic rate band, so the tax on it is £3,000 and there is no employee NI on it at all.' },
+      { title: 'Eight weeks of notice paid off on £700 a week', body: 'Statutory redundancy of £10,000 plus £6,000 of severance. The unworked notice is worth £5,600, so £5,600 of the severance is taxed as earnings, £1,120 at 20%, with NI on top. The remaining £10,400 is tax-free because the total is under £30,000.' },
+      { title: 'A senior role with £90,000 of earnings before leaving', body: 'A £50,000 package is £20,000 over the limit, which takes income for the year to £110,000. The first £10,000 of that is taxed at 40% and the next £10,000 also loses £5,000 of personal allowance, so the excess costs £10,000 in tax, half of it. If the employer agreed to pay the £20,000 into a pension instead, that charge would not apply, subject to the annual allowance.' },
+    ],
+  },
   'how-is-rental-income-taxed-uk': {
     h2: 'Three ways people end up with rental income',
     cases: [

@@ -10,6 +10,76 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-tax-and-ni-on-redundancy-pay-uk',
+    title: 'Do I Pay Tax and National Insurance on Redundancy Pay? PILON and the £30,000 Rule (2026/27) | JoinCalc',
+    h1: 'Do I Pay Tax and National Insurance on Redundancy Pay?',
+    description: 'No NI on redundancy pay, and no tax on the first £30,000. Notice pay, holiday pay and wages are taxed as normal. £10,000 over the limit costs £2,000 to £5,000 in tax.',
+    keywords: 'do i pay tax on redundancy pay, national insurance on redundancy pay, is pilon taxable, payment in lieu of notice tax, post employment notice pay, redundancy over 30000 tax',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/redundancy', label: 'Redundancy Pay Calculator', cta: 'Work out your statutory redundancy pay first' },
+    intro: 'You pay no National Insurance on redundancy pay, and no income tax on the first £30,000 of it. The parts of a leaving package that count as earnings are different: unpaid wages, holiday pay, bonuses and pay for notice you did not work are taxed and have NI taken off like any other payslip. Most of the questions people have about a redundancy letter come down to which line falls on which side of that split.',
+    sections: [
+      {
+        h2: 'Which parts of a package are taxed',
+        body: ['GOV.UK sorts a termination payment into three groups. Your employer applies the rules through payroll, so the job on your side is checking that each line has been put in the right group.'],
+        list: [
+          'Unpaid wages, holiday pay, bonuses, payment for agreeing to a restrictive covenant and pay in lieu of notice are taxed and have NI deducted, including notice pay that sits inside a severance sum.',
+          'Statutory redundancy pay, enhanced or extra severance pay and non-cash benefits, such as a company laptop or car you keep, are tax-free up to a combined £30,000, with no employee NI.',
+          'Employer contributions to a registered pension as part of the deal (up to your annual allowance), legal fees your employer pays straight to your solicitor, and payments made because injury, illness or disability stops you doing the job carry neither tax nor NI.',
+        ],
+      },
+      {
+        h2: 'Over £30,000, the tax depends on the rest of your year',
+        body: [
+          'Anything above the combined £30,000 is added to your income for the tax year you leave in and taxed at your normal rates. You still pay no employee NI on it; GOV.UK says your employer pays Class 1A National Insurance on the excess instead.',
+          'So the same excess costs very different amounts depending on what else you earned between 6 April and the day you left. The table takes a package £10,000 over the limit.',
+        ],
+        table: {
+          headers: ['Other income in the tax year', 'Tax on the £10,000 excess', 'Effective rate', 'You keep'],
+          rows: [
+            ['£20,000', '£2,000', '20%', '£8,000'],
+            ['£35,000', '£2,000', '20%', '£8,000'],
+            ['£45,000', '£2,946', '29%', '£7,054'],
+            ['£60,000', '£4,000', '40%', '£6,000'],
+            ['£95,000', '£5,000', '50%', '£5,000'],
+          ],
+          note: '2026/27 rates for England, Wales and Northern Ireland, standard personal allowance. At £95,000 the excess pushes income past £100,000, where the personal allowance starts to be withdrawn.',
+        },
+      },
+      {
+        h2: 'Notice you did not work',
+        body: [
+          'Pay in lieu of notice (PILON) and pay for gardening leave are earnings, so they are taxed and have NI taken off in full, even when the letter calls them part of a severance payment. GOV.UK calls the amount you would have earned over the unworked notice post-employment notice pay (PENP). It is taken out of any severance or enhanced redundancy, never out of statutory redundancy pay, and the amount taxed this way cannot be more than the severance you actually get.',
+          'Following GOV.UK\'s worked examples, take statutory redundancy pay of £10,000, an extra £8,000 of severance and a weekly wage of £700, with the notice paid off rather than worked.',
+        ],
+        table: {
+          headers: ['Weeks of notice not worked', 'Notice pay (PENP)', 'Taxed as earnings', 'Tax-free', 'Tax at 20%'],
+          rows: [
+            ['None (notice worked)', '£0', '£0', '£18,000', '£0'],
+            ['4 weeks', '£2,800', '£2,800', '£15,200', '£560'],
+            ['8 weeks', '£5,600', '£5,600', '£12,400', '£1,120'],
+            ['12 weeks', '£8,400', '£8,000', '£10,000', '£1,600'],
+          ],
+          note: 'At 12 weeks the notice pay is more than the £8,000 severance, so only the £8,000 is taxed. National Insurance is also due on the taxed part. Your employer works out the exact PENP figure from your pay and contract.',
+        },
+      },
+      {
+        h2: 'Why the last payslip can look wrong',
+        body: [
+          'If the taxable part of a package is paid after you have been given your P45, the employer has to use a 0T code. That treats you as having no personal allowance left, so more tax can come off than the year as a whole turns out to need.',
+          'GOV.UK says to contact HMRC if you think you have paid too much tax on a termination payment, or that it was taxed the wrong way. A large leaving payment can also make the year\'s total income higher than usual, so it is worth checking the estimate in your personal tax account.',
+        ],
+      },
+      {
+        h2: 'Putting part of it into a pension',
+        body: ['If your employer agrees to pay part of a severance sum into your workplace pension, it is treated differently. GOV.UK lists employer pension contributions made as part of a termination payment as free of both tax and NI, up to the annual allowance. For someone whose package is well over £30,000, moving the excess into a pension means it goes in without the 40% or more that would otherwise come off.'],
+      },
+    ],
+    related: ['how-much-redundancy-pay-uk', 'is-redundancy-pay-taxed-if-i-get-a-new-job'],
+  },
+  {
     slug: 'how-is-rental-income-taxed-uk',
     title: 'How Is Rental Income Taxed in the UK? Buy-to-Let Tax by Salary (2026/27) | JoinCalc',
     h1: 'How Is Rental Income Taxed in the UK?',

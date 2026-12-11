@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-pay-tax-and-ni-on-redundancy-pay-uk': {
+    after: 1, format: gbp, title: 'Income tax on £10,000 of redundancy pay above £30,000, by other income in the year',
+    bars: [
+      { label: '£20,000', value: 2000 }, { label: '£35,000', value: 2000 },
+      { label: '£45,000', value: 2946 }, { label: '£60,000', value: 4000 },
+      { label: '£95,000', value: 5000, highlight: true },
+    ],
+  },
   'how-is-rental-income-taxed-uk': {
     after: 1, format: gbp, title: 'Tax on a £12,000 buy-to-let profit with £6,000 of mortgage interest, by salary',
     bars: [
