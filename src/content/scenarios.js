@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'is-statutory-sick-pay-and-maternity-pay-taxed-uk': {
+    h2: 'Three situations, worked through',
+    cases: [
+      { title: 'Four weeks off sick on £500 a week', body: 'With no company sick pay scheme, SSP is £123.25 a week, £493 for the four weeks, against £2,000 of normal pay. In those weeks no NI comes off, because £123.25 is under the £242 weekly threshold.' },
+      { title: 'Maternity leave on a £35,000 salary', body: 'The first six weeks pay £605.77 a week with £29.10 of NI each week. From week seven SMP drops to £194.32 with no NI. Over 39 weeks the statutory total is £10,047.18, compared with £26,250 of salary over the same 39 weeks.' },
+      { title: 'A self-employed parent', body: 'There is no employer to pay SMP, so Maternity Allowance applies instead. With enough Class 2 contributions it is £194.32 a week, up to £7,578.48 over 39 weeks, and none of it is taxed.' },
+    ],
+  },
   'do-i-pay-tax-and-ni-on-redundancy-pay-uk': {
     h2: 'Three leaving packages, worked through',
     cases: [

@@ -10,6 +10,81 @@
 
 export const GUIDES = [
   {
+    slug: 'is-statutory-sick-pay-and-maternity-pay-taxed-uk',
+    title: 'Is Statutory Sick Pay, Maternity Pay or Holiday Pay Taxed? (2026/27) | JoinCalc',
+    h1: 'Is Statutory Sick Pay, Maternity Pay or Holiday Pay Taxed?',
+    description: 'Yes. SSP (£123.25 a week), SMP, paternity pay and holiday pay are taxed and NI\'d like wages. Maternity Allowance is tax-free. A week of flat-rate SSP or SMP is under the £242 NI threshold.',
+    keywords: 'is statutory sick pay taxed, is maternity pay taxable, do you pay national insurance on maternity pay, is holiday pay taxed, is maternity allowance taxable, ssp 2026',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Compare it with your normal take-home pay' },
+    intro: 'Statutory Sick Pay, Statutory Maternity Pay, Paternity Pay and holiday pay are all taxable, and your employer takes income tax and National Insurance off them through payroll as it does with wages. Maternity Allowance, paid by the government to people who cannot get SMP, is tax-free. What surprises people is how little actually comes off the statutory payments, because the flat weekly rates sit under the point where NI starts.',
+    sections: [
+      {
+        h2: 'The payments side by side',
+        table: {
+          headers: ['Payment', 'Weekly amount, 2026/27', 'Income tax', 'Employee NI'],
+          rows: [
+            ['Statutory Sick Pay', '£123.25 or 80% of average earnings, if lower, for up to 28 weeks', 'Yes', 'Yes'],
+            ['Statutory Maternity Pay', '90% of average earnings for 6 weeks, then £194.32 or 90% if lower, for 33 weeks', 'Yes', 'Yes'],
+            ['Statutory Paternity Pay', '£194.32 or 90% of average earnings, if lower', 'Yes', 'Yes'],
+            ['Holiday pay', 'A normal week\'s pay for each week of leave', 'Yes', 'Yes'],
+            ['Maternity Allowance', '£194.32 or 90% of average earnings, if lower, for up to 39 weeks', 'No', 'No'],
+          ],
+          note: 'Taxed means the payment counts as income for the year and goes through PAYE. Whether any tax or NI is actually deducted depends on the rest of your pay.',
+        },
+      },
+      {
+        h2: 'Sick pay and the NI threshold',
+        body: [
+          'Employee National Insurance at 8% starts at £242 a week in 2026/27. SSP is capped at £123.25, so in a week when SSP is your only pay, no NI is deducted. The 80% rule only bites for people on low weekly earnings: anyone averaging £154.06 a week or more gets the full £123.25.',
+        ],
+        table: {
+          headers: ['Average weekly earnings', 'SSP a week', 'SSP over 28 weeks', 'NI in an SSP-only week'],
+          rows: [
+            ['£100', '£80.00', '£2,240.00', '£0'],
+            ['£150', '£120.00', '£3,360.00', '£0'],
+            ['£250', '£123.25', '£3,451.00', '£0'],
+            ['£500', '£123.25', '£3,451.00', '£0'],
+          ],
+          note: 'Income tax depends on your tax code and what you have already been paid in the tax year. SSP is added to your other income for the year.',
+        },
+      },
+      {
+        h2: 'Maternity pay at four salaries',
+        body: [
+          'For the first six weeks SMP is 90% of average weekly earnings, with no cap, so NI is deducted in those weeks for most people. For the remaining 33 weeks the £194.32 rate is again under the £242 NI threshold. Figures assume a steady salary, so average weekly earnings are the salary divided by 52.',
+        ],
+        table: {
+          headers: ['Salary', 'SMP weeks 1 to 6', 'NI a week, weeks 1 to 6', 'SMP weeks 7 to 39', 'Total SMP, 39 weeks'],
+          rows: [
+            ['£25,000', '£432.69', '£15.26', '£194.32', '£9,008.70'],
+            ['£35,000', '£605.77', '£29.10', '£194.32', '£10,047.18'],
+            ['£50,000', '£865.38', '£49.87', '£194.32', '£11,604.84'],
+            ['£70,000', '£1,211.54', '£62.89', '£194.32', '£13,681.80'],
+          ],
+          note: 'Statutory amounts only. Your employer may pay more under a company maternity scheme.',
+        },
+      },
+      {
+        h2: 'Why the income tax is often small',
+        body: [
+          'SMP and SSP count towards your income for the tax year like wages, and the standard personal allowance is £12,570. Total SMP at each of the four salaries is under £14,000. If the 39 weeks were your only pay in a tax year, there would be no income tax at £25,000, £35,000 or £50,000, and £222 at £70,000.',
+          'In practice maternity leave usually spans two tax years and sits alongside months of normal salary, so the tax depends on how the year splits. Your employer\'s payroll handles it through your tax code.',
+        ],
+      },
+      {
+        h2: 'Maternity Allowance and holiday pay',
+        body: [
+          'GOV.UK lists Maternity Allowance among the state benefits that are not taxed. It is for people who cannot get SMP, including the self-employed, and pays £194.32 a week or 90% of average earnings, whichever is less, for up to 39 weeks. The self-employed can get between £27 and £194.32 depending on their Class 2 contributions.',
+          'Holiday pay is a normal week\'s pay for each week of statutory leave, and most workers get 5.6 weeks a year. It is taxed and has NI deducted like any other week, and the same applies to holiday you have not taken that is paid out when you leave a job.',
+        ],
+      },
+    ],
+    related: ['do-i-pay-tax-and-ni-on-redundancy-pay-uk', 'how-to-calculate-take-home-pay-uk'],
+  },
+  {
     slug: 'do-i-pay-tax-and-ni-on-redundancy-pay-uk',
     title: 'Do I Pay Tax and National Insurance on Redundancy Pay? PILON and the £30,000 Rule (2026/27) | JoinCalc',
     h1: 'Do I Pay Tax and National Insurance on Redundancy Pay?',

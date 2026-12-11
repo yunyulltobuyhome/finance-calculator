@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'is-statutory-sick-pay-and-maternity-pay-taxed-uk': {
+    after: 2, format: gbp, title: 'Total Statutory Maternity Pay over 39 weeks, by salary',
+    bars: [
+      { label: '£25,000', value: 9008.7 }, { label: '£35,000', value: 10047.18 },
+      { label: '£50,000', value: 11604.84 }, { label: '£70,000', value: 13681.8, highlight: true },
+    ],
+  },
   'do-i-pay-tax-and-ni-on-redundancy-pay-uk': {
     after: 1, format: gbp, title: 'Income tax on £10,000 of redundancy pay above £30,000, by other income in the year',
     bars: [
