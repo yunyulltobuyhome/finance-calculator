@@ -10,6 +10,66 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-tax-on-crypto-uk',
+    title: 'Do I Pay Tax on Crypto in the UK? Gains, Swaps and Staking (2026/27) | JoinCalc',
+    h1: 'Do I Pay Tax on Crypto in the UK?',
+    description: 'Yes, once gains in a tax year pass £3,000. Selling, swapping or spending crypto counts. A £10,000 gain costs £1,260 to £1,680 in Capital Gains Tax, depending on salary.',
+    keywords: 'do i pay tax on crypto uk, crypto capital gains tax uk, is swapping crypto taxable uk, staking rewards tax uk, crypto tax allowance 3000, hmrc crypto pooling',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/capital-gains', label: 'Capital Gains Tax Calculator', cta: 'Work out the tax on your own gain' },
+    intro: 'You pay Capital Gains Tax on crypto when your total gains from selling or otherwise disposing of assets in a tax year come to more than the £3,000 allowance. Buying and holding is not taxed. Tokens you receive as pay, or from staking, mining or lending, are a different matter: GOV.UK treats those as income, taxed when you receive them.',
+    sections: [
+      {
+        h2: 'What counts as disposing of crypto',
+        list: [
+          'Selling tokens for pounds or any other currency.',
+          'Exchanging one cryptoasset for another, even though no money reaches your bank account.',
+          'Using tokens to pay for goods or services.',
+          'Giving tokens to someone, unless the gift is to your spouse, civil partner or a charity.',
+        ],
+        body: ['Moving tokens between wallets you own is not on the list. Every disposal needs its own gain worked out in pounds sterling, and all of them, along with gains on shares or property, are added up for the tax year running 6 April to 5 April.'],
+      },
+      {
+        h2: 'How the gain is worked out',
+        body: [
+          'HMRC does not let you pick which tokens you sold. Each type of token goes into a pool with an average cost, and a sale takes a proportional slice of that cost. Buy 0.1 of a coin for £5,000 and later another 0.1 for £7,000, and the pool is 0.2 coins costing £12,000. Sell 0.1 for £8,000, and the cost is £6,000, so the gain is £2,000.',
+          'Two exceptions stop people selling and quickly buying back to reset the cost. Tokens bought on the same day as a sale, or within 30 days of it, stay out of the pool and follow the share-matching rules in HMRC helpsheet HS284. Transaction fees and valuation costs come off the gain; mining equipment and electricity do not.',
+        ],
+      },
+      {
+        h2: 'The tax on a gain at three salaries',
+        body: ['After the £3,000 allowance, gains are taxed at 18% where they fit in the unused basic rate band and 24% above it. That makes the bill depend on your income as well as the gain.'],
+        table: {
+          headers: ['Total gains in the year', 'Salary £25,000', 'Salary £45,000', 'Salary £60,000'],
+          rows: [
+            ['£2,000', '£0', '£0', '£0'],
+            ['£5,000', '£360', '£360', '£480'],
+            ['£10,000', '£1,260', '£1,363.80', '£1,680'],
+            ['£20,000', '£3,060', '£3,763.80', '£4,080'],
+          ],
+          note: '2026/27 rates, standard personal allowance, no losses or other gains. At £45,000 only £5,270 of basic rate band is left, so most of a larger gain is taxed at 24%.',
+        },
+      },
+      {
+        h2: 'Staking, mining and being paid in tokens',
+        body: [
+          'Rewards from staking, mining, lending or DeFi, where you are not running a trade, are taxed as miscellaneous income at your normal income tax rate, valued when you receive them. The £1,000 trading and miscellaneous income allowance covers small amounts. Between £1,000 and £2,500 of such income in total, GOV.UK says to contact HMRC; above £2,500 you register for Self Assessment.',
+          'Tokens from an employer count as pay, with income tax and National Insurance. When you later sell any tokens you were taxed on as income, Capital Gains Tax applies only to the rise in value since you received them.',
+        ],
+      },
+      {
+        h2: 'Reporting, losses and records',
+        body: [
+          'There is no bill from HMRC for Capital Gains Tax. Gains over the allowance go on a Self Assessment return, which has had a cryptoasset section since 2024/25, or through the real time Capital Gains Tax service. If you already file a return, you report gains even under the allowance when total sale proceeds were more than £50,000.',
+          'A loss on crypto can reduce gains, but only once you have reported it to HMRC. Exchange reports help, but GOV.UK points out that they are not tax calculations and do not track pooled costs, so you need your own record of each transaction, its date, the number of tokens and their value in pounds. For tax owed on earlier years, HMRC runs a Cryptoasset Disclosure Service.',
+        ],
+      },
+    ],
+    related: ['how-much-capital-gains-tax-uk', 'self-assessment-payments-on-account-explained-uk'],
+  },
+  {
     slug: 'self-assessment-payments-on-account-explained-uk',
     title: 'When Do I Pay Self Assessment Tax? Payments on Account and the January Double Bill | JoinCalc',
     h1: 'When Do I Pay Self Assessment Tax, and What Are Payments on Account?',

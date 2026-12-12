@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-tax-on-crypto-uk': {
+    h2: 'Three crypto situations, worked through',
+    cases: [
+      { title: 'Swapping one token for another', body: 'Tokens that cost £4,000 are exchanged for a different token worth £9,000. No pounds change hands, but it is a disposal with a £5,000 gain. With no other gains and a £45,000 salary, £2,000 is taxable after the allowance, at 18%: £360.' },
+      { title: 'Staking rewards of £1,800 alongside a £30,000 job', body: 'The rewards are miscellaneous income. The £1,000 allowance leaves £800, taxed at 20%: £160. Because the total is between £1,000 and £2,500, GOV.UK says to contact HMRC rather than register for Self Assessment.' },
+      { title: 'A £10,000 gain on a £60,000 salary, sold in one go or across April', body: 'Sold in one tax year, the tax is £1,680. Sold as two £5,000 gains either side of 5 April, each year uses its own £3,000 allowance and the tax is £480 twice, £960, if the allowance and rates stay the same.' },
+    ],
+  },
   'self-assessment-payments-on-account-explained-uk': {
     h2: 'Three ways the January bill plays out',
     cases: [

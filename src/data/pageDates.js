@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-12",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/do-i-pay-tax-on-crypto-uk/": "2026-12-12",
   "/guides/self-assessment-payments-on-account-explained-uk/": "2026-12-12",
   "/guides/is-statutory-sick-pay-and-maternity-pay-taxed-uk/": "2026-12-11",
   "/guides/do-i-pay-tax-and-ni-on-redundancy-pay-uk/": "2026-12-11",

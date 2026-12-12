@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-pay-tax-on-crypto-uk': {
+    after: 2, format: gbp, title: 'Capital Gains Tax on a £20,000 crypto gain, by salary',
+    bars: [
+      { label: '£25,000 salary', value: 3060 }, { label: '£45,000 salary', value: 3763.8 },
+      { label: '£60,000 salary', value: 4080, highlight: true },
+    ],
+  },
   'self-assessment-payments-on-account-explained-uk': {
     after: 1, format: gbp, title: 'Due on 31 January in the first year of Self Assessment, by profit',
     bars: [

@@ -41,7 +41,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | do I pay tax on redundancy / NI on redundancy pay | Already partly covered; add NI on redundancy and PILON specifically |
 | done | is statutory sick pay / maternity pay / holiday pay taxed | One page: which statutory payments are taxable and NIC-able |
 | done | when do I pay self assessment / payments on account | Dates and the January double payment, worked example |
-| 9 | do I pay tax on crypto UK | CGT on disposals, £3,000 allowance, examples |
+| done | do I pay tax on crypto UK | CGT on disposals, £3,000 allowance, examples |
 | 10 | how much tax when selling a house / second home | Private Residence Relief vs CGT on second homes, 60-day rule |
 
 Every figure in a new article must come from GOV.UK (fetch and read the page)
