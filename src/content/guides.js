@@ -10,6 +10,74 @@
 
 export const GUIDES = [
   {
+    slug: 'self-assessment-payments-on-account-explained-uk',
+    title: 'When Do I Pay Self Assessment Tax? Payments on Account and the January Double Bill | JoinCalc',
+    h1: 'When Do I Pay Self Assessment Tax, and What Are Payments on Account?',
+    description: 'Tax is due 31 January, plus half next year\'s bill in advance on 31 January and 31 July. A first-year sole trader on £30,000 profit pays £6,798 in January and £2,266 in July.',
+    keywords: 'when do i pay self assessment tax, payments on account explained, self assessment january double payment, first year self employed tax bill, reduce payments on account sa303, 31 july payment on account',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/self-employed', label: 'Self-Employed Tax Calculator', cta: 'Estimate this year\'s tax and Class 4 NI' },
+    intro: 'Self Assessment tax for a tax year is due by 31 January after it ends, so tax on 2026/27 income is due by 31 January 2028. If the bill is £1,000 or more, HMRC also asks for two advance payments towards the following year, each half of this year\'s bill, due on 31 January and 31 July. Those advance payments are why a first bill can be half as big again as people expect.',
+    sections: [
+      {
+        h2: 'The two dates and what falls on each',
+        list: [
+          'By 31 January you pay any balance left for the tax year that ended the previous April, and the first payment on account for the current year.',
+          'By 31 July you pay the second payment on account.',
+          'Each payment on account is half of the previous year\'s bill, and covers income tax and Class 4 National Insurance. Capital Gains Tax and student loan repayments are not included in payments on account; they go in the January balancing payment.',
+        ],
+        body: ['Payments on account are not needed if last year\'s bill was under £1,000, or if more than 80% of your tax was already collected another way, for example through a tax code on a salary.'],
+      },
+      {
+        h2: 'What the first year costs in cash',
+        body: [
+          'In your first year of Self Assessment nothing has been paid in advance, so January brings the whole bill plus the first payment on account. GOV.UK gives the example of a £3,000 bill turning into £4,500 due in January. For a sole trader whose only income is 2026/27 profit, at 2026/27 rates in England, Wales and Northern Ireland, that works out as follows.',
+        ],
+        table: {
+          headers: ['Profit', 'Income tax', 'Class 4 NI', 'Bill for the year', 'Due 31 January 2028', 'Due 31 July 2028'],
+          rows: [
+            ['£15,000', '£486', '£146', '£632', '£632', '£0'],
+            ['£20,000', '£1,486', '£446', '£1,932', '£2,898', '£966'],
+            ['£30,000', '£3,486', '£1,046', '£4,532', '£6,798', '£2,266'],
+            ['£40,000', '£5,486', '£1,646', '£7,132', '£10,698', '£3,566'],
+            ['£60,000', '£11,432', '£2,457', '£13,889', '£20,833.50', '£6,944.50'],
+          ],
+          note: 'At £15,000 the bill is under £1,000, so there are no payments on account. Class 4 is 6% of profit between £12,570 and £50,270 and 2% above.',
+        },
+      },
+      {
+        h2: 'The second January and after',
+        body: [
+          'Once payments on account are running, January only brings the difference. If profit and rates stayed the same, the two payments on account would cover the whole bill and the January payment would just be the next first payment on account. If profit rises, the January balancing payment covers the gap. If it falls, you may be due a refund.',
+          'Putting money aside each month for the January and July dates is the usual way to avoid being caught out, and GOV.UK lets you set up weekly or monthly payments towards the bill once you are registered.',
+        ],
+      },
+      {
+        h2: 'Lowering payments on account',
+        body: [
+          'If you expect this year\'s bill to be lower, you can ask HMRC to reduce your payments on account, online through your account or by post on form SA303. You give the income you expect, and HMRC works out new amounts.',
+          'Reducing them too far has a cost. If the final bill turns out higher, HMRC charges interest on the difference from the original due dates.',
+        ],
+      },
+      {
+        h2: 'Late returns and late payment',
+        table: {
+          headers: ['What happens', 'Late filing', 'Late payment'],
+          rows: [
+            ['Straight away or at 30 days', '£100 as soon as the return is late', '5% of the unpaid tax at 30 days'],
+            ['After 3 months', '£10 a day, up to £900', 'Interest keeps running'],
+            ['After 6 months', '5% of the tax due or £300, whichever is greater', 'Another 5% of the tax still unpaid'],
+            ['After 12 months', 'Another 5% or £300, whichever is greater', 'Another 5% of the tax still unpaid'],
+          ],
+          note: 'Filing and payment penalties are separate, so a return that is both late and unpaid collects both. An appeal is possible with a reasonable excuse.',
+        },
+      },
+    ],
+    related: ['do-i-pay-tax-on-side-hustle-income-uk', 'how-is-rental-income-taxed-uk'],
+  },
+  {
     slug: 'is-statutory-sick-pay-and-maternity-pay-taxed-uk',
     title: 'Is Statutory Sick Pay, Maternity Pay or Holiday Pay Taxed? (2026/27) | JoinCalc',
     h1: 'Is Statutory Sick Pay, Maternity Pay or Holiday Pay Taxed?',

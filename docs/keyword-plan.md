@@ -40,7 +40,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | how is rental income taxed UK / NI on rental income | Property allowance, mortgage interest 20% credit, worked example by band |
 | done | do I pay tax on redundancy / NI on redundancy pay | Already partly covered; add NI on redundancy and PILON specifically |
 | done | is statutory sick pay / maternity pay / holiday pay taxed | One page: which statutory payments are taxable and NIC-able |
-| 8 | when do I pay self assessment / payments on account | Dates and the January double payment, worked example |
+| done | when do I pay self assessment / payments on account | Dates and the January double payment, worked example |
 | 9 | do I pay tax on crypto UK | CGT on disposals, £3,000 allowance, examples |
 | 10 | how much tax when selling a house / second home | Private Residence Relief vs CGT on second homes, 60-day rule |
 

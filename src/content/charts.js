@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'self-assessment-payments-on-account-explained-uk': {
+    after: 1, format: gbp, title: 'Due on 31 January in the first year of Self Assessment, by profit',
+    bars: [
+      { label: '£15,000', value: 632 }, { label: '£20,000', value: 2898 },
+      { label: '£30,000', value: 6798 }, { label: '£40,000', value: 10698 },
+      { label: '£60,000', value: 20833.5, highlight: true },
+    ],
+  },
   'is-statutory-sick-pay-and-maternity-pay-taxed-uk': {
     after: 2, format: gbp, title: 'Total Statutory Maternity Pay over 39 weeks, by salary',
     bars: [

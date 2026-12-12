@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'self-assessment-payments-on-account-explained-uk': {
+    h2: 'Three ways the January bill plays out',
+    cases: [
+      { title: 'A first year as a sole trader on £30,000 profit', body: 'The 2026/27 bill is £4,532 of income tax and Class 4 NI. Nothing has been paid in advance, so 31 January 2028 brings the £4,532 plus a first payment on account of £2,266: £6,798. Another £2,266 follows on 31 July 2028.' },
+      { title: 'Profit falling from £40,000 to £20,000', body: 'At unchanged rates, payments on account based on the £40,000 year would be £3,566 each. A £20,000 year produces a bill of £1,932, so asking HMRC to reduce them to £966 each keeps £5,200 in hand across the two dates, provided the estimate holds.' },
+      { title: 'Paying a £4,532 bill two months late', body: 'At 30 days the 5% late payment penalty is £226.60, plus interest from 31 January. If it were still unpaid at six months, a further 5% of the unpaid tax would be added.' },
+    ],
+  },
   'is-statutory-sick-pay-and-maternity-pay-taxed-uk': {
     h2: 'Three situations, worked through',
     cases: [
