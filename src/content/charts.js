@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-pay-tax-on-my-state-pension-uk': {
+    after: 1, format: gbp, title: 'Income tax a year with the full State Pension plus a private pension',
+    bars: [
+      { label: '£5,000 private', value: 995.52 }, { label: '£10,000 private', value: 1995.52 },
+      { label: '£15,000 private', value: 2995.52 }, { label: '£20,000 private', value: 3995.52 },
+      { label: '£40,000 private', value: 8451.04, highlight: true },
+    ],
+  },
   'do-i-pay-capital-gains-tax-when-selling-a-house-uk': {
     after: 1, format: gbp, title: 'Tax on a £120,000 gain from a house owned 15 years, by years lived in, £40,000 salary',
     bars: [

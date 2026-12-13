@@ -10,6 +10,58 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-tax-on-my-state-pension-uk',
+    title: 'Do I Pay Tax on My State Pension? Tax With a Private Pension on Top (2026/27) | JoinCalc',
+    h1: 'Do I Pay Tax on My State Pension?',
+    description: 'The State Pension is taxable but paid without tax taken off. The full £241.30 a week uses all but £22.40 of the allowance, so a £10,000 private pension on top costs £1,995.52.',
+    keywords: 'do i pay tax on my state pension, is state pension taxable, how much tax on my pension uk, state pension and private pension tax, simple assessment state pension, tax on pension income 2026',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check the income tax on your total income' },
+    intro: 'Yes, the State Pension counts as taxable income, but nothing is taken off it before it reaches your account. Whether you owe tax depends on your total income for the year: if it stays under the £12,570 personal allowance there is nothing to pay. The full new State Pension is so close to that allowance that almost any other income on top is taxed from the first pound.',
+    sections: [
+      {
+        h2: 'How close the full State Pension is to the allowance',
+        body: [
+          'The full rate of the new State Pension is £241.30 a week. Over 52 weeks that is £12,547.60, leaving £22.40 of the £12,570 personal allowance unused. A private or workplace pension, wages, rent or savings interest beyond the savings allowances are then taxed at 20% almost straight away.',
+          'Someone on less than the full rate, for example with fewer qualifying years, has more of the allowance left. The tax-free 25% lump sum from a private pension does not use any of it.',
+        ],
+      },
+      {
+        h2: 'Tax with a private pension on top',
+        body: ['Full new State Pension plus a taxable private pension, 2026/27 rates in England, Wales and Northern Ireland, standard personal allowance and no other income.'],
+        table: {
+          headers: ['Taxable private pension', 'Total income', 'Income tax a year', 'A month', 'Private pension kept'],
+          rows: [
+            ['£0', '£12,547.60', '£0', '£0', '£0'],
+            ['£5,000', '£17,547.60', '£995.52', '£82.96', '£4,004.48'],
+            ['£10,000', '£22,547.60', '£1,995.52', '£166.29', '£8,004.48'],
+            ['£15,000', '£27,547.60', '£2,995.52', '£249.63', '£12,004.48'],
+            ['£20,000', '£32,547.60', '£3,995.52', '£332.96', '£16,004.48'],
+            ['£40,000', '£52,547.60', '£8,451.04', '£704.25', '£31,548.96'],
+          ],
+          note: 'The 40% rate starts at £50,270 of total income, so at £40,000 of private pension £2,277.60 is taxed at 40%. There is no National Insurance once you reach State Pension age.',
+        },
+      },
+      {
+        h2: 'Who collects the tax, and how',
+        body: [
+          'Because the State Pension is paid gross, the tax due on it is collected through your other income. If you have a workplace or personal pension, or a job, HMRC changes the tax code so that provider takes the extra. With more than one pension provider, only one collects the tax for the State Pension.',
+          'If the State Pension is your only income and it takes you over your personal allowance, for example with a protected payment from the old Additional State Pension, HMRC sends a Simple Assessment bill instead. People who fill in a Self Assessment return include the State Pension there.',
+        ],
+      },
+      {
+        h2: 'Large withdrawals and back payments',
+        body: [
+          'Taking a big taxable sum from a private pension in one tax year can push part of it into the 40% band, and GOV.UK warns that you could also owe extra tax at the end of the tax year. Spreading withdrawals across tax years keeps more of it at 20%.',
+          'If a pension provider pays several years of arrears in one go and that pushes you into a higher band, GOV.UK says you can ask HMRC to recalculate the tax year by year, using a written breakdown from the provider.',
+        ],
+      },
+    ],
+    related: ['do-i-pay-national-insurance-on-my-pension', 'do-i-pay-tax-on-savings-interest-uk'],
+  },
+  {
     slug: 'do-i-pay-capital-gains-tax-when-selling-a-house-uk',
     title: 'Do I Pay Capital Gains Tax When I Sell a House? Main Home, Former Home or Second Home | JoinCalc',
     h1: 'Do I Pay Capital Gains Tax When I Sell a House?',

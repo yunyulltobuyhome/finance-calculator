@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-13",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/do-i-pay-tax-on-my-state-pension-uk/": "2026-12-13",
   "/guides/do-i-pay-capital-gains-tax-when-selling-a-house-uk/": "2026-12-13",
   "/guides/do-i-pay-tax-on-crypto-uk/": "2026-12-12",
   "/guides/self-assessment-payments-on-account-explained-uk/": "2026-12-12",

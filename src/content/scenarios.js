@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-tax-on-my-state-pension-uk': {
+    h2: 'Three retirement incomes, worked through',
+    cases: [
+      { title: 'The full State Pension and nothing else', body: '£12,547.60 a year is under the £12,570 personal allowance, so there is no tax and no bill from HMRC.' },
+      { title: 'The full State Pension and an £8,000 workplace pension', body: 'Total income is £20,547.60, so £7,977.60 is taxable at 20%: £1,595.52 a year. HMRC collects it through the workplace pension\'s tax code, about £132.96 a month, even though part of the tax relates to the State Pension.' },
+      { title: 'Drawing £50,000 of taxable pension at once or over five years', body: 'On top of the full State Pension, £50,000 in a single tax year costs £12,451.04, because £12,277.60 lands in the 40% band. Taken as £10,000 a year for five years it costs £1,995.52 a year, £9,977.60 in all, if rates and allowances stay the same.' },
+    ],
+  },
   'do-i-pay-capital-gains-tax-when-selling-a-house-uk': {
     h2: 'Three property sales, worked through',
     cases: [
