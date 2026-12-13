@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-capital-gains-tax-when-selling-a-house-uk': {
+    h2: 'Three property sales, worked through',
+    cases: [
+      { title: 'A holiday cottage that was never anyone\'s main home', body: 'A £80,000 gain with no Private Residence Relief. On a £30,000 salary, £20,270 of the gain after the allowance fits in the basic rate band at 18% and the rest is taxed at 24%: £17,263.80, reported and paid within 60 days of completion.' },
+      { title: 'Four years working abroad, then back home before selling', body: 'GOV.UK treats any period working outside the UK as time in the home, provided it was the main home before and after. The whole gain is covered and there is no tax to pay.' },
+      { title: 'A couple selling the former home in the 7.5-year example', body: 'Owned jointly in equal shares, each owner works out tax on half of the £54,000 chargeable gain and uses their own £3,000 allowance. On £60,000 salaries each pays £5,760, £11,520 together, against £12,240 if one person owned it all.' },
+    ],
+  },
   'do-i-pay-tax-on-crypto-uk': {
     h2: 'Three crypto situations, worked through',
     cases: [

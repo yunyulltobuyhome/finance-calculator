@@ -10,6 +10,71 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-capital-gains-tax-when-selling-a-house-uk',
+    title: 'Do I Pay Capital Gains Tax When I Sell a House? Main Home, Former Home or Second Home | JoinCalc',
+    h1: 'Do I Pay Capital Gains Tax When I Sell a House?',
+    description: 'Not on your own home if you always lived in it. A former home you let out is taxed in proportion: on a £120,000 gain after 15 years, tax runs from £0 to over £28,000. Report within 60 days.',
+    keywords: 'do i pay capital gains tax when selling a house, private residence relief, capital gains tax second home uk, cgt on house i used to live in, 60 day cgt property, final 9 months relief',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 7,
+    tool: { path: '/capital-gains', label: 'Capital Gains Tax Calculator', cta: 'Work out the tax on your chargeable gain' },
+    intro: 'If the house was your only home and you lived in it for the whole time you owned it, you pay no Capital Gains Tax when you sell it. Private Residence Relief applies automatically. Tax comes in when the property was a second home, a buy-to-let, or a home you moved out of and let, and then it is due within 60 days of completion, not at the end of the tax year.',
+    sections: [
+      {
+        h2: 'When the sale is completely tax-free',
+        body: ['GOV.UK sets out the conditions for full relief. All of them have to apply.'],
+        list: [
+          'You have one home and lived in it as your main home for all the time you owned it.',
+          'You have not let part of it out. A lodger does not count as letting.',
+          'No part of it was used only for business. A room used now and then as an office does not count.',
+          'The grounds, including buildings, are under 5,000 square metres, just over an acre.',
+          'You did not buy it just to make a gain.',
+        ],
+      },
+      {
+        h2: 'A former home you later let out',
+        body: [
+          'Relief is shared out by time. You get it for the years you lived there, plus the last 9 months of ownership whether or not you lived there then. The rest of the gain is chargeable. GOV.UK\'s own example is a £120,000 gain on a house owned for 15 years, lived in for 7.5 and let for 7.5: relief covers 8.25 years, 55%, leaving £54,000 chargeable.',
+          'The table runs the same house through different lengths of occupation, then the tax after the £3,000 allowance at two salaries.',
+        ],
+        table: {
+          headers: ['Years lived in, of 15', 'Share relieved', 'Chargeable gain', 'Tax, £40,000 salary', 'Tax, £60,000 salary'],
+          rows: [
+            ['15', '100%', '£0', '£0', '£0'],
+            ['10', '71.7%', '£34,000', '£6,823.80', '£7,440'],
+            ['7.5', '55%', '£54,000', '£11,623.80', '£12,240'],
+            ['5', '38.3%', '£74,000', '£16,423.80', '£17,040'],
+            ['2', '18.3%', '£98,000', '£22,183.80', '£22,800'],
+            ['Never lived there', '0%', '£120,000', '£27,463.80', '£28,080'],
+          ],
+          note: '2026/27 rates: 18% on gains inside the unused basic rate band, 24% above. Assumes no other gains in the year and no Letting Relief.',
+        },
+      },
+      {
+        h2: 'Time away that still counts',
+        body: [
+          'Some absences are treated as if you lived there, as long as it was your main home before and after: any reason for up to 3 years in total, up to 4 years working elsewhere in the UK, and any length of time working abroad. The first 2 years can also qualify if the home was being built or renovated, or you could not sell your old one, and you moved in within 2 years.',
+          'If you own two homes at once, only one can be your main home for any period, and a married couple or civil partners have one between them. You can nominate which one by writing to HMRC within 2 years of the combination of homes changing.',
+        ],
+      },
+      {
+        h2: 'Letting a room while you live there',
+        body: [
+          'If you let part of the home to a tenant while living there yourself, relief covers only the part you occupied, but Letting Relief can cover the let part. It is the lowest of the Private Residence Relief you get, £40,000, or the gain on the let part. In GOV.UK\'s example a bedroom that is 10% of the house leaves £7,500 of a £75,000 gain outside the main relief, and Letting Relief covers all of it.',
+        ],
+      },
+      {
+        h2: 'Working out the gain and reporting it',
+        body: [
+          'The gain is the sale price minus what you paid, less estate agent and solicitor fees and the cost of improvements such as an extension. Decorating and mortgage interest do not come off.',
+          'When there is tax to pay on a UK residential sale, you report it and pay within 60 days of completion, using a Capital Gains Tax on UK property account. Waiting for the Self Assessment return can mean interest and a penalty.',
+        ],
+      },
+    ],
+    related: ['how-much-capital-gains-tax-uk', 'how-is-rental-income-taxed-uk'],
+  },
+  {
     slug: 'do-i-pay-tax-on-crypto-uk',
     title: 'Do I Pay Tax on Crypto in the UK? Gains, Swaps and Staking (2026/27) | JoinCalc',
     h1: 'Do I Pay Tax on Crypto in the UK?',

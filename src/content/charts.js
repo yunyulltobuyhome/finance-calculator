@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-pay-capital-gains-tax-when-selling-a-house-uk': {
+    after: 1, format: gbp, title: 'Tax on a £120,000 gain from a house owned 15 years, by years lived in, £40,000 salary',
+    bars: [
+      { label: '15 years', value: 0 }, { label: '10 years', value: 6823.8 },
+      { label: '7.5 years', value: 11623.8 }, { label: '5 years', value: 16423.8 },
+      { label: '2 years', value: 22183.8 }, { label: 'Never', value: 27463.8, highlight: true },
+    ],
+  },
   'do-i-pay-tax-on-crypto-uk': {
     after: 2, format: gbp, title: 'Capital Gains Tax on a £20,000 crypto gain, by salary',
     bars: [
