@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'high-income-child-benefit-charge-explained-uk': {
+    after: 1, format: gbp, title: 'Child Benefit charge with two children, by adjusted net income',
+    bars: [
+      { label: '£60,000', value: 0 }, { label: '£62,000', value: 233.74 },
+      { label: '£65,000', value: 584.35 }, { label: '£70,000', value: 1168.7 },
+      { label: '£75,000', value: 1753.05 }, { label: '£80,000+', value: 2337.4, highlight: true },
+    ],
+  },
   'do-i-pay-tax-on-my-state-pension-uk': {
     after: 1, format: gbp, title: 'Income tax a year with the full State Pension plus a private pension',
     bars: [

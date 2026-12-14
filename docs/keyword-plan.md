@@ -44,7 +44,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | do I pay tax on crypto UK | CGT on disposals, £3,000 allowance, examples |
 | done | how much tax when selling a house / second home | Private Residence Relief vs CGT on second homes, 60-day rule |
 | done | do I pay tax on my state pension / how much tax on my pension | Full State Pension uses almost all of the personal allowance; tax on private pension on top, how it is collected |
-| 12 | is child benefit taxable / means tested | High Income Child Benefit Charge from £60,000 to £80,000, by number of children |
+| done | is child benefit taxable / means tested | High Income Child Benefit Charge from £60,000 to £80,000, by number of children |
 | 13 | how much is inheritance tax on a house UK | Nil-rate band plus residence nil-rate band, tax on common house values, spouse transfer |
 | 14 | can I claim tax back for working from home / washing uniform / glasses | Flat rate job expenses, what a claim is worth by tax band, backdating |
 | 15 | how much can I earn before paying national insurance | Weekly and monthly thresholds, the lower earnings limit and NI credits |

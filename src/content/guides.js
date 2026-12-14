@@ -10,6 +10,58 @@
 
 export const GUIDES = [
   {
+    slug: 'high-income-child-benefit-charge-explained-uk',
+    title: 'Is Child Benefit Taxable? The High Income Child Benefit Charge From £60,000 | JoinCalc',
+    h1: 'Is Child Benefit Taxable?',
+    description: 'Not under £60,000. Above it, the higher earner repays 1% for every £200, and all of it at £80,000. With two children, £70,000 of income means repaying £1,168.70 of £2,337.40.',
+    keywords: 'is child benefit taxable, high income child benefit charge, child benefit 60000 80000, child benefit charge calculator, adjusted net income child benefit, child benefit pension contribution',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'See your tax at incomes between £60,000 and £80,000' },
+    intro: 'Child Benefit itself is not taxed, and it is not means tested in the usual sense: any family can claim it. If you or your partner has adjusted net income over £60,000, though, the higher earner pays some of it back through the High Income Child Benefit Charge, 1% for every £200 over the threshold. At £80,000 the charge equals the whole benefit.',
+    sections: [
+      {
+        h2: 'Whose income counts',
+        body: [
+          'The test is on each person\'s own income, not the household\'s. A couple each earning £55,000 keeps all of its Child Benefit, while a family with one earner on £80,000 repays all of it. If both partners are over £60,000, the one with the higher adjusted net income pays.',
+          'Adjusted net income is total taxable income, including savings interest and dividends, before personal allowances, less certain reliefs such as pension contributions and Gift Aid. Partner means someone you are married to, in a civil partnership with or living with as a couple, and the charge can apply even if the child is not yours.',
+        ],
+      },
+      {
+        h2: 'The charge at each income',
+        body: ['Child Benefit for 2026/27 is £27.05 a week for the eldest or only child and £17.90 for each other child: £1,406.60 a year for one child, £2,337.40 for two and £3,268.20 for three.'],
+        table: {
+          headers: ['Adjusted net income', 'Share repaid', 'One child', 'Two children', 'Three children'],
+          rows: [
+            ['£60,000', '0%', '£0', '£0', '£0'],
+            ['£62,000', '10%', '£140.66', '£233.74', '£326.82'],
+            ['£65,000', '25%', '£351.65', '£584.35', '£817.05'],
+            ['£70,000', '50%', '£703.30', '£1,168.70', '£1,634.10'],
+            ['£75,000', '75%', '£1,054.95', '£1,753.05', '£2,451.15'],
+            ['£80,000 or more', '100%', '£1,406.60', '£2,337.40', '£3,268.20'],
+          ],
+          note: 'Child Benefit received for a full 52 weeks of 2026/27. The charge is never more than the Child Benefit paid.',
+        },
+      },
+      {
+        h2: 'What it does to a pay rise',
+        body: [
+          'Between £60,000 and £80,000 every extra £200 of income adds 1% of the benefit to the charge, on top of 40% income tax. With one child that is about 7p in every extra pound, with two about 11.7p and with three about 16.3p. A higher rate taxpayer with three children keeps roughly 44p of each pound earned in that band before National Insurance.',
+          'Because pension contributions come off adjusted net income, paying more into a pension is one way to bring income back towards £60,000. A £10,000 gross contribution on £70,000 of income takes adjusted net income to £60,000 and the charge to nothing.',
+        ],
+      },
+      {
+        h2: 'Paying it, or opting out',
+        body: [
+          'You can pay the charge through your tax code under PAYE, as long as you do not need a tax return for another reason and you register by 31 January after the tax year. Otherwise it goes through Self Assessment, and if you do not normally file a return you must register by 5 October after the tax year. Not registering or not declaring Child Benefit can mean a penalty.',
+          'The alternative is to opt out of payments while staying registered. That keeps the National Insurance credits that count towards the State Pension, which matters for a parent at home with no earnings, and it means your child gets a National Insurance number automatically before turning 16. You can restart payments if income falls.',
+        ],
+      },
+    ],
+    related: ['how-much-can-i-earn-before-40-percent-tax-uk', 'uk-marginal-tax-rate-by-income-2026'],
+  },
+  {
     slug: 'do-i-pay-tax-on-my-state-pension-uk',
     title: 'Do I Pay Tax on My State Pension? Tax With a Private Pension on Top (2026/27) | JoinCalc',
     h1: 'Do I Pay Tax on My State Pension?',

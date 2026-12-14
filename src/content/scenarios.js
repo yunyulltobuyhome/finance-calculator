@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'high-income-child-benefit-charge-explained-uk': {
+    h2: 'Three families, worked through',
+    cases: [
+      { title: 'Two parents each earning £55,000, two children', body: 'Neither has adjusted net income over £60,000, so there is no charge and the family keeps all £2,337.40, even though household income is £110,000.' },
+      { title: 'One parent on £70,000, two children', body: 'The charge is 50% of £2,337.40: £1,168.70. A £10,000 gross pension contribution would take adjusted net income to £60,000 and the charge to £0.' },
+      { title: 'One parent on £85,000, partner at home, one child', body: 'Income is over £80,000, so the charge is the full £1,406.60 and the family ends up with nothing from the payments. Opting out of payments while staying registered avoids the charge and keeps the National Insurance credits for the partner at home.' },
+    ],
+  },
   'do-i-pay-tax-on-my-state-pension-uk': {
     h2: 'Three retirement incomes, worked through',
     cases: [
