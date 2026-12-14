@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-inheritance-tax-on-a-house-uk': {
+    after: 1, format: gbp, title: 'Inheritance Tax on a home plus £50,000, single person leaving it to children',
+    bars: [
+      { label: '£250,000 home', value: 0 }, { label: '£350,000 home', value: 0 },
+      { label: '£450,000 home', value: 0 }, { label: '£600,000 home', value: 60000 },
+      { label: '£800,000 home', value: 140000 }, { label: '£1,150,000 home', value: 280000, highlight: true },
+    ],
+  },
   'high-income-child-benefit-charge-explained-uk': {
     after: 1, format: gbp, title: 'Child Benefit charge with two children, by adjusted net income',
     bars: [

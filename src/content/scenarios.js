@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-inheritance-tax-on-a-house-uk': {
+    h2: 'Three estates, worked through',
+    cases: [
+      { title: 'A £150,000 flat and £100,000 of savings, left to two children', body: 'The £250,000 estate is under the £325,000 basic threshold on its own, so there is no Inheritance Tax and the residence band is not needed.' },
+      { title: 'A £400,000 house and £150,000 of savings', body: 'Left to a nephew, only the £325,000 threshold applies: 40% of £225,000 is £90,000. Left to the person\'s own children, the £175,000 residence band also applies, the taxable amount falls to £50,000 and the tax to £20,000.' },
+      { title: 'A single person\'s £2.2 million estate including the home', body: 'The estate is £200,000 over £2 million, so the £175,000 residence band is cut by £100,000 to £75,000. Taxable value is £2.2 million less £75,000 and £325,000, £1.8 million, and the tax is £720,000.' },
+    ],
+  },
   'high-income-child-benefit-charge-explained-uk': {
     h2: 'Three families, worked through',
     cases: [

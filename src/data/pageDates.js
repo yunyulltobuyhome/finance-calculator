@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-14",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/how-much-inheritance-tax-on-a-house-uk/": "2026-12-14",
   "/guides/high-income-child-benefit-charge-explained-uk/": "2026-12-14",
   "/guides/do-i-pay-tax-on-my-state-pension-uk/": "2026-12-13",
   "/guides/do-i-pay-capital-gains-tax-when-selling-a-house-uk/": "2026-12-13",

@@ -10,6 +10,67 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-inheritance-tax-on-a-house-uk',
+    title: 'How Much Inheritance Tax Is There on a House in the UK? The £500,000 and £1 Million Thresholds | JoinCalc',
+    h1: 'How Much Inheritance Tax Is There on a House?',
+    description: 'None up to £500,000 when a home goes to children, or £1 million for a widowed parent. 40% above. A £650,000 estate left to a nephew pays £130,000; to children, £60,000.',
+    keywords: 'how much is inheritance tax on a house uk, inheritance tax on property uk, residence nil rate band, inheritance tax threshold 500000, inheritance tax 1 million married couple, giving house to children inheritance tax',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 7,
+    tool: { path: '/inheritance-tax', label: 'Inheritance Tax Calculator', cta: 'Work out the tax on a whole estate' },
+    intro: 'Inheritance Tax is charged at 40% on the part of an estate above the tax-free threshold, and a house counts towards the estate like everything else. The basic threshold is £325,000. When a home goes to children or grandchildren it can rise to £500,000, and a married couple or civil partners can pass on up to £1 million between them. Anything left to a spouse or civil partner is free of the tax.',
+    sections: [
+      {
+        h2: 'The two allowances that apply to a home',
+        list: [
+          'The basic threshold, or nil-rate band, of £325,000 applies to every estate.',
+          'The residence nil-rate band adds up to £175,000 when a home, or a share of one, goes to direct descendants: children, including adopted, foster and stepchildren, and grandchildren. It is limited to the value of the home, and it is reduced by £1 for every £2 the estate is worth over £2 million.',
+          'Unused allowance from a husband, wife or civil partner who died first can be added to the survivor\'s, which is how a couple reaches £650,000 of basic threshold plus £350,000 of residence band.',
+        ],
+        body: ['The residence band is not a separate allowance for the house alone. It comes off the whole estate, so savings and other assets share the benefit.'],
+      },
+      {
+        h2: 'The tax on a house plus £50,000 of savings',
+        body: ['Each estate is a home of the value shown plus £50,000 in other assets, no debts, no gifts in the previous 7 years.'],
+        table: {
+          headers: ['Home', 'Estate', 'Single, to children', 'Widowed, full transfer, to children', 'Left to a niece or nephew'],
+          rows: [
+            ['£250,000', '£300,000', '£0', '£0', '£0'],
+            ['£350,000', '£400,000', '£0', '£0', '£30,000'],
+            ['£450,000', '£500,000', '£0', '£0', '£70,000'],
+            ['£600,000', '£650,000', '£60,000', '£0', '£130,000'],
+            ['£800,000', '£850,000', '£140,000', '£0', '£210,000'],
+            ['£1,150,000', '£1,200,000', '£280,000', '£80,000', '£350,000'],
+          ],
+          note: 'A niece or nephew is not a direct descendant, so only the £325,000 basic threshold applies. The widowed column assumes the first partner left everything to the survivor and used none of either allowance.',
+        },
+      },
+      {
+        h2: 'When the home is worth less than £175,000',
+        body: [
+          'The residence band is capped at the value of the home passed on. In one of GOV.UK\'s examples a flat worth £100,000 goes to a son, so only £100,000 of residence band applies, and the unused £75,000 cannot be set against other assets. It can, however, pass to a surviving spouse or civil partner for use on their death.',
+          'The cap is on the home\'s value, not the estate\'s. A modest flat with substantial savings still gets the residence band only up to the flat\'s value.',
+        ],
+      },
+      {
+        h2: 'Giving the house away before death',
+        body: [
+          'A home given away is a gift, and gifts made in the 7 years before death can still be taxed. There is normally nothing to pay if the person moves out and lives another 7 years. Staying on after giving it away only works if they pay the going market rent and their share of the bills; otherwise it is a gift with reservation and counts as part of the estate whatever the date.',
+          'Selling a house to a child for less than it is worth counts too: the difference between the price and the market value is a gift. The residence band does not apply to lifetime gifts at all, only to a home passed on at death.',
+        ],
+      },
+      {
+        h2: 'Who pays, and when the estate is over £2 million',
+        body: [
+          'The executor pays the tax from the estate, so beneficiaries do not normally pay Inheritance Tax on what they inherit, though they may pay other taxes later, such as income tax on rent from a house they are left.',
+          'Large estates lose the residence band gradually. At £2.2 million the £175,000 falls by £100,000 to £75,000, and at £2.35 million it is gone for a single person.',
+        ],
+      },
+    ],
+    related: ['do-i-pay-capital-gains-tax-when-selling-a-house-uk', 'how-is-stamp-duty-calculated-uk'],
+  },
+  {
     slug: 'high-income-child-benefit-charge-explained-uk',
     title: 'Is Child Benefit Taxable? The High Income Child Benefit Charge From £60,000 | JoinCalc',
     h1: 'Is Child Benefit Taxable?',
