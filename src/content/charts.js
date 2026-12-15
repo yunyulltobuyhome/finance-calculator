@@ -5,6 +5,15 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'can-i-claim-tax-back-on-work-expenses-uk': {
+    after: 1, format: gbp, title: 'Yearly tax relief from a flat rate expense at 20%, by job',
+    bars: [
+      { label: 'Not listed (£60)', value: 12 }, { label: 'Agriculture (£100)', value: 20 },
+      { label: 'Health roles (£125)', value: 25 }, { label: 'Joiners (£140)', value: 28 },
+      { label: 'Ambulance (£185)', value: 37 }, { label: 'Cabin crew (£720)', value: 144 },
+      { label: 'Pilots (£1,022)', value: 204.4, highlight: true },
+    ],
+  },
   'how-much-inheritance-tax-on-a-house-uk': {
     after: 1, format: gbp, title: 'Inheritance Tax on a home plus £50,000, single person leaving it to children',
     bars: [

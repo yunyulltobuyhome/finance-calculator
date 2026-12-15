@@ -10,6 +10,67 @@
 
 export const GUIDES = [
   {
+    slug: 'can-i-claim-tax-back-on-work-expenses-uk',
+    title: 'Can I Claim Tax Back for Working From Home, Uniforms or Mileage? (2026/27) | JoinCalc',
+    h1: 'Can I Claim Tax Back for Working From Home, a Uniform or Mileage?',
+    description: 'Uniforms and mileage, yes. Working from home, not for 2026/27, but £6 a week can still be claimed for the four years before. A £60 flat rate expense is worth £12 a year at 20%.',
+    keywords: 'can i claim tax back for working from home, working from home tax relief 2026, flat rate expenses uniform, claim tax back for washing uniform, mileage allowance relief 55p, claim tax relief job expenses',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check which tax rate your salary pays' },
+    intro: 'You can claim tax relief for uniforms, work clothing, small tools, professional fees and work mileage, as long as you paid for them yourself and your employer has not paid you back. Working from home is different: from the 2026/27 tax year there is no relief for it, though you can still claim for the four tax years before if you had to work at home. Relief is given at your tax rate, so a claim is worth 20% or 40% of the amount, not the amount itself.',
+    sections: [
+      {
+        h2: 'What a claim is actually worth',
+        body: [
+          'Relief reduces the income you are taxed on. GOV.UK\'s example is a £60 claim by a basic rate taxpayer, which is worth £12. You must have paid tax in the year, and the relief cannot be more than the tax you paid. For the current year HMRC usually changes your tax code; for earlier years it either changes the code or sends a refund.',
+        ],
+      },
+      {
+        h2: 'Flat rate expenses for uniforms and clothing',
+        body: [
+          'If you clean, repair or replace a uniform or specialist clothing yourself, such as overalls or safety boots, you can claim an agreed flat amount for your job with no receipts. Jobs not on HMRC\'s list get £60. You cannot claim for the first purchase of work clothes, for everyday clothes even if they must be a set colour, for PPE, or for laundry if your employer offers a free laundry service you choose not to use.',
+          'Claims can go back four tax years as well as the current one. The table shows a selection of the listed amounts and what they are worth.',
+        ],
+        table: {
+          headers: ['Job', 'Flat rate expense', 'Worth a year at 20%', 'Worth a year at 40%', 'Five years at 20%'],
+          rows: [
+            ['Any job not on the list', '£60', '£12.00', '£24.00', '£60.00'],
+            ['Agriculture, all workers', '£100', '£20.00', '£40.00', '£100.00'],
+            ['Nurses, midwives, healthcare assistants and other listed health and care roles', '£125', '£25.00', '£50.00', '£125.00'],
+            ['Joiners and carpenters', '£140', '£28.00', '£56.00', '£140.00'],
+            ['Ambulance staff on active service', '£185', '£37.00', '£74.00', '£185.00'],
+            ['Airline cabin crew', '£720', '£144.00', '£288.00', '£720.00'],
+            ['Airline pilots and flight deck crew', '£1,022', '£204.40', '£408.80', '£1,022.00'],
+          ],
+          note: 'Five years means the current tax year plus the four before, at 20% throughout and assuming the same amount applied in each year. If your employer pays part of the cost, take that off first.',
+        },
+      },
+      {
+        h2: 'Working from home after April 2026',
+        body: [
+          'GOV.UK states that from 6 April 2026 you cannot claim tax relief for working from home. For the four earlier tax years you can, but only if you had to work at home, for example because your employer has no office or the job requires you to live far from it. Choosing to work from home does not count, and that includes a contract that simply allows home working or an office that is sometimes full.',
+          'Those years were claimable at £6 a week without working out actual costs, which is £312 over a full year: £62.40 of tax at 20% or £124.80 at 40%. Four full years come to £249.60 or £499.20. You need to send evidence that you had to work from home.',
+        ],
+      },
+      {
+        h2: 'Mileage in your own car',
+        body: [
+          'For work journeys in your own vehicle, not your commute unless it is to a temporary workplace, the approved rate for 2026/27 is 55p a mile for the first 10,000 miles in a car or goods vehicle and 25p after that, up from 45p for the first 10,000 before 6 April 2026. Motorcycles are 24p and bicycles 20p.',
+          'If your employer pays less than the approved rate, you can claim relief on the gap, with a mileage log showing the reason and the start and end postcodes of every journey. The rate covers fuel, tax, MOT and repairs, so those cannot be claimed separately.',
+        ],
+      },
+      {
+        h2: 'Other costs and how to claim',
+        body: [
+          'Professional fees and subscriptions to HMRC-approved bodies, travel and overnight costs on work trips, and substantial equipment you have to buy can also qualify. Claims go through HMRC\'s online service, or on your tax return if you file Self Assessment. If you claimed an estimated amount and spent something different, you must tell HMRC.',
+        ],
+      },
+    ],
+    related: ['why-is-my-tax-code-br-0t-or-lower-than-1257l', 'how-to-calculate-take-home-pay-uk'],
+  },
+  {
     slug: 'how-much-inheritance-tax-on-a-house-uk',
     title: 'How Much Inheritance Tax Is There on a House in the UK? The £500,000 and £1 Million Thresholds | JoinCalc',
     h1: 'How Much Inheritance Tax Is There on a House?',

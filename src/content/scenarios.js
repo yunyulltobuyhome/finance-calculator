@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'can-i-claim-tax-back-on-work-expenses-uk': {
+    h2: 'Three claims, worked through',
+    cases: [
+      { title: 'A healthcare assistant washing their own uniform', body: 'The flat rate expense is £125 a year, with no receipts needed. At 20% that is £25 of tax a year. Claiming for the current year and the four before, at the same amount, comes to £125.' },
+      { title: 'A higher rate taxpayer whose employer had no office from 2022 to 2026', body: 'Having to work from home, they can claim £6 a week for 2022/23 to 2025/26: £312 a year, £124.80 of tax at 40%, £499.20 over the four years with evidence of the requirement. There is nothing to claim for 2026/27.' },
+      { title: '4,000 business miles with an employer paying 30p a mile', body: 'The approved rate for 2026/27 is 55p, so the gap is 25p a mile, £1,000 in all. A basic rate taxpayer gets £200 of relief, backed by a log of every journey.' },
+    ],
+  },
   'how-much-inheritance-tax-on-a-house-uk': {
     h2: 'Three estates, worked through',
     cases: [
