@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-15",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/how-much-can-i-earn-before-paying-national-insurance-uk/": "2026-12-15",
   "/guides/can-i-claim-tax-back-on-work-expenses-uk/": "2026-12-15",
   "/guides/how-much-inheritance-tax-on-a-house-uk/": "2026-12-14",
   "/guides/high-income-child-benefit-charge-explained-uk/": "2026-12-14",

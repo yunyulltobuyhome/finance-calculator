@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-can-i-earn-before-paying-national-insurance-uk': {
+    after: 1, format: gbp, title: 'Employee National Insurance a year at the same weekly pay, category A',
+    bars: [
+      { label: '£242 a week', value: 0 }, { label: '£300 a week', value: 241.28 },
+      { label: '£500 a week', value: 1073.28 }, { label: '£1,000 a week', value: 3050.32, highlight: true },
+    ],
+  },
   'can-i-claim-tax-back-on-work-expenses-uk': {
     after: 1, format: gbp, title: 'Yearly tax relief from a flat rate expense at 20%, by job',
     bars: [

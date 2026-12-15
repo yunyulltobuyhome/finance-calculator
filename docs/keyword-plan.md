@@ -47,7 +47,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | is child benefit taxable / means tested | High Income Child Benefit Charge from £60,000 to £80,000, by number of children |
 | done | how much is inheritance tax on a house UK | Nil-rate band plus residence nil-rate band, tax on common house values, spouse transfer |
 | done | can I claim tax back for working from home / washing uniform / glasses | Flat rate job expenses, what a claim is worth by tax band, backdating |
-| 15 | how much can I earn before paying national insurance | Weekly and monthly thresholds, the lower earnings limit and NI credits |
+| done | how much can I earn before paying national insurance | Weekly and monthly thresholds, the lower earnings limit and NI credits |
 
 Every figure in a new article must come from GOV.UK (fetch and read the page)
 or from the tested calculation engine in src/lib.

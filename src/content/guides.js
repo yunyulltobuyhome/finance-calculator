@@ -10,6 +10,73 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-can-i-earn-before-paying-national-insurance-uk',
+    title: 'How Much Can I Earn Before Paying National Insurance? £242 a Week, £1,048 a Month (2026/27) | JoinCalc',
+    h1: 'How Much Can I Earn Before Paying National Insurance?',
+    description: 'Employees pay nothing up to £242 a week or £1,048 a month from one job, checked each payday. From £129 a week the year still counts for the State Pension. £300 a week costs £4.64.',
+    keywords: 'how much can i earn before paying national insurance, national insurance threshold weekly 2026, ni threshold monthly 1048, lower earnings limit 129, two jobs national insurance, national insurance part time',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/national-insurance', label: 'National Insurance Calculator', cta: 'Work out the NI on your own pay' },
+    intro: 'As an employee you pay no National Insurance on earnings up to £242 a week, or £1,048 a month, from one job in 2026/27. Above that you pay 8% up to £967 a week and 2% beyond. The test is applied to each pay period and each job separately, not to your income for the year, which is why part-time workers, people with two jobs and anyone with an uneven month can see results that an annual figure would not predict.',
+    sections: [
+      {
+        h2: 'The three weekly limits',
+        list: [
+          'Under £129 a week (£559 a month), you pay nothing and the week does not count towards your National Insurance record.',
+          'From £129 to £242 a week (£559 to £1,048 a month), you pay nothing, but contributions are treated as paid, so the time still counts for the State Pension and some benefits.',
+          'Over £242 a week (£1,048 a month), you pay 8% on the part between £242 and £967, and 2% on anything over £967.',
+        ],
+        body: ['Self-employed people work on yearly profit instead: Class 4 at 6% above £12,570, and nothing at all under £7,105, where voluntary Class 2 at £3.65 a week can fill the gap in the record.'],
+      },
+      {
+        h2: 'What you pay at different weekly earnings',
+        body: ['Category A, the letter most employees have, for one job paid weekly.'],
+        table: {
+          headers: ['Weekly pay', 'NI a week', 'A year at the same pay', 'Counts for State Pension'],
+          rows: [
+            ['£100', '£0', '£0', 'No'],
+            ['£200', '£0', '£0', 'Yes'],
+            ['£242', '£0', '£0', 'Yes'],
+            ['£300', '£4.64', '£241.28', 'Yes'],
+            ['£500', '£20.64', '£1,073.28', 'Yes'],
+            ['£1,000', '£58.66', '£3,050.32', 'Yes'],
+          ],
+          note: 'The £1,000 row matches GOV.UK\'s own example. Category letters B, D, E, I, J, L and Z pay reduced rates.',
+        },
+      },
+      {
+        h2: 'The same thing paid monthly',
+        body: ['Monthly pay is tested against the monthly limits. A month that is higher than usual, because of a bonus or overtime, pays more NI that month, and the lower rate above £4,189 a month applies only to the part over it.'],
+        table: {
+          headers: ['Monthly pay', 'NI that month', 'A year at the same pay'],
+          rows: [
+            ['£500', '£0', '£0'],
+            ['£1,000', '£0', '£0'],
+            ['£1,500', '£36.16', '£433.92'],
+            ['£3,000', '£156.16', '£1,873.92'],
+            ['£5,000', '£267.50', '£3,210.00'],
+          ],
+        },
+      },
+      {
+        h2: 'Two jobs, two separate tests',
+        body: [
+          'GOV.UK sets the thresholds per job, so two jobs each paying under £242 a week mean no NI at all, even though the same total from one employer would be charged.',
+          'Someone already paying NI in one job can sometimes defer it on another, which shows on the payslip as category letter J, or Z for under-21s.',
+        ],
+      },
+      {
+        h2: 'When the record matters more than the deduction',
+        body: [
+          'Paying no NI is not always good news. Weeks under £129 leave a gap in the record, and the new State Pension needs 35 qualifying years for the full amount. Credits can cover periods of illness or caring, and voluntary Class 3 contributions can fill other gaps. Employees stop paying Class 1 altogether at State Pension age.',
+        ],
+      },
+    ],
+    related: ['how-is-national-insurance-calculated-uk', 'how-much-tax-on-a-second-job-uk'],
+  },
+  {
     slug: 'can-i-claim-tax-back-on-work-expenses-uk',
     title: 'Can I Claim Tax Back for Working From Home, Uniforms or Mileage? (2026/27) | JoinCalc',
     h1: 'Can I Claim Tax Back for Working From Home, a Uniform or Mileage?',

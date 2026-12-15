@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-can-i-earn-before-paying-national-insurance-uk': {
+    h2: 'Three pay patterns, worked through',
+    cases: [
+      { title: 'Two part-time jobs paying £200 a week each', body: 'Each job is under £242, so neither deducts NI, and both weeks count towards the record because each is over £129. If the same £400 came from one job, NI would be £12.64 a week, £657.28 a year.' },
+      { title: 'A £2,500 monthly salary with a £2,500 bonus in December', body: 'A normal month costs £116.16 in NI. December\'s £5,000 costs £267.50, so the bonus itself attracts £151.34: 8% up to £4,189 and 2% on the rest.' },
+      { title: 'A Saturday job paying £100 a week', body: 'No NI is deducted, but at under £129 the weeks do not count towards the State Pension. Voluntary Class 3 contributions are one way to fill the gap later.' },
+    ],
+  },
   'can-i-claim-tax-back-on-work-expenses-uk': {
     h2: 'Three claims, worked through',
     cases: [
