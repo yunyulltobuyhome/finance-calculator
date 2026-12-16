@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-long-does-a-tax-refund-take-uk': {
+    h2: 'Three refunds, worked through',
+    cases: [
+      { title: 'Going back to full-time study after six months on £30,000', body: 'Pay of £15,000 with £1,743 of tax taken, against £486 due on that pay. A P50 claim made after the final payslip can return £1,257 without waiting for April, with a reply that may take 14 days.' },
+      { title: 'A P800 in August showing £420 owed back', body: 'Claimed online by bank transfer, the money arrives within 5 working days. Asking for a cheque instead stretches that to up to 6 weeks.' },
+      { title: 'A P800 showing £600 underpaid', body: 'With enough PAYE income and under £3,000 owed, HMRC changes the tax code to collect it over 12 months from the next April: £50 a month extra, unless it is paid off sooner.' },
+    ],
+  },
   'is-a-lifetime-isa-worth-it-uk': {
     h2: 'Three savers, worked through',
     cases: [

@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-16",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/how-long-does-a-tax-refund-take-uk/": "2026-12-16",
   "/guides/is-a-lifetime-isa-worth-it-uk/": "2026-12-16",
   "/guides/how-much-can-i-earn-before-paying-national-insurance-uk/": "2026-12-15",
   "/guides/can-i-claim-tax-back-on-work-expenses-uk/": "2026-12-15",

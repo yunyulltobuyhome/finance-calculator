@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-long-does-a-tax-refund-take-uk': {
+    after: 2, format: gbp, title: 'Income tax refund after leaving a £30,000 job, by months worked',
+    bars: [
+      { label: '3 months', value: 871.5 }, { label: '6 months', value: 1257, highlight: true },
+      { label: '9 months', value: 628.5 },
+    ],
+  },
   'is-a-lifetime-isa-worth-it-uk': {
     after: 2, format: gbp, title: 'Total Lifetime ISA bonus paying £4,000 a year until 50, by age at opening',
     bars: [

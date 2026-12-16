@@ -10,6 +10,71 @@
 
 export const GUIDES = [
   {
+    slug: 'how-long-does-a-tax-refund-take-uk',
+    title: 'How Long Does a Tax Refund Take From HMRC? P800, P50 and Payslip Refunds | JoinCalc',
+    h1: 'How Long Does a Tax Refund Take in the UK?',
+    description: 'Up to 5 working days for a P800 refund claimed online, 6 weeks for a cheque you ask for, 14 days for an automatic cheque. Leaving a £30,000 job after six months can mean £1,257 back.',
+    keywords: 'how long does a tax refund take uk, hmrc tax refund how long, p800 refund how long, p50 tax refund, tax refund after leaving job, when are p800 letters sent',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check what tax your pay should have had' },
+    intro: 'If HMRC has sent a tax calculation letter, known as a P800, saying you are owed money, a refund claimed online arrives within 5 working days. A cheque you request takes up to 6 weeks, and where the letter says a cheque is coming automatically it arrives within 14 days of the letter\'s date. The wait before that is usually the longer part: P800 letters go out between June and the end of November after the tax year ends on 5 April.',
+    sections: [
+      {
+        h2: 'Timings for each route',
+        table: {
+          headers: ['Situation', 'What you do', 'How long GOV.UK says it takes'],
+          rows: [
+            ['P800 says you can claim online', 'Claim by bank transfer online, in your personal tax account or in the HMRC app', 'Within 5 working days'],
+            ['P800 says you can claim online, but you want a cheque', 'Request a cheque online', 'Within 6 weeks'],
+            ['P800 says a cheque will be sent', 'Nothing', 'Within 14 days of the letter\'s date'],
+            ['Stopped working during the tax year', 'Claim on form P50, online or by post', 'A reply may take 14 days'],
+            ['Overpaid through Self Assessment', 'Nothing separate', 'Your bill is adjusted; no P800 is sent'],
+          ],
+          note: 'P800 letters are only sent to people who are employed or get a pension. For other queries HMRC publishes current reply times in its weekly-updated checker.',
+        },
+      },
+      {
+        h2: 'Why the letters arrive months after April',
+        body: [
+          'HMRC compares the tax taken through PAYE with what was due for the whole tax year, then writes between June and the end of November. Common reasons for a refund are being on the wrong tax code, being paid by an old and a new employer in the same month, starting a workplace pension, or receiving Employment and Support Allowance or Jobseeker\'s Allowance.',
+          'Owed tax works the other way. If it is under £3,000 and you have enough PAYE income, HMRC usually collects it by changing your tax code, spread over 12 months from the next April, unless you choose to pay it sooner.',
+        ],
+      },
+      {
+        h2: 'Leaving work part-way through the year',
+        body: [
+          'GOV.UK lets you claim back Income Tax straight away after you stop working, rather than waiting for the end of the tax year. If you have been out of work for 4 weeks or more and are not claiming taxable benefits, retired with no pension from that employer, returned to full-time study, or do not expect to work again, you can claim the difference now on form P50 instead of waiting for April.',
+          'The amounts can be large. The table assumes tax code 1257L applied evenly through the year and no other income after leaving.',
+        ],
+        table: {
+          headers: ['Salary', 'Left after', 'Pay received', 'Tax taken', 'Tax due on that pay', 'Refund'],
+          rows: [
+            ['£30,000', '3 months', '£7,500', '£871.50', '£0', '£871.50'],
+            ['£30,000', '6 months', '£15,000', '£1,743.00', '£486.00', '£1,257.00'],
+            ['£30,000', '9 months', '£22,500', '£2,614.50', '£1,986.00', '£628.50'],
+            ['£45,000', '3 months', '£11,250', '£1,621.50', '£0', '£1,621.50'],
+            ['£45,000', '6 months', '£22,500', '£3,243.00', '£1,986.00', '£1,257.00'],
+            ['£45,000', '9 months', '£33,750', '£4,864.50', '£4,236.00', '£628.50'],
+          ],
+          note: '2026/27 income tax rates for England, Wales and Northern Ireland. Income tax only.',
+        },
+      },
+      {
+        h2: 'When P50 is the wrong form',
+        list: [
+          'Starting a new job within 4 weeks: the new employer repays any overpayment through your salary.',
+          'Getting a pension from your old employer: the pension provider makes the repayment, or HMRC does after 5 April.',
+          'Still registered with an employment agency: the agency has to send HMRC your final pay first.',
+          'Tax taken from a flexible pension withdrawal or a small pension lump sum: these have their own forms, P55, P53 or P53Z.',
+        ],
+        body: ['You need your final pay before claiming, and parts 2 and 3 of your P45, or a reason why you do not have them.'],
+      },
+    ],
+    related: ['why-is-my-tax-code-br-0t-or-lower-than-1257l', 'can-i-claim-tax-back-on-work-expenses-uk'],
+  },
+  {
     slug: 'is-a-lifetime-isa-worth-it-uk',
     title: 'Is a Lifetime ISA Worth It? The 25% Bonus, the 25% Charge and Who Gains (2026/27) | JoinCalc',
     h1: 'Is a Lifetime ISA Worth It?',
