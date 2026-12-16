@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'is-a-lifetime-isa-worth-it-uk': {
+    h2: 'Three savers, worked through',
+    cases: [
+      { title: 'Three years of saving for a £300,000 first flat', body: '£4,000 a year for three years is £12,000, with £3,000 of bonus on top: £15,000 towards the deposit before any interest. The price is under £450,000 and the purchase is more than 12 months after the first payment, so there is no charge.' },
+      { title: 'Needing £2,000 back for a car repair', body: 'The £2,000 paid in became £2,500 with the bonus. An early withdrawal is charged 25%, £625, leaving £1,875: £125 less than was saved.' },
+      { title: 'Opening one at 39 for retirement', body: 'Paying £4,000 a year from 39 to 49 means 11 years and £44,000 of savings. The bonus adds £11,000, giving £55,000 before growth, which can be taken without charge from 60.' },
+    ],
+  },
   'how-much-can-i-earn-before-paying-national-insurance-uk': {
     h2: 'Three pay patterns, worked through',
     cases: [

@@ -48,6 +48,11 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | how much is inheritance tax on a house UK | Nil-rate band plus residence nil-rate band, tax on common house values, spouse transfer |
 | done | can I claim tax back for working from home / washing uniform / glasses | Flat rate job expenses, what a claim is worth by tax band, backdating |
 | done | how much can I earn before paying national insurance | Weekly and monthly thresholds, the lower earnings limit and NI credits |
+| done | is a lifetime ISA worth it | 25% bonus by age started, the 25% withdrawal charge and what it really costs, first home rules |
+| 17 | how long does a tax refund take UK / from HMRC | P800 refunds, online claims, refunds through the tax code, timings GOV.UK gives |
+| 18 | can I pay into someone else's pension / my wife's pension | £2,880 net becomes £3,600, non-earners, relief at source |
+| 19 | how much tax on petrol UK / a litre of petrol | Fuel duty plus VAT at several pump prices, share of the price that is tax |
+| 20 | do pensioners pay council tax | Single person discount, Council Tax Reduction, disability reduction, worked examples |
 
 Every figure in a new article must come from GOV.UK (fetch and read the page)
 or from the tested calculation engine in src/lib.

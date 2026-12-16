@@ -10,6 +10,73 @@
 
 export const GUIDES = [
   {
+    slug: 'is-a-lifetime-isa-worth-it-uk',
+    title: 'Is a Lifetime ISA Worth It? The 25% Bonus, the 25% Charge and Who Gains (2026/27) | JoinCalc',
+    h1: 'Is a Lifetime ISA Worth It?',
+    description: 'For a first home under £450,000 or money left until 60, yes: £4,000 a year gets a £1,000 bonus. Taken out early, the 25% charge leaves £3,750 of every £4,000 you paid in.',
+    keywords: 'is a lifetime isa worth it, lifetime isa bonus, lifetime isa withdrawal charge, lifetime isa 450000, lifetime isa first home, lifetime isa age limit',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/compound', label: 'Compound Interest Calculator', cta: 'See how savings and the bonus could grow' },
+    intro: 'A Lifetime ISA is worth it if you will use the money for a first home costing £450,000 or less, or leave it until you are 60. The government adds 25% to what you pay in, up to £1,000 a year on £4,000. Take money out for anything else and a 25% charge applies to the whole withdrawal, which takes back the bonus and a slice of your own savings too.',
+    sections: [
+      {
+        h2: 'The rules that decide whether it pays',
+        list: [
+          'You must be 18 or over and under 40 to open one, and you can pay in until you are 50.',
+          'Up to £4,000 a year goes in, and counts towards the £20,000 overall ISA limit for 2026/27.',
+          'The 25% bonus is paid on what you put in, so £4,000 earns £1,000.',
+          'Withdrawals are free of charge for a first home, at 60 or over, or if you are terminally ill with less than 12 months to live.',
+          'For a home, the purchase has to be at least 12 months after your first payment, with a mortgage and through a conveyancer or solicitor.',
+        ],
+      },
+      {
+        h2: 'Why a 25% charge costs more than the bonus',
+        body: ['The bonus is 25% of what you paid in, but the charge is 25% of the larger pot that includes the bonus. That gap is the cost of changing your mind.'],
+        table: {
+          headers: ['What happens to £4,000 paid in', 'Pot with bonus', 'Charge', 'You get back', 'Against what you paid'],
+          rows: [
+            ['Used for a first home of £450,000 or less', '£5,000', '£0', '£5,000', '+£1,000'],
+            ['Taken out at 60 or over', '£5,000', '£0', '£5,000', '+£1,000'],
+            ['Used for a home costing over £450,000', '£5,000', '20%, £1,000', '£4,000', '£0'],
+            ['Taken out early for anything else', '£5,000', '25%, £1,250', '£3,750', '−£250'],
+          ],
+          note: 'Ignores interest or investment growth, which the charge also applies to. GOV.UK sets a 20% charge for homes over £450,000.',
+        },
+      },
+      {
+        h2: 'How much bonus depends on when you start',
+        body: ['Because payments stop at 50, the age you open the account caps the bonus. Assuming the full £4,000 every tax year from the opening age up to 49, and no growth:'],
+        table: {
+          headers: ['Age at opening', 'Years of payments', 'You pay in', 'Bonus', 'Pot before growth'],
+          rows: [
+            ['18', '32', '£128,000', '£32,000', '£160,000'],
+            ['25', '25', '£100,000', '£25,000', '£125,000'],
+            ['30', '20', '£80,000', '£20,000', '£100,000'],
+            ['35', '15', '£60,000', '£15,000', '£75,000'],
+            ['39', '11', '£44,000', '£11,000', '£55,000'],
+          ],
+          note: 'Exact years depend on birthdays and tax years. The account stays open after 50 and keeps earning interest or returns.',
+        },
+      },
+      {
+        h2: 'Buying with someone else, and other accounts',
+        body: [
+          'Two first-time buyers purchasing together can each use their own Lifetime ISA and bonus, provided both meet the conditions. Someone who also holds a Help to Buy ISA can use the bonus from only one of them on the purchase. Money can move from a Help to Buy ISA into a Lifetime ISA, but moving it the other way counts as a withdrawal and is charged at 25%.',
+          'The account cannot be used with a private mortgage from a relative or a spouse or civil partner. Cash, stocks and shares, or a mix can be held inside it.',
+        ],
+      },
+      {
+        h2: 'When it is probably not the right home for money',
+        body: [
+          'Savings you might need before 60 that are not for a first home sit uneasily in a Lifetime ISA, because the charge turns a 25% gain into a 6.25% loss on the original money. The same applies to anyone likely to buy above £450,000, where the 20% charge cancels the bonus. In both cases the rest of the £20,000 ISA allowance can go into other types of ISA instead.',
+        ],
+      },
+    ],
+    related: ['do-i-pay-tax-on-savings-interest-uk', 'how-compound-interest-works'],
+  },
+  {
     slug: 'how-much-can-i-earn-before-paying-national-insurance-uk',
     title: 'How Much Can I Earn Before Paying National Insurance? £242 a Week, £1,048 a Month (2026/27) | JoinCalc',
     h1: 'How Much Can I Earn Before Paying National Insurance?',

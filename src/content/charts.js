@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'is-a-lifetime-isa-worth-it-uk': {
+    after: 2, format: gbp, title: 'Total Lifetime ISA bonus paying £4,000 a year until 50, by age at opening',
+    bars: [
+      { label: 'Opened at 18', value: 32000, highlight: true }, { label: 'Opened at 25', value: 25000 },
+      { label: 'Opened at 30', value: 20000 }, { label: 'Opened at 35', value: 15000 },
+      { label: 'Opened at 39', value: 11000 },
+    ],
+  },
   'how-much-can-i-earn-before-paying-national-insurance-uk': {
     after: 1, format: gbp, title: 'Employee National Insurance a year at the same weekly pay, category A',
     bars: [
