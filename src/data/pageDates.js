@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-17",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/how-much-tax-is-on-a-litre-of-petrol-uk/": "2026-12-17",
   "/guides/can-i-pay-into-someone-elses-pension-uk/": "2026-12-17",
   "/guides/how-long-does-a-tax-refund-take-uk/": "2026-12-16",
   "/guides/is-a-lifetime-isa-worth-it-uk/": "2026-12-16",

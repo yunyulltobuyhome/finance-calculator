@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-tax-is-on-a-litre-of-petrol-uk': {
+    after: 0, format: v => v.toFixed(2) + 'p', title: 'Tax in a litre of petrol at four pump prices',
+    bars: [
+      { label: '130p', value: 74.62 }, { label: '140p', value: 76.28 },
+      { label: '150p', value: 77.95 }, { label: '160p', value: 79.62, highlight: true },
+    ],
+  },
   'can-i-pay-into-someone-elses-pension-uk': {
     after: 2, format: gbp, title: 'In a child\'s pension from £2,880 a year with 20% relief, before growth',
     bars: [

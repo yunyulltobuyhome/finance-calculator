@@ -10,6 +10,76 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-tax-is-on-a-litre-of-petrol-uk',
+    title: 'How Much Tax Is on a Litre of Petrol in the UK? Fuel Duty and VAT (2026/27) | JoinCalc',
+    h1: 'How Much Tax Is on a Litre of Petrol in the UK?',
+    description: 'Fuel duty of 52.95p plus 20% VAT on top. At 140p a litre that is 76.28p of tax, 54.5%. Duty is due to rise to 55.95p in January 2027 and 57.95p in March.',
+    keywords: 'how much tax on a litre of petrol uk, fuel duty rate 2026, how much of petrol price is tax, fuel duty january 2027, vat on petrol uk, diesel fuel duty',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/vat', label: 'VAT Calculator', cta: 'Split VAT out of any price' },
+    intro: 'Two taxes are built into the pump price: fuel duty, a fixed 52.95p a litre on petrol and diesel until 31 December 2026, and VAT at 20%, which is charged on the price including the duty. At a pump price of 140p, 76.28p of each litre is tax. Because duty is a fixed amount, the tax share is higher when fuel is cheap.',
+    sections: [
+      {
+        h2: 'Tax in a litre at different pump prices',
+        body: ['VAT is one sixth of a VAT-inclusive price. The rest of the tax is the fixed duty. Unleaded petrol and diesel pay the same duty rate.'],
+        table: {
+          headers: ['Pump price a litre', 'VAT', 'Fuel duty', 'Total tax', 'Left for fuel and retail', 'Tax share'],
+          rows: [
+            ['130p', '21.67p', '52.95p', '74.62p', '55.38p', '57.4%'],
+            ['140p', '23.33p', '52.95p', '76.28p', '63.72p', '54.5%'],
+            ['150p', '25.00p', '52.95p', '77.95p', '72.05p', '52.0%'],
+            ['160p', '26.67p', '52.95p', '79.62p', '80.38p', '49.8%'],
+          ],
+          note: 'Duty rate in force to 31 December 2026. HMRC\'s VAT notice on fuel says VAT is due on the total value including the excise duty.',
+        },
+      },
+      {
+        h2: 'Why VAT is charged on the duty',
+        body: [
+          'Duty is paid by producers and importers and passed on in the price, so by the time fuel reaches the forecourt it is part of the value being sold. VAT at 20% then applies to that whole value. Every 1p of duty therefore adds 1.2p at the pump, assuming retailers pass it through.',
+          'At today\'s 52.95p duty, the VAT charged on the duty alone is 10.59p a litre, so the duty costs drivers 63.54p a litre once VAT is added. Only the remainder of the VAT, which depends on the price of the fuel itself and the retailer\'s margin, moves with oil prices.',
+        ],
+      },
+      {
+        h2: 'What the planned rises would add',
+        body: [
+          'The 5p cut made in March 2022 has been extended to 31 December 2026. Under the legislation, duty then rises to 55.95p on 1 January 2027 and back to the pre-2022 57.95p on 1 March 2027, though the government has said it will confirm final rates at Budget 2026. Holding everything else at a 140p starting price:',
+        ],
+        table: {
+          headers: ['Duty rate', 'From', 'Pump price', 'Rise a litre', '55-litre fill', 'Extra a fill'],
+          rows: [
+            ['52.95p', 'Now to 31 December 2026', '140.00p', '0p', '£77.00', '£0'],
+            ['55.95p', '1 January 2027', '143.60p', '3.60p', '£78.98', '£1.98'],
+            ['57.95p', '1 March 2027', '146.00p', '6.00p', '£80.30', '£3.30'],
+          ],
+          note: 'Assumes the pre-tax price of fuel does not change and the duty rise is passed on in full with VAT.',
+        },
+      },
+      {
+        h2: 'A year of fuel',
+        body: ['Annual tax depends on how many litres you buy rather than the price, because most of it is the fixed duty. At 140p now, and at 146p if duty reaches 57.95p with the pre-tax price unchanged:'],
+        table: {
+          headers: ['Litres a year', 'Cost at 140p', 'Tax at 140p', 'Cost at 146p', 'Tax at 146p', 'Extra tax'],
+          rows: [
+            ['500', '£700.00', '£381.42', '£730.00', '£411.42', '£30.00'],
+            ['1,000', '£1,400.00', '£762.83', '£1,460.00', '£822.83', '£60.00'],
+            ['1,500', '£2,100.00', '£1,144.25', '£2,190.00', '£1,234.25', '£90.00'],
+          ],
+          note: 'Same litres in both columns. Most of the extra is duty, the rest the VAT charged on it.',
+        },
+      },
+      {
+        h2: 'Other fuels',
+        body: [
+          'Duty is set per litre for most liquid fuels and per kilogram for road fuel gases. LPG for road vehicles is £0.2888 a kilogram until the end of 2026. Red diesel used in excepted machines such as tractors pays a much lower rebated rate, cut further to £0.0648 a litre from 15 June 2026, and gets the 5% reduced rate of VAT where it qualifies. Electricity and gas for the home pay no fuel duty.',
+        ],
+      },
+    ],
+    related: ['uk-vat-rates-explained', 'how-much-car-can-i-afford'],
+  },
+  {
     slug: 'can-i-pay-into-someone-elses-pension-uk',
     title: 'Can I Pay Into Someone Else\'s Pension? A Partner, Child or Grandchild (2026/27) | JoinCalc',
     h1: 'Can I Pay Into Someone Else\'s Pension?',

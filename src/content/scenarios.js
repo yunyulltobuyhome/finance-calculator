@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-tax-is-on-a-litre-of-petrol-uk': {
+    h2: 'Three drivers, worked through',
+    cases: [
+      { title: 'A driver who buys 1,000 litres a year at 140p', body: 'The fuel costs £1,400, of which £762.83 is fuel duty and VAT: £529.50 of duty and £233.33 of VAT.' },
+      { title: 'Filling a 55-litre tank before and after 1 March 2027', body: 'At 140p now the fill costs £77.00. If duty reaches 57.95p and the pre-tax price is unchanged, the same fill costs £80.30, £3.30 more, all of it tax.' },
+      { title: 'Petrol falling from 160p to 130p', body: 'The tax in each litre falls only from 79.62p to 74.62p, because the 52.95p duty does not move. The share of the price that is tax rises from 49.8% to 57.4%.' },
+    ],
+  },
   'can-i-pay-into-someone-elses-pension-uk': {
     h2: 'Three ways someone else pays in',
     cases: [
