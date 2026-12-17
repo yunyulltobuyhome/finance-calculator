@@ -10,6 +10,69 @@
 
 export const GUIDES = [
   {
+    slug: 'can-i-pay-into-someone-elses-pension-uk',
+    title: 'Can I Pay Into Someone Else\'s Pension? A Partner, Child or Grandchild (2026/27) | JoinCalc',
+    h1: 'Can I Pay Into Someone Else\'s Pension?',
+    description: 'Yes. With a relief at source pension, 20% tax relief is added as if they paid it. Someone with no earnings can receive £2,880 a year, which becomes £3,600 in the pot.',
+    keywords: 'can i pay into someone elses pension, pay into my wifes pension, pension for non working spouse, 2880 pension 3600, pension for a child uk, third party pension contribution tax relief',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/compound', label: 'Compound Interest Calculator', cta: 'See how yearly contributions could grow' },
+    intro: 'Yes, you can pay into another person\'s private pension, such as a partner\'s, a child\'s or a grandchild\'s. If the pension uses relief at source, which all personal and stakeholder pensions do, the provider claims 20% tax relief and adds it as though the owner had paid it themselves. The limits that apply are the owner\'s, not yours: up to £2,880 a year if they have no earnings, or up to their earnings if they work.',
+    sections: [
+      {
+        h2: 'How the 20% top-up works',
+        body: [
+          'With relief at source, the amount paid in is treated as a contribution after basic rate tax. The provider claims 20% from the government and adds it, so every £80 paid becomes £100 in the pension. GOV.UK says this applies automatically when someone else, for example a partner, pays in.',
+          'The relief belongs to the pension owner and is based on their position. Someone who pays no Income Tax still gets 20% added, on contributions up to 80% of their earnings in the tax year, or £2,880 if they have no earnings.',
+        ],
+      },
+      {
+        h2: 'How much can go in each year',
+        body: ['Limits depend on the earnings of the person whose pension it is, with an overall annual allowance of £60,000 across all their pensions.'],
+        table: {
+          headers: ['Pension owner', 'Most you can pay in a year', 'Tax relief added', 'Total in the pension'],
+          rows: [
+            ['No earnings, such as a partner at home or a child', '£2,880', '£720', '£3,600'],
+            ['Partner earning £10,000, under the personal allowance', '£8,000', '£2,000', '£10,000'],
+            ['Partner earning £30,000', '£24,000', '£6,000', '£30,000'],
+          ],
+          note: 'Relief at source pensions, 2026/27. Any contributions the owner or an employer makes count towards the same limits.',
+        },
+      },
+      {
+        h2: 'Paying for a child over many years',
+        body: [
+          'A child has no earnings, so the £2,880 limit applies each year. Personal pension providers ask for employment status when an account is opened, and under-16 is one of the categories GOV.UK lists. Kept up every year, before any investment growth:',
+        ],
+        table: {
+          headers: ['Years of payments', 'Paid in', 'Tax relief added', 'In the pension'],
+          rows: [
+            ['5', '£14,400', '£3,600', '£18,000'],
+            ['10', '£28,800', '£7,200', '£36,000'],
+            ['18', '£51,840', '£12,960', '£64,800'],
+          ],
+          note: 'The money stays in the pension until the scheme\'s rules allow it to be taken, decades later.',
+        },
+      },
+      {
+        h2: 'Workplace pensions and higher rate relief',
+        body: [
+          'Workplace pensions that take contributions from pay before tax do not use relief at source, so a payment made by someone else into one of those is handled differently, and GOV.UK points to a separate claim process. Check which method the scheme uses before paying.',
+          'Extra relief above 20% is claimed by a pension owner who pays 40% or 45% tax, through Self Assessment, on contributions up to the income they paid those rates on. Paying into the pension of a partner who pays no tax still earns the 20%.',
+        ],
+      },
+      {
+        h2: 'What does not change',
+        body: [
+          'The pension belongs to the owner, and withdrawals are taxed as their income. 25% can usually be taken tax-free, up to £268,275 in total. If contributions from everyone go over the owner\'s annual allowance, the owner or the provider pays a tax charge, and the owner reports it on a Self Assessment return.',
+        ],
+      },
+    ],
+    related: ['what-does-1000-in-your-pension-really-cost-uk', 'is-a-lifetime-isa-worth-it-uk'],
+  },
+  {
     slug: 'how-long-does-a-tax-refund-take-uk',
     title: 'How Long Does a Tax Refund Take From HMRC? P800, P50 and Payslip Refunds | JoinCalc',
     h1: 'How Long Does a Tax Refund Take in the UK?',

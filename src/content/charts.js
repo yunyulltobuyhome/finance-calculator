@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'can-i-pay-into-someone-elses-pension-uk': {
+    after: 2, format: gbp, title: 'In a child\'s pension from £2,880 a year with 20% relief, before growth',
+    bars: [
+      { label: '5 years', value: 18000 }, { label: '10 years', value: 36000 },
+      { label: '18 years', value: 64800, highlight: true },
+    ],
+  },
   'how-long-does-a-tax-refund-take-uk': {
     after: 2, format: gbp, title: 'Income tax refund after leaving a £30,000 job, by months worked',
     bars: [

@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'can-i-pay-into-someone-elses-pension-uk': {
+    h2: 'Three ways someone else pays in',
+    cases: [
+      { title: '£100 a month into a partner\'s pension while they are at home', body: '£1,200 a year paid in becomes £1,500 with the 20% relief, within the £2,880 limit for someone with no earnings.' },
+      { title: 'A grandparent paying £2,880 a year from birth', body: 'Eighteen years of payments total £51,840. Relief adds £12,960, so £64,800 is in the pension before any growth, all of it belonging to the grandchild.' },
+      { title: 'Topping up a partner who earns £30,000 and already pays £3,000 in', body: 'Their limit is £24,000 a year paid in, £30,000 with relief. With £3,000 already paid, up to £21,000 more could go in from someone else in the same tax year.' },
+    ],
+  },
   'how-long-does-a-tax-refund-take-uk': {
     h2: 'Three refunds, worked through',
     cases: [
