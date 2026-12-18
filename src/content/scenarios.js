@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-tax-on-a-gift-of-money-from-parents-uk': {
+    h2: 'Three family gifts, worked through',
+    cases: [
+      { title: '£20,000 from two parents towards a first home', body: 'With nothing given last year, each parent has £6,000 of annual exemption, so £12,000 is exempt straight away. The other £8,000 only matters if a parent dies within 7 years, and even then it simply uses £8,000 of their £325,000 threshold.' },
+      { title: 'A wedding gift from both parents', body: 'Each parent can give £5,000 for the wedding plus their £3,000 annual exemption in the same tax year: £16,000 between them, exempt whatever happens later.' },
+      { title: 'A £425,000 gift and a death four and a half years later', body: 'After both years\' annual exemptions, £94,000 of the gift is over the threshold. Taper relief sets the rate at 24%, so the child pays £22,560 and keeps £402,440.' },
+    ],
+  },
   'do-pensioners-pay-council-tax-uk': {
     h2: 'Three households, worked through',
     cases: [

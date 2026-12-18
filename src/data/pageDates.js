@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-18",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/do-i-pay-tax-on-a-gift-of-money-from-parents-uk/": "2026-12-18",
   "/guides/do-pensioners-pay-council-tax-uk/": "2026-12-18",
   "/guides/how-much-tax-is-on-a-litre-of-petrol-uk/": "2026-12-17",
   "/guides/can-i-pay-into-someone-elses-pension-uk/": "2026-12-17",

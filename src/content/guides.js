@@ -10,6 +10,62 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-tax-on-a-gift-of-money-from-parents-uk',
+    title: 'Do I Pay Tax on a Gift of Money From My Parents? The 7-Year Rule Explained | JoinCalc',
+    h1: 'Do I Pay Tax on a Gift of Money From My Parents?',
+    description: 'Usually not. Inheritance Tax only arises if a parent dies within 7 years and gifts pass £325,000. Two parents can give £6,000 a year, £10,000 more for a wedding, with no tax at all.',
+    keywords: 'do i have to pay tax on a gift of money from my parents uk, gift of money tax uk, 7 year rule inheritance tax, annual gift allowance 3000, taper relief gifts, wedding gift allowance',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/inheritance-tax', label: 'Inheritance Tax Calculator', cta: 'See how gifts affect an estate\'s tax' },
+    intro: 'Usually not. There is no Inheritance Tax to pay when you receive a gift, and it only comes into it if the parent dies within 7 years. Even then, small and regular gifts are exempt, and tax on the gift itself is only due once the parent\'s gifts in those 7 years add up to more than the £325,000 threshold. What a large gift mostly does is use up some of the threshold that would otherwise protect the parent\'s estate.',
+    sections: [
+      {
+        h2: 'Gifts that are exempt however soon the parent dies',
+        list: [
+          'Up to £3,000 a year in total from each parent, the annual exemption. Unused exemption can be carried forward one tax year.',
+          'Any number of gifts of up to £250 per person a year, as long as no other allowance is used on the same person.',
+          'Wedding or civil partnership gifts of up to £5,000 from each parent to a child, £2,500 to a grandchild and £1,000 to anyone else.',
+          'Regular payments from income, such as paying a child\'s rent, if the parent can still meet their usual living costs.',
+          'Birthday and Christmas presents paid out of regular income.',
+        ],
+        body: ['With two parents the allowances double. A couple who used nothing last year can give £12,000 this tax year under the annual exemption alone, and £6,000 a year after that.'],
+      },
+      {
+        h2: 'Larger gifts and the 7-year rule',
+        body: [
+          'A gift outside the exemptions is free of Inheritance Tax if the parent lives another 7 years, unless it goes into a trust. If they die sooner, the gift is counted against the £325,000 threshold first, before the estate. Only the part of the gifts over the threshold is taxed on the gift itself, and the person who received it pays that tax once total gifts pass £325,000.',
+          'Gifts made 3 to 7 years before death get taper relief, which lowers the rate from 40% in steps of 8 points. GOV.UK notes it only applies when gifts in the 7 years exceed £325,000.',
+        ],
+      },
+      {
+        h2: 'Tax on a £425,000 gift by years before death',
+        body: ['One parent gives a child £425,000, with no other gifts and both years\' £3,000 annual exemptions unused, so £419,000 counts and £94,000 is over the threshold.'],
+        table: {
+          headers: ['Years between gift and death', 'Rate on the gift', 'Tax on the £94,000', 'Child keeps of the gift'],
+          rows: [
+            ['Under 3', '40%', '£37,600', '£387,400'],
+            ['3 to 4', '32%', '£30,080', '£394,920'],
+            ['4 to 5', '24%', '£22,560', '£402,440'],
+            ['5 to 6', '16%', '£15,040', '£409,960'],
+            ['6 to 7', '8%', '£7,520', '£417,480'],
+            ['7 or more', '0%', '£0', '£425,000'],
+          ],
+          note: 'The whole £325,000 threshold is used by the gift, so the rest of the estate is taxed at 40% with no threshold left, unless other allowances apply.',
+        },
+      },
+      {
+        h2: 'Gifts that do not count as given away',
+        body: [
+          'A gift the parent keeps benefiting from, such as a home they carry on living in rent-free, is a gift with reservation and stays in the estate whatever the date. Selling something to a child for less than it is worth counts as a gift of the difference.',
+          'The executor has to work out every gift made in the 7 years before death, so parents should keep a note of what they gave, to whom, its value and the date.',
+        ],
+      },
+    ],
+    related: ['how-much-inheritance-tax-on-a-house-uk', 'do-i-pay-tax-on-savings-interest-uk'],
+  },
+  {
     slug: 'do-pensioners-pay-council-tax-uk',
     title: 'Do Pensioners Pay Council Tax? Discounts and Reductions That Apply (2026/27) | JoinCalc',
     h1: 'Do Pensioners Pay Council Tax?',

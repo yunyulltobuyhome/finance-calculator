@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-pay-tax-on-a-gift-of-money-from-parents-uk': {
+    after: 2, format: gbp, title: 'Inheritance Tax on a £425,000 gift, by years between gift and death',
+    bars: [
+      { label: 'Under 3', value: 37600, highlight: true }, { label: '3 to 4', value: 30080 },
+      { label: '4 to 5', value: 22560 }, { label: '5 to 6', value: 15040 },
+      { label: '6 to 7', value: 7520 }, { label: '7 or more', value: 0 },
+    ],
+  },
   'do-pensioners-pay-council-tax-uk': {
     after: 0, format: gbp, title: 'Average Band D Council Tax in England, 2026/27, after each discount',
     bars: [
