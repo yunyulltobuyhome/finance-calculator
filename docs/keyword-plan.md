@@ -52,7 +52,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | how long does a tax refund take UK / from HMRC | P800 refunds, online claims, refunds through the tax code, timings GOV.UK gives |
 | done | can I pay into someone else's pension / my wife's pension | £2,880 net becomes £3,600, non-earners, relief at source |
 | done | how much tax on petrol UK / a litre of petrol | Fuel duty plus VAT at several pump prices, share of the price that is tax |
-| 20 | do pensioners pay council tax | Single person discount, Council Tax Reduction, disability reduction, worked examples |
+| done | do pensioners pay council tax | Single person discount, Council Tax Reduction, disability reduction, worked examples |
 
 Every figure in a new article must come from GOV.UK (fetch and read the page)
 or from the tested calculation engine in src/lib.

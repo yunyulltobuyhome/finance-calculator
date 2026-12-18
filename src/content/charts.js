@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-pensioners-pay-council-tax-uk': {
+    after: 0, format: gbp, title: 'Average Band D Council Tax in England, 2026/27, after each discount',
+    bars: [
+      { label: 'No discount', value: 2392, highlight: true }, { label: 'Living alone, 25%', value: 1794 },
+      { label: 'All disregarded, 50%', value: 1196 }, { label: 'SMI living alone, 100%', value: 0 },
+    ],
+  },
   'how-much-tax-is-on-a-litre-of-petrol-uk': {
     after: 0, format: v => v.toFixed(2) + 'p', title: 'Tax in a litre of petrol at four pump prices',
     bars: [

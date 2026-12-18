@@ -10,6 +10,57 @@
 
 export const GUIDES = [
   {
+    slug: 'do-pensioners-pay-council-tax-uk',
+    title: 'Do Pensioners Pay Council Tax? Discounts and Reductions That Apply (2026/27) | JoinCalc',
+    h1: 'Do Pensioners Pay Council Tax?',
+    description: 'Yes, age alone does not cut the bill. Living alone takes 25% off: £598 on the £2,392 average Band D in England for 2026/27. Council Tax Reduction can cut it by up to 100%.',
+    keywords: 'do pensioners pay council tax, council tax discount for pensioners, council tax single person discount, council tax reduction pension credit, council tax over 65, disabled band reduction',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/pension-credit', label: 'Pension Credit Calculator', cta: 'Check whether Pension Credit could open the door to Council Tax Reduction' },
+    intro: 'Yes. Reaching State Pension age does not by itself reduce Council Tax: anyone 18 or over who lives in a home usually has to pay. What changes the bill for many older people is who they live with and how much income they have. Living alone brings a 25% discount, and Council Tax Reduction, which councils run for people on low incomes, can cut the bill by up to 100%.',
+    sections: [
+      {
+        h2: 'What a typical bill looks like',
+        body: [
+          'GOV.UK statistics put the average Band D Council Tax set by councils in England for 2026/27 at £2,392, up £111 or 4.9% on the year before. Band D is the benchmark for a home with at least two adults; other bands are set as a proportion of it, and your own council and band decide the real figure. Bills are usually split into 10 monthly payments, and a council can spread them over 12 if you are having trouble paying.',
+        ],
+        table: {
+          headers: ['Household on an average Band D bill', 'Discount', 'Bill for the year', 'Saving', '10 instalments', '12 instalments'],
+          rows: [
+            ['Two or more adults counted', 'None', '£2,392.00', '£0', '£239.20', '£199.33'],
+            ['One adult living alone', '25%', '£1,794.00', '£598.00', '£179.40', '£149.50'],
+            ['Everyone in the home disregarded', '50%', '£1,196.00', '£1,196.00', '£119.60', '£99.67'],
+            ['Severely mentally impaired, living alone', '100%', '£0', '£2,392.00', '£0', '£0'],
+          ],
+          note: 'England average for 2026/27. Discounts have to be applied for, even where they clearly apply.',
+        },
+      },
+      {
+        h2: 'The single person discount',
+        body: [
+          'A full bill assumes two adults. If you pay Council Tax and live on your own, or everyone else in the home is disregarded, you get 25% off. People who are disregarded include full-time students, live-in carers looking after someone who is not their partner or young child, and people who are severely mentally impaired. A pensioner whose partner has died and who now lives alone is one example, and the discount has to be applied for.',
+        ],
+      },
+      {
+        h2: 'Council Tax Reduction on a low income',
+        body: [
+          'Each council runs its own Council Tax Reduction scheme, which can reduce a bill by up to 100%. What you get depends on where you live and on household income, including savings, pensions and a partner\'s income, and on who else lives with you. Homeowners and tenants can both apply.',
+          'Pension Credit is a common route in: GOV.UK lists Council Tax Reduction among the extra help people who get Pension Credit can be eligible for, and Council Tax Reduction does not count as income when Pension Credit is worked out.',
+        ],
+      },
+      {
+        h2: 'Disability and dementia',
+        body: [
+          'Under the Disabled Band Reduction Scheme, a home that is larger because of a disabled resident, for example with an extra bathroom or room for a wheelchair, is charged at the next band down: a Band D home pays the Band C rate. A Band A home gets 17% off instead.',
+          'Someone certified as severely mentally impaired by a medical professional such as a GP, and who meets benefit conditions set by the council, is disregarded. Living alone, or only with others who are severely mentally impaired or full-time students, they pay no Council Tax at all. If you live with someone who is severely mentally impaired and pay the bill yourself, you get 25% off.',
+        ],
+      },
+    ],
+    related: ['do-i-pay-tax-on-my-state-pension-uk', 'do-i-pay-tax-on-savings-interest-uk'],
+  },
+  {
     slug: 'how-much-tax-is-on-a-litre-of-petrol-uk',
     title: 'How Much Tax Is on a Litre of Petrol in the UK? Fuel Duty and VAT (2026/27) | JoinCalc',
     h1: 'How Much Tax Is on a Litre of Petrol in the UK?',

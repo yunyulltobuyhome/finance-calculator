@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-pensioners-pay-council-tax-uk': {
+    h2: 'Three households, worked through',
+    cases: [
+      { title: 'A pensioner left living alone in an average Band D home', body: 'Applying for the single person discount takes the £2,392 bill to £1,794, a saving of £598 a year, or £179.40 a month over 10 instalments instead of £239.20.' },
+      { title: 'A couple on Pension Credit', body: 'Getting Pension Credit can make them eligible for Council Tax Reduction. If their council\'s scheme gives a full reduction, the whole £2,392 average bill goes; the amount depends on the council and their income and savings.' },
+      { title: 'A pensioner living with a partner certified as severely mentally impaired', body: 'If the partner is certified as severely mentally impaired and meets the council\'s benefit conditions, the partner is disregarded and the bill falls by 25%, to £1,794 on an average Band D.' },
+    ],
+  },
   'how-much-tax-is-on-a-litre-of-petrol-uk': {
     h2: 'Three drivers, worked through',
     cases: [
