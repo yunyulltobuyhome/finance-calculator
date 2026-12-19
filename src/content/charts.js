@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'is-salary-sacrifice-for-an-electric-car-worth-it-uk': {
+    after: 1, format: gbp, title: 'Real yearly cost of giving up £6,000 for a £40,000 electric car, by salary',
+    bars: [
+      { label: '£30,000', value: 4640 }, { label: '£40,000', value: 4640 },
+      { label: '£70,000', value: 4120 }, { label: '£110,000', value: 3240, highlight: true },
+    ],
+  },
   'do-i-pay-tax-on-a-gift-of-money-from-parents-uk': {
     after: 2, format: gbp, title: 'Inheritance Tax on a £425,000 gift, by years between gift and death',
     bars: [

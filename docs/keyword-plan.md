@@ -54,8 +54,8 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | how much tax on petrol UK / a litre of petrol | Fuel duty plus VAT at several pump prices, share of the price that is tax |
 | done | do pensioners pay council tax | Single person discount, Council Tax Reduction, disability reduction, worked examples |
 | done | do I have to pay tax on a gift of money from my parents UK | Recipient pays nothing; the giver's 7-year rule, annual and small-gift exemptions, taper relief worked through |
-| 22 | salary sacrifice pension calculator | Income tax and NI saved by salary sacrifice against a net pay or relief at source contribution, by salary |
-| 23 | salary sacrifice electric car | Benefit-in-kind rates for electric cars, tax and NI saved by band |
+| done | salary sacrifice pension calculator | Already answered by what-does-1000-in-your-pension-really-cost-uk |
+| done | salary sacrifice electric car | Benefit-in-kind rates for electric cars, tax and NI saved by band |
 | 24 | how much is capital gains tax on shares UK | Share pooling, the 30-day rule, Bed and ISA, losses |
 | 25 | can I get a tax rebate for travelling to work | Ordinary commuting vs temporary workplaces, mileage relief, what claims are worth |
 

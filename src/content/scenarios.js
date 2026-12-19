@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'is-salary-sacrifice-for-an-electric-car-worth-it-uk': {
+    h2: 'Three drivers, worked through',
+    cases: [
+      { title: 'A £32,000 electric car on a £35,000 salary', body: 'Giving up £400 a month, £4,800 a year, saves £960 of income tax and £384 of NI. The benefit is 4% of £32,000, £1,280, taxed at 20%: £256. The car really costs £3,712 a year, about £309 a month.' },
+      { title: 'A £40,000 electric car on a £60,000 salary', body: 'After the £6,000 sacrifice, income is £54,000, still in the 40% band. The tax and NI saved, less £640 of tax on the benefit, leave a real cost of £4,120 a year, £343 a month.' },
+      { title: 'A £30,000 petrol car emitting 140g/km on a £40,000 salary', body: 'Above 75g/km the benefit is taxed on the higher of the £6,000 given up and the normal value, 34% of £30,000 or £10,200. Tax on that is £2,040, so the real cost is £6,360 a year, more than paying the £6,000 from take-home pay.' },
+    ],
+  },
   'do-i-pay-tax-on-a-gift-of-money-from-parents-uk': {
     h2: 'Three family gifts, worked through',
     cases: [

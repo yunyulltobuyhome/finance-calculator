@@ -10,6 +10,57 @@
 
 export const GUIDES = [
   {
+    slug: 'is-salary-sacrifice-for-an-electric-car-worth-it-uk',
+    title: 'Is Salary Sacrifice for an Electric Car Worth It? Tax Saved by Salary (2026/27) | JoinCalc',
+    h1: 'Is Salary Sacrifice for an Electric Car Worth It?',
+    description: 'An electric car through salary sacrifice is taxed on just 4% of its list price in 2026/27. Giving up £500 a month for a £40,000 car really costs £387 at £40,000, £343 at £70,000.',
+    keywords: 'salary sacrifice electric car, is salary sacrifice electric car worth it, electric car benefit in kind 2026, ev salary sacrifice calculator, company car tax electric 4%, salary sacrifice car higher rate',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'See your take-home pay with a lower salary' },
+    intro: 'For most taxpayers it saves a fifth to a third of the cost, and more for those earning between £100,000 and £125,140. You give up part of your salary, so you pay no income tax or employee National Insurance on that slice. In return you are taxed on the car as a benefit, and for a fully electric car that benefit is only 4% of its list price in 2026/27. GOV.UK keeps this treatment for cars with CO2 emissions of 75g/km or less; for other cars, salary sacrifice loses most of its advantage.',
+    sections: [
+      {
+        h2: 'Why electric cars are treated differently',
+        body: [
+          'Under a salary sacrifice arrangement, a non-cash benefit is normally taxed on the higher of the salary given up and its usual benefit-in-kind value. GOV.UK makes an exception for cars with CO2 emissions of no more than 75g/km: they are always taxed on the normal benefit-in-kind value, which is what keeps an electric car cheap.',
+          'For 2026/27 the appropriate percentage for a zero-emission car is 4% of the list price. Plug-in hybrids with 1 to 50g/km start at 4% with an electric range of 130 miles or more and rise to 16% with a range under 30 miles. Petrol cars reach 37%.',
+        ],
+      },
+      {
+        h2: 'What a £500 a month car really costs',
+        body: ['A £40,000 electric car, with £6,000 a year of salary given up. The benefit is 4% of £40,000, £1,600 a year, taxed at your top rate. Employees pay no National Insurance on the benefit; employers pay Class 1A.'],
+        table: {
+          headers: ['Salary before sacrifice', 'Income tax saved', 'NI saved', 'Tax on the £1,600 benefit', 'Real cost a year', 'A month', 'Saving'],
+          rows: [
+            ['£30,000', '£1,200', '£480', '£320', '£4,640', '£386.67', '22.7%'],
+            ['£40,000', '£1,200', '£480', '£320', '£4,640', '£386.67', '22.7%'],
+            ['£70,000', '£2,400', '£120', '£640', '£4,120', '£343.33', '31.3%'],
+            ['£110,000', '£3,600', '£120', '£960', '£3,240', '£270.00', '46.0%'],
+          ],
+          note: '2026/27 rates for England, Wales and Northern Ireland, standard tax code. At £110,000 the sacrifice also restores personal allowance withdrawn above £100,000.',
+        },
+      },
+      {
+        h2: 'Where the saving comes from',
+        list: [
+          'Basic rate taxpayers save 20% income tax and 8% NI on the salary given up, then pay 20% on the small benefit value.',
+          'Higher rate taxpayers save 40% income tax but only 2% NI, and pay 40% on the benefit.',
+          'Between £100,000 and £125,140, every £2 of salary given up wins back £1 of personal allowance, so the effective saving is much larger.',
+        ],
+        body: ['The figures compare the deal with paying £500 a month from take-home pay. Whether the lease itself is good value, and what insurance, maintenance and charging it includes, is a separate question.'],
+      },
+      {
+        h2: 'Limits on how far it can go',
+        body: [
+          'Salary sacrifice cannot take cash pay under the National Minimum Wage, and employers have to cap deductions to protect it. Arrangements are a change to the employment contract, so switching in and out at will can remove the tax and NI advantage, although GOV.UK allows changes for life events such as marriage, divorce or a partner\'s redundancy or pregnancy.',
+        ],
+      },
+    ],
+    related: ['how-much-car-can-i-afford', 'what-does-1000-in-your-pension-really-cost-uk'],
+  },
+  {
     slug: 'do-i-pay-tax-on-a-gift-of-money-from-parents-uk',
     title: 'Do I Pay Tax on a Gift of Money From My Parents? The 7-Year Rule Explained | JoinCalc',
     h1: 'Do I Pay Tax on a Gift of Money From My Parents?',
