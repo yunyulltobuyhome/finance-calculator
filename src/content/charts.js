@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-capital-gains-tax-on-shares-uk': {
+    after: 1, format: gbp, title: 'Capital Gains Tax on selling pooled shares at £20, £60,000 salary',
+    bars: [
+      { label: '500 shares', value: 240 }, { label: '1,000 shares', value: 1200 },
+      { label: '1,500 shares', value: 2160 }, { label: '2,000 shares', value: 3120, highlight: true },
+    ],
+  },
   'is-salary-sacrifice-for-an-electric-car-worth-it-uk': {
     after: 1, format: gbp, title: 'Real yearly cost of giving up £6,000 for a £40,000 electric car, by salary',
     bars: [

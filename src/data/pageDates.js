@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-19",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/how-much-capital-gains-tax-on-shares-uk/": "2026-12-19",
   "/guides/is-salary-sacrifice-for-an-electric-car-worth-it-uk/": "2026-12-19",
   "/guides/do-i-pay-tax-on-a-gift-of-money-from-parents-uk/": "2026-12-18",
   "/guides/do-pensioners-pay-council-tax-uk/": "2026-12-18",

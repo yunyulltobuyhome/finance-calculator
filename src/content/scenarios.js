@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-capital-gains-tax-on-shares-uk': {
+    h2: 'Three ways to sell the same shares',
+    cases: [
+      { title: 'Selling all 2,000 shares in one tax year on a £60,000 salary', body: 'The gain is £16,000. After the £3,000 allowance, £13,000 is taxed at 24%: £3,120.' },
+      { title: 'Selling 1,000 in March and 1,000 in April', body: 'Each tax year has an £8,000 gain and its own allowance, so each year\'s tax is £1,200: £2,400 in total, £720 less, if the allowance and rates are the same next year.' },
+      { title: 'Moving half to a spouse who earns £20,000 before selling', body: 'The transfer itself is free of Capital Gains Tax. Each then sells 1,000 shares with an £8,000 gain: £1,200 at 24% for the higher earner and £900 at 18% for the other, £2,100 between them.' },
+    ],
+  },
   'is-salary-sacrifice-for-an-electric-car-worth-it-uk': {
     h2: 'Three drivers, worked through',
     cases: [

@@ -10,6 +10,59 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-capital-gains-tax-on-shares-uk',
+    title: 'How Much Capital Gains Tax Do You Pay on Shares in the UK? Pooling, Allowance and Rates | JoinCalc',
+    h1: 'How Much Capital Gains Tax Do You Pay on Shares?',
+    description: 'Gains on shares outside an ISA are taxed at 18% or 24% above a £3,000 allowance. An £8,000 gain costs £900 on a £30,000 salary and £1,200 on £60,000. Cost is the pooled average.',
+    keywords: 'how much is capital gains tax on shares uk, capital gains tax shares 2026, share pooling average cost, selling shares tax uk, cgt on shares calculator, 30 day rule shares',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/capital-gains', label: 'Capital Gains Tax Calculator', cta: 'Work out the tax on your own gain' },
+    intro: 'You pay Capital Gains Tax on the profit from selling shares that are not in an ISA, once your total gains for the tax year pass the £3,000 allowance. The rate is 24% for higher and additional rate taxpayers, and 18% for basic rate taxpayers on the part of the gain that fits in their unused basic rate band. The profit is worked out against the average cost of all the shares you hold in that company, not the price of the particular ones you think you sold.',
+    sections: [
+      {
+        h2: 'What is taxed and what is not',
+        body: [
+          'Shares outside an ISA or PEP, units in unit trusts and certain bonds are covered. Shares held in an ISA, shares in an employer Share Incentive Plan, UK government gilts, Premium Bonds and Qualifying Corporate Bonds are not. Giving shares to a husband, wife, civil partner or charity does not usually trigger the tax; giving them to anyone else is treated as a sale at market value.',
+          'Broker fees and the Stamp Duty Reserve Tax paid when buying come off the gain.',
+        ],
+      },
+      {
+        h2: 'How the cost is averaged',
+        body: [
+          'Shares of the same type in one company are pooled, and each sale takes the average cost. GOV.UK\'s example: 100 shares at 80p and 300 at £1.20 make a pool of 400 costing £440, an average of £1.10, so selling 150 uses a cost of £165. New shares bought in the same company within 30 days of a sale follow special matching rules instead.',
+          'Take an investor who bought 1,000 shares at £10 and later another 1,000 at £14. The pool is 2,000 shares costing £24,000, an average of £12. Selling at £20 a share:',
+        ],
+        table: {
+          headers: ['Shares sold', 'Proceeds', 'Pooled cost', 'Gain', 'Tax, £30,000 salary', 'Tax, £60,000 salary'],
+          rows: [
+            ['500', '£10,000', '£6,000', '£4,000', '£180', '£240'],
+            ['1,000', '£20,000', '£12,000', '£8,000', '£900', '£1,200'],
+            ['1,500', '£30,000', '£18,000', '£12,000', '£1,620', '£2,160'],
+            ['2,000', '£40,000', '£24,000', '£16,000', '£2,340', '£3,120'],
+          ],
+          note: '2026/27 rates and £3,000 allowance, no other gains, no fees. At £30,000 every gain shown fits in the basic rate band, so 18% applies throughout.',
+        },
+      },
+      {
+        h2: 'Using the allowance well',
+        body: [
+          'The £3,000 allowance is per person per tax year. Selling a large holding in two parts either side of 5 April uses two allowances. A married couple or civil partners can move shares between them without Capital Gains Tax, so each can use their own allowance and, if one pays basic rate tax, their 18% band.',
+          'Shares held inside an ISA are outside Capital Gains Tax altogether, whatever the gain.',
+        ],
+      },
+      {
+        h2: 'Reporting the gain',
+        body: [
+          'HMRC does not send a bill. Gains above the allowance are reported either on a Self Assessment return for the tax year after the sale, or through the real time Capital Gains Tax service, which can be used to report by 31 December in the tax year after the sale. Keep contract notes for every purchase and sale, since the pooled cost has to be rebuilt from them.',
+          'Business Asset Disposal Relief can lower the rate on shares in a trading company you work for with at least 5% of the shares and votes, and the Enterprise Investment Scheme and Seed Enterprise Investment Scheme can delay or remove tax where a gain is reinvested in qualifying companies.',
+        ],
+      },
+    ],
+    related: ['how-much-capital-gains-tax-uk', 'do-i-pay-tax-on-crypto-uk'],
+  },
+  {
     slug: 'is-salary-sacrifice-for-an-electric-car-worth-it-uk',
     title: 'Is Salary Sacrifice for an Electric Car Worth It? Tax Saved by Salary (2026/27) | JoinCalc',
     h1: 'Is Salary Sacrifice for an Electric Car Worth It?',
