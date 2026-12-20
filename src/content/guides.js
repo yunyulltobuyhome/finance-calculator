@@ -10,6 +10,58 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-tax-on-a-pension-lump-sum-uk',
+    title: 'How Much Tax Will I Pay on My Pension Lump Sum? By Pot Size (2026/27) | JoinCalc',
+    h1: 'How Much Tax Will I Pay on a Pension Lump Sum?',
+    description: 'The first 25% is tax-free, up to £268,275. The rest is income in the year you take it. Cashing a £100,000 pot in one go costs £22,451 next to a full State Pension; over four years, £14,982.',
+    keywords: 'how much tax will i pay on my pension lump sum, pension lump sum tax uk, 25 tax free lump sum, cashing in pension tax, taking whole pension tax, small pot lump sum',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check the tax on your total income for the year' },
+    intro: 'Usually 25% of a pension pot can be taken tax-free, up to a maximum of £268,275 in total. The other 75% is added to your income for the tax year you take it and taxed at your normal rates, so a large withdrawal can push most of it into the 40% or 45% band. How much you lose therefore depends less on the pot than on how many tax years you spread it over.',
+    sections: [
+      {
+        h2: 'How a lump sum is taxed',
+        list: [
+          'Up to 25% of any pension can be taken tax-free, and that tax-free part does not use up your personal allowance.',
+          'Tax on the rest is taken off by the pension provider before you receive it.',
+          'Pots worth up to £10,000 can usually be taken in one go as a small pot lump sum, 25% of it tax-free if the pension has not been accessed before.',
+          'If all your private pensions are worth £30,000 or less, some schemes, usually defined benefit ones, let you take everything as one lump sum, again 25% tax-free if not already accessed.',
+          'Pensions can usually be taken from 55 at the earliest, depending on the scheme\'s rules.',
+        ],
+      },
+      {
+        h2: 'Tax on cashing in a whole pot',
+        body: ['Someone receiving the full new State Pension of £241.30 a week, £12,547.60 a year, takes a whole pot in one tax year, or spreads it evenly over four tax years with 25% tax-free each time.'],
+        table: {
+          headers: ['Pot', 'Tax-free 25%', 'Taxable 75%', 'Tax if taken in one year', 'Effective rate', 'Tax spread over four years', 'Difference'],
+          rows: [
+            ['£20,000', '£5,000', '£15,000', '£2,995.52', '15.0%', '£2,982.08', '£13.44'],
+            ['£50,000', '£12,500', '£37,500', '£7,495.52', '15.0%', '£7,482.08', '£13.44'],
+            ['£100,000', '£25,000', '£75,000', '£22,451.04', '22.5%', '£14,982.08', '£7,468.96'],
+            ['£200,000', '£50,000', '£150,000', '£59,349.42', '29.7%', '£29,982.08', '£29,367.34'],
+          ],
+          note: '2026/27 rates for England, Wales and Northern Ireland, held level for the four-year column. Effective rate is the tax as a share of the whole pot.',
+        },
+      },
+      {
+        h2: 'Why bigger pots lose so much more',
+        body: [
+          'Up to about £50,000, the taxable three-quarters fits inside the basic rate band on top of a State Pension, so the tax works out at 15% of the pot whether it is taken at once or spread. Beyond that, the extra is taxed at 40%, and once total income passes £100,000 the personal allowance is withdrawn at £1 for every £2, then 45% applies above £125,140. On a £200,000 pot, spreading over four years halves the bill.',
+        ],
+      },
+      {
+        h2: 'Emergency tax and getting it back',
+        body: [
+          'GOV.UK warns that taking a large amount can mean paying tax at a higher rate, and that you could owe extra tax at the end of the tax year. The reverse also happens: if too much tax comes off a flexible withdrawal, HMRC\'s refund route is form P55, for a flexibly accessed pension overpayment, rather than the P50 used by people who stop working.',
+          'Arrears of a pension paid in one go are treated differently: you can ask HMRC to recalculate the tax year by year using a written payment schedule from the provider.',
+        ],
+      },
+    ],
+    related: ['do-i-pay-tax-on-my-state-pension-uk', 'what-does-1000-in-your-pension-really-cost-uk'],
+  },
+  {
     slug: 'can-i-claim-tax-back-for-travelling-to-work-uk',
     title: 'Can I Claim Tax Back for Travelling to Work? Commuting, Temporary Workplaces and the 24-Month Rule | JoinCalc',
     h1: 'Can I Claim Tax Back for Travelling to Work?',

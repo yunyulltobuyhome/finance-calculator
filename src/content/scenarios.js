@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-tax-on-a-pension-lump-sum-uk': {
+    h2: 'Three ways to take a pension, worked through',
+    cases: [
+      { title: 'An £8,000 workplace pension taken as a small pot', body: '£2,000 is tax-free and £6,000 is taxable. Next to the full State Pension, which leaves £22.40 of personal allowance, the tax is £1,195.52, leaving £6,804.48.' },
+      { title: 'A £100,000 pot cashed in one tax year', body: '£25,000 comes tax-free. The other £75,000 takes income to £87,547.60, so £37,277.60 of it is taxed at 40%. The bill is £22,451.04, against £14,982.08 if the same pot were drawn evenly over four years at today\'s rates.' },
+      { title: 'Taking just the tax-free quarter of a £60,000 pot', body: 'GOV.UK\'s own example: £15,000 can be taken tax-free, and the provider taxes the remaining £45,000 only when it is drawn.' },
+    ],
+  },
   'can-i-claim-tax-back-for-travelling-to-work-uk': {
     h2: 'Three journeys, worked through',
     cases: [

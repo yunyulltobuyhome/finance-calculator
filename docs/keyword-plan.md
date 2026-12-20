@@ -58,6 +58,11 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | salary sacrifice electric car | Benefit-in-kind rates for electric cars, tax and NI saved by band |
 | done | how much is capital gains tax on shares UK | Share pooling, the 30-day rule, Bed and ISA, losses |
 | done | can I get a tax rebate for travelling to work | Ordinary commuting vs temporary workplaces, mileage relief, what claims are worth |
+| done | how much tax will I pay on my pension lump sum | 25% tax-free, the rest taxed as income in that year, by pot size, and spreading withdrawals |
+| 27 | how much tax will I pay on 30000 a year self-employed | Income tax and Class 4 by profit, take-home and what to set aside each month |
+| 28 | how much is the state pension | Full new State Pension, amount by qualifying years, deferral |
+| 29 | is universal credit taxable / means tested | Tax-free status, how earnings and savings reduce it |
+| 30 | do I need to tell HMRC about savings interest | When banks report interest, when you must act, worked examples |
 
 Every figure in a new article must come from GOV.UK (fetch and read the page)
 or from the tested calculation engine in src/lib.

@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-tax-on-a-pension-lump-sum-uk': {
+    after: 1, format: gbp, title: 'Tax on cashing in a whole pension pot in one year, with a full State Pension',
+    bars: [
+      { label: '£20,000 pot', value: 2995.52 }, { label: '£50,000 pot', value: 7495.52 },
+      { label: '£100,000 pot', value: 22451.04 }, { label: '£200,000 pot', value: 59349.42, highlight: true },
+    ],
+  },
   'can-i-claim-tax-back-for-travelling-to-work-uk': {
     after: 2, format: gbp, title: 'Tax relief at 20% on 60-mile round trips to a temporary workplace, by days a week',
     bars: [

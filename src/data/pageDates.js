@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-20",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/how-much-tax-on-a-pension-lump-sum-uk/": "2026-12-20",
   "/guides/can-i-claim-tax-back-for-travelling-to-work-uk/": "2026-12-20",
   "/guides/how-much-capital-gains-tax-on-shares-uk/": "2026-12-19",
   "/guides/is-salary-sacrifice-for-an-electric-car-worth-it-uk/": "2026-12-19",
