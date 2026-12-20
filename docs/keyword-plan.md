@@ -57,7 +57,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | salary sacrifice pension calculator | Already answered by what-does-1000-in-your-pension-really-cost-uk |
 | done | salary sacrifice electric car | Benefit-in-kind rates for electric cars, tax and NI saved by band |
 | done | how much is capital gains tax on shares UK | Share pooling, the 30-day rule, Bed and ISA, losses |
-| 25 | can I get a tax rebate for travelling to work | Ordinary commuting vs temporary workplaces, mileage relief, what claims are worth |
+| done | can I get a tax rebate for travelling to work | Ordinary commuting vs temporary workplaces, mileage relief, what claims are worth |
 
 Every figure in a new article must come from GOV.UK (fetch and read the page)
 or from the tested calculation engine in src/lib.

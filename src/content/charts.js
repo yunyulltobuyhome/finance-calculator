@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'can-i-claim-tax-back-for-travelling-to-work-uk': {
+    after: 2, format: gbp, title: 'Tax relief at 20% on 60-mile round trips to a temporary workplace, by days a week',
+    bars: [
+      { label: '1 day', value: 303.6 }, { label: '2 days', value: 607.2 },
+      { label: '3 days', value: 910.8 }, { label: '5 days', value: 1290, highlight: true },
+    ],
+  },
   'how-much-capital-gains-tax-on-shares-uk': {
     after: 1, format: gbp, title: 'Capital Gains Tax on selling pooled shares at £20, £60,000 salary',
     bars: [

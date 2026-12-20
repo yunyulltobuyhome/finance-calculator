@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'can-i-claim-tax-back-for-travelling-to-work-uk': {
+    h2: 'Three journeys, worked through',
+    cases: [
+      { title: 'An 18-month posting to a branch 30 miles away, five days a week', body: 'The posting is expected to last less than 24 months, so the branch is a temporary workplace. 13,800 miles a year gives an approved amount of £6,450; with no mileage paid by the employer, relief is £1,290 at 20%.' },
+      { title: 'A teacher driving to a fortnightly meeting at the education authority', body: 'Each meeting is self-contained, so the trips qualify even though they are regular. At 23 round trips of 40 miles, 920 miles at 55p is £506, worth £101.20 at 20%.' },
+      { title: 'Coming in at weekends to the usual office', body: 'Extra bus fares and meals are still ordinary commuting, because the office is a permanent workplace. Nothing can be claimed, whoever asked for the visit.' },
+    ],
+  },
   'how-much-capital-gains-tax-on-shares-uk': {
     h2: 'Three ways to sell the same shares',
     cases: [

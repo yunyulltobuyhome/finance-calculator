@@ -10,6 +10,57 @@
 
 export const GUIDES = [
   {
+    slug: 'can-i-claim-tax-back-for-travelling-to-work-uk',
+    title: 'Can I Claim Tax Back for Travelling to Work? Commuting, Temporary Workplaces and the 24-Month Rule | JoinCalc',
+    h1: 'Can I Claim Tax Back for Travelling to Work?',
+    description: 'Not for your normal commute. Trips to a temporary workplace qualify, at 55p a mile in 2026/27. Driving 60 miles twice a week to one for a year can be worth £607 at 20%.',
+    keywords: 'can i claim tax rebate for travelling to work, temporary workplace tax relief, 24 month rule travel, ordinary commuting hmrc, mileage tax relief 55p, claim travel expenses employee',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check which tax rate your relief is worth' },
+    intro: 'Not for the journey between home and your normal place of work: HMRC calls that ordinary commuting, and no tax relief is given for it, even if your employer asks you to come in at weekends. Journeys to a temporary workplace are different. You can claim relief on mileage in your own car, at the approved rate of 55p a mile for the first 10,000 miles in 2026/27, or on fares, parking and similar costs, less anything your employer pays you back.',
+    sections: [
+      {
+        h2: 'Permanent and temporary workplaces',
+        body: [
+          'A permanent workplace is somewhere you attend regularly to do your job and that is not temporary. A temporary workplace is somewhere you go only for a task of limited duration or for a temporary purpose, even if you go there regularly. HMRC\'s examples include a weekly safety check at another site and a fortnightly meeting at a regional office: each visit is self-contained, so the travel qualifies.',
+          'Making a stop on the way to work does not turn a commute into a business journey, and neither does an employer asking you to make calls during it. The journey has to be needed to do the job, not arranged for convenience.',
+        ],
+      },
+      {
+        h2: 'The 24-month rule',
+        body: [
+          'A secondment stops being temporary if you spend, or are expected to spend, 40% or more of your working time at that place over a period that lasts or is likely to last more than 24 months. In HMRC\'s examples, an 18-month posting to a branch office qualifies for full relief on home-to-workplace travel, while a posting known from the start to last 28 months does not, because the branch counts as a permanent workplace from day one.',
+          'The test looks at what has happened and what is expected. The 24-month rule only applies where 40% or more of working time is spent at the site; other visits are judged on whether they are for a task of limited duration or a temporary purpose.',
+        ],
+      },
+      {
+        h2: 'What a temporary workplace claim is worth',
+        body: ['A temporary workplace 30 miles from home, 60 miles a round trip, in your own car for 46 weeks of the year. Relief is on the approved mileage amount, less anything the employer pays.'],
+        table: {
+          headers: ['Days a week there', 'Business miles a year', 'Approved amount', 'Relief at 20%', 'Relief at 40%', 'Relief at 20% if employer pays 25p'],
+          rows: [
+            ['1', '2,760', '£1,518.00', '£303.60', '£607.20', '£165.60'],
+            ['2', '5,520', '£3,036.00', '£607.20', '£1,214.40', '£331.20'],
+            ['3', '8,280', '£4,554.00', '£910.80', '£1,821.60', '£496.80'],
+            ['5', '13,800', '£6,450.00', '£1,290.00', '£2,580.00', '£600.00'],
+          ],
+          note: '2026/27 approved rates: 55p a mile for the first 10,000 business miles in a car and 25p after. Five days a week passes 10,000 miles, so 3,800 miles are at 25p.',
+        },
+      },
+      {
+        h2: 'Making the claim',
+        body: [
+          'The mileage rate covers fuel, electricity, vehicle tax, MOT and repairs, so those cannot be claimed on top. HMRC asks for a mileage log with the reason for each journey and the start and end postcodes. For public transport, hotels and meals on work trips, claims need receipts showing the date and the name of the hotel or restaurant.',
+          'Claims can cover the current tax year and the 4 before it, through HMRC\'s online service, or on your Self Assessment return if you file one. If your employer already reimburses travel to your normal workplace, that payment is taxable pay.',
+          'One exception helps commuters: under an employer travel plan, a works bus available to all employees for getting to and from work, or cycles and cycling safety equipment, can be provided without a tax charge.',
+        ],
+      },
+    ],
+    related: ['can-i-claim-tax-back-on-work-expenses-uk', 'how-much-car-can-i-afford'],
+  },
+  {
     slug: 'how-much-capital-gains-tax-on-shares-uk',
     title: 'How Much Capital Gains Tax Do You Pay on Shares in the UK? Pooling, Allowance and Rates | JoinCalc',
     h1: 'How Much Capital Gains Tax Do You Pay on Shares?',
