@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-is-the-state-pension-uk': {
+    h2: 'Three retirements, worked through',
+    cases: [
+      { title: 'Reaching State Pension age with a full record', body: 'The pension is £241.30 a week, paid as £965.20 every 4 weeks, £12,547.60 over a year. It has to be claimed; the first payment arrives within 5 weeks of the chosen start date.' },
+      { title: 'Deferring for a year while still working', body: 'Waiting 52 weeks adds 5.8%, £13.99 a week or £727.48 a year for life. Taking it as a one-off arrears payment instead would give £12,547.60 with no interest.' },
+      { title: 'Deferring for 78 weeks and taking both', body: 'GOV.UK\'s example: the claim can be backdated 12 months for an arrears payment of £12,547.60, and the other 26 weeks add 2.9%, £6.99 a week, to the regular pension.' },
+    ],
+  },
   'how-much-tax-on-a-pension-lump-sum-uk': {
     h2: 'Three ways to take a pension, worked through',
     cases: [

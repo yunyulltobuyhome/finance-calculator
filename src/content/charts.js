@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-is-the-state-pension-uk': {
+    after: 2, format: gbp, title: 'Extra new State Pension a year from deferring, by weeks deferred',
+    bars: [
+      { label: '26 weeks', value: 363.48 }, { label: '52 weeks', value: 727.48 },
+      { label: '104 weeks', value: 1455.48 }, { label: '156 weeks', value: 2182.96, highlight: true },
+    ],
+  },
   'how-much-tax-on-a-pension-lump-sum-uk': {
     after: 1, format: gbp, title: 'Tax on cashing in a whole pension pot in one year, with a full State Pension',
     bars: [

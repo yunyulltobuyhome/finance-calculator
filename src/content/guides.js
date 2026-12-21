@@ -10,6 +10,62 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-is-the-state-pension-uk',
+    title: 'How Much Is the State Pension in 2026/27? Full Rate, Payments and Deferring | JoinCalc',
+    h1: 'How Much Is the State Pension?',
+    description: 'The full new State Pension is £241.30 a week in 2026/27: £965.20 every 4 weeks, £12,547.60 a year. The full basic State Pension is £184.90. Deferring a year adds £13.99 a week.',
+    keywords: 'how much is the state pension, state pension 2026/27, full new state pension amount, state pension per month, basic state pension 2026, deferring state pension',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/pension-credit', label: 'Pension Credit Calculator', cta: 'Check whether Pension Credit would top up a lower State Pension' },
+    intro: 'The full new State Pension is £241.30 a week in 2026/27, which is £12,547.60 over a year. It is paid every 4 weeks, so a full payment is £965.20. People who reached State Pension age before April 2016 are on the older basic State Pension, where the full rate is £184.90 a week. What you actually get depends on your National Insurance record, and it does not arrive automatically: you have to claim it.',
+    sections: [
+      {
+        h2: 'Full rates in weeks, payments and years',
+        table: {
+          headers: ['Pension', 'Who gets it', 'A week', 'Every 4 weeks', 'A year'],
+          rows: [
+            ['New State Pension, full rate', 'Men born on or after 6 April 1951, women on or after 6 April 1953', '£241.30', '£965.20', '£12,547.60'],
+            ['Basic State Pension, full rate', 'Those born before those dates', '£184.90', '£739.60', '£9,614.80'],
+          ],
+          note: '2026/27 rates. The new State Pension rises each year by the highest of earnings growth, prices (CPI) or 2.5%.',
+        },
+      },
+      {
+        h2: 'Why many people get a different amount',
+        body: [
+          'You need at least 10 qualifying years on your National Insurance record to get any new State Pension. Anyone whose record started after April 2016 needs 35 qualifying years for the full rate. A qualifying year can come from working and paying contributions, from National Insurance credits while unemployed, ill, a parent or a carer, or from voluntary contributions.',
+          'People who were contracted out before 2016, paying less into the State Pension and more into a workplace or private pension, usually need more than 35 years for the full rate. Others get more than £241.30 because of a protected payment for Additional State Pension built up under the old rules. A State Pension forecast shows your own figure.',
+        ],
+      },
+      {
+        h2: 'What deferring adds',
+        body: [
+          'Claiming later increases the pension, as long as you defer for at least 9 weeks. Under the new State Pension each 9 weeks adds 1%, just under 5.8% a year, paid for life. Alternatively, up to 52 weeks can be taken as a one-off arrears payment with no interest.',
+        ],
+        table: {
+          headers: ['Weeks deferred', 'Increase', 'Extra a week', 'Extra a year', 'Pension given up'],
+          rows: [
+            ['26', '2.9%', '£6.99', '£363.48', '£6,273.80'],
+            ['52', '5.8%', '£13.99', '£727.48', '£12,547.60'],
+            ['104', '11.6%', '£27.99', '£1,455.48', '£25,095.20'],
+            ['156', '17.4%', '£41.98', '£2,182.96', '£37,642.80'],
+          ],
+          note: 'On the full new State Pension at 2026/27 rates. GOV.UK says it takes over 15 years to get back 52 weeks of deferred full pension, and about a year longer for each further 52 weeks.',
+        },
+      },
+      {
+        h2: 'Getting paid',
+        body: [
+          'The pension is paid every 4 weeks into your account, on a weekday set by the last two digits of your National Insurance number, from Monday for 00 to 19 through to Friday for 80 to 99. The first payment comes no later than 5 weeks after the date you choose. You can claim online with the invitation code from the letter sent before State Pension age, or by phone within 4 months of it.',
+          'You can keep working after claiming, and once over State Pension age you stop paying National Insurance on earnings. Each qualifying year added after 6 April 2016 raises the pension towards the full rate, so a gap found in a forecast is worth looking at before you reach State Pension age.',
+        ],
+      },
+    ],
+    related: ['do-i-pay-tax-on-my-state-pension-uk', 'how-much-tax-on-a-pension-lump-sum-uk'],
+  },
+  {
     slug: 'how-much-tax-on-a-pension-lump-sum-uk',
     title: 'How Much Tax Will I Pay on My Pension Lump Sum? By Pot Size (2026/27) | JoinCalc',
     h1: 'How Much Tax Will I Pay on a Pension Lump Sum?',
