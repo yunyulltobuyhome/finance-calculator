@@ -10,6 +10,72 @@
 
 export const GUIDES = [
   {
+    slug: 'is-universal-credit-taxable-and-means-tested-uk',
+    title: 'Is Universal Credit Taxable? How Earnings and Savings Reduce It (2026/27) | JoinCalc',
+    h1: 'Is Universal Credit Taxable or Means Tested?',
+    description: 'Universal Credit is tax-free but means tested: it falls 55p for every £1 earned, and by £4.35 for every £250 of savings over £6,000. Over £16,000 in savings, you cannot claim.',
+    keywords: 'is universal credit taxable, is universal credit means tested, universal credit 55p taper, universal credit work allowance 2026, universal credit savings limit, universal credit standard allowance 2026',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Work out the wages side of the sum' },
+    intro: 'Universal Credit is not taxable: GOV.UK lists it among the state benefits you do not pay Income Tax on. It is means tested, though. Your payment goes down by 55p for every £1 you earn, beyond a work allowance for some households, and savings over £6,000 cut it further. With more than £16,000 in money, savings and investments, you cannot claim at all.',
+    sections: [
+      {
+        h2: 'What a household starts from',
+        body: ['Each household gets one monthly standard allowance, with extra amounts added for children, disability, caring and housing costs where they apply.'],
+        list: [
+          'A single person under 25 gets £338.58 a month, and one aged 25 or over £424.90.',
+          'A couple gets £528.34 between them if both are under 25, or £666.97 if either is 25 or over.',
+          'Each child adds £303.94 a month, with £47.94 more for a first child born before 6 April 2017.',
+          'Working parents can claim back up to 85% of registered childcare costs, up to £1,071.09 a month for one child and £1,836.16 for two or more.',
+        ],
+      },
+      {
+        h2: 'How earnings reduce it',
+        body: [
+          'There is no limit on hours. For every £1 you earn your payment goes down by 55p, so each extra £100 of earnings leaves you £45 better off. Households with children, or where someone has a health condition that affects their ability to work, get a work allowance first: £710 a month, or £427 if Universal Credit also helps with housing costs.',
+          'Take a single parent aged 25 or over with one child, no housing costs in the claim and so the £710 work allowance. The maximum award is £424.90 plus £303.94, £728.84 a month.',
+        ],
+        table: {
+          headers: ['Monthly earnings', 'Universal Credit', 'Earnings plus Universal Credit'],
+          rows: [
+            ['£0', '£728.84', '£728.84'],
+            ['£500', '£728.84', '£1,228.84'],
+            ['£1,000', '£569.34', '£1,569.34'],
+            ['£1,500', '£294.34', '£1,794.34'],
+            ['£2,000', '£19.34', '£2,019.34'],
+          ],
+          note: 'Uses GOV.UK\'s 55p in every £1 rule on the earnings figure shown. The award is recalculated each monthly assessment period.',
+        },
+      },
+      {
+        h2: 'How savings reduce it',
+        body: ['Up to £6,000 in money, savings and investments has no effect. Between £6,000 and £16,000, the payment falls by £4.35 a month for every £250, with a further £4.35 for any part of £250 left over.'],
+        table: {
+          headers: ['Savings', 'Blocks of £250 over £6,000', 'Monthly reduction'],
+          rows: [
+            ['£6,000', '0', '£0'],
+            ['£7,100', '5 (4 full and 1 part)', '£21.75'],
+            ['£8,000', '8', '£34.80'],
+            ['£10,000', '16', '£69.60'],
+            ['£12,500', '26', '£113.10'],
+            ['£16,000', '40', '£174.00'],
+          ],
+          note: 'Over £16,000 a household cannot claim. A couple\'s savings are counted together.',
+        },
+      },
+      {
+        h2: 'Other income and what else it brings',
+        body: [
+          'Some benefits come off Universal Credit pound for pound, including Carer\'s Allowance and Maternity Allowance, and pension income also reduces it. A couple must claim jointly, and the partner\'s income and savings count. Universal Credit does bring Class 3 National Insurance credits, which count towards the State Pension.',
+          'Payments come monthly and are worked out for each monthly assessment period. Most employers report wages automatically, so the award adjusts on its own when pay changes; self-employed claimants normally report their own monthly earnings.',
+        ],
+      },
+    ],
+    related: ['how-much-can-i-earn-before-paying-national-insurance-uk', 'do-pensioners-pay-council-tax-uk'],
+  },
+  {
     slug: 'how-much-is-the-state-pension-uk',
     title: 'How Much Is the State Pension in 2026/27? Full Rate, Payments and Deferring | JoinCalc',
     h1: 'How Much Is the State Pension?',

@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'is-universal-credit-taxable-and-means-tested-uk': {
+    h2: 'Three claims, worked through',
+    cases: [
+      { title: 'A single person aged 30 earning £500 a month, no children', body: 'With no work allowance, the £424.90 standard allowance falls by 55p for every £1 earned, £275, leaving £149.90 of Universal Credit. None of it is taxed.' },
+      { title: 'The same single parent taking extra hours, from £1,000 to £1,500 a month', body: 'Universal Credit falls from £569.34 to £294.34. The extra £500 of earnings raises total monthly income by £225.' },
+      { title: 'A claimant with £10,000 saved', body: 'That is £4,000 over £6,000, sixteen blocks of £250, so £69.60 a month comes off the payment. Savings of more than £16,000 would end the claim.' },
+    ],
+  },
   'how-much-is-the-state-pension-uk': {
     h2: 'Three retirements, worked through',
     cases: [

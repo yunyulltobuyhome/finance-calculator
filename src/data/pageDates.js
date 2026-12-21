@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-21",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/is-universal-credit-taxable-and-means-tested-uk/": "2026-12-21",
   "/guides/how-much-is-the-state-pension-uk/": "2026-12-21",
   "/guides/how-much-tax-on-a-pension-lump-sum-uk/": "2026-12-20",
   "/guides/can-i-claim-tax-back-for-travelling-to-work-uk/": "2026-12-20",

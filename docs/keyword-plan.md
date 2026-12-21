@@ -61,7 +61,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | how much tax will I pay on my pension lump sum | 25% tax-free, the rest taxed as income in that year, by pot size, and spreading withdrawals |
 | done | how much tax will I pay on 30000 a year self-employed | Already answered by self-assessment-payments-on-account-explained-uk (bill by profit) |
 | done | how much is the state pension | Full new State Pension, amount by qualifying years, deferral |
-| 29 | is universal credit taxable / means tested | Tax-free status, how earnings and savings reduce it |
+| done | is universal credit taxable / means tested | Tax-free status, how earnings and savings reduce it |
 | 30 | do I need to tell HMRC about savings interest | When banks report interest, when you must act, worked examples |
 
 Every figure in a new article must come from GOV.UK (fetch and read the page)

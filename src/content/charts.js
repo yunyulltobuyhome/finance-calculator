@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'is-universal-credit-taxable-and-means-tested-uk': {
+    after: 1, format: gbp, title: 'Universal Credit a month for a single parent with one child, by earnings',
+    bars: [
+      { label: '£0', value: 728.84, highlight: true }, { label: '£500', value: 728.84 },
+      { label: '£1,000', value: 569.34 }, { label: '£1,500', value: 294.34 },
+      { label: '£2,000', value: 19.34 },
+    ],
+  },
   'how-much-is-the-state-pension-uk': {
     after: 2, format: gbp, title: 'Extra new State Pension a year from deferring, by weeks deferred',
     bars: [
