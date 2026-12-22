@@ -10,6 +10,75 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-tax-do-i-pay-on-a-company-car-uk',
+    title: 'How Much Tax Do I Pay on a Company Car? Petrol, Hybrid and Electric (2026/27) | JoinCalc',
+    h1: 'How Much Tax Do I Pay on a Company Car?',
+    description: 'You pay income tax on 4% to 37% of the car\'s price in 2026/27, set by CO2 and electric range. On a £35,000 car that is £280 a year for an electric car at 20%, up to £5,180 for a petrol car at 40%.',
+    keywords: 'how much tax do i pay on a company car, company car tax 2026/27, benefit in kind company car, company car tax petrol, plug in hybrid company car tax, company car tax calculator uk',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check which tax band your salary is in' },
+    intro: 'If you or your family use a company car privately, including for commuting, you pay income tax on its value to you. That value is a percentage of what the car would cost to buy, from 4% for an electric car to 37% for a high-emission petrol car in 2026/27, and it is taxed at your normal rate. Your employer pays Class 1A National Insurance on the benefit; you do not pay National Insurance on it.',
+    sections: [
+      {
+        h2: 'How the taxable value is set',
+        body: [
+          'HMRC sets an appropriate percentage for each car by its CO2 emissions and, for plug-in hybrids with 1 to 50g/km, by how far it can run on electric power alone. That percentage is applied to the car\'s price to give the yearly taxable benefit. The value is reduced if you only have the car part of the year, if it is unavailable for a time, or if you pay something towards its cost.',
+          'Fuel your employer pays for private journeys is taxed separately on top of the car itself.',
+        ],
+      },
+      {
+        h2: 'Tax on a £35,000 company car',
+        body: ['Appropriate percentages for 2026/27 from HMRC\'s tables, applied to a car costing £35,000.'],
+        table: {
+          headers: ['Car', 'Percentage', 'Taxable benefit', 'Tax at 20%', 'Tax at 40%', 'A month at 40%'],
+          rows: [
+            ['Electric, 0g/km', '4%', '£1,400', '£280', '£560', '£46.67'],
+            ['Plug-in hybrid, 130+ miles electric range', '4%', '£1,400', '£280', '£560', '£46.67'],
+            ['Plug-in hybrid, 40 to 69 miles', '10%', '£3,500', '£700', '£1,400', '£116.67'],
+            ['Plug-in hybrid, under 30 miles', '16%', '£5,600', '£1,120', '£2,240', '£186.67'],
+            ['Petrol, 100 to 104g/km', '26%', '£9,100', '£1,820', '£3,640', '£303.33'],
+            ['Petrol, 120 to 124g/km', '30%', '£10,500', '£2,100', '£4,200', '£350.00'],
+            ['Petrol, 150 to 154g/km', '36%', '£12,600', '£2,520', '£5,040', '£420.00'],
+            ['Petrol, 170g/km or more', '37%', '£12,950', '£2,590', '£5,180', '£431.67'],
+          ],
+          note: 'WLTP figures, full-year use, no contribution from the employee and no free fuel. Diesel cars use separate fuel-type rules in HMRC\'s calculator.',
+        },
+      },
+      {
+        h2: 'What changed from last year',
+        body: ['For 2026/27 HMRC raised the percentages for the lowest-emission cars by one point, while cars from 75g/km upwards stayed where they were. On the same £35,000 car the change adds £350 to the taxable benefit in the bands that moved, which is £70 more tax a year at 20% and £140 at 40%. For an electric car the benefit is still only £1,400 a year, so the rise is small in pounds even though it is a third more in percentage terms.'],
+        table: {
+          headers: ['Car', '2025/26', '2026/27', 'Extra tax at 20%', 'Extra tax at 40%'],
+          rows: [
+            ['Electric, 0g/km', '3%', '4%', '£70', '£140'],
+            ['Plug-in hybrid, 40 to 69 miles', '9%', '10%', '£70', '£140'],
+            ['Plug-in hybrid, under 30 miles', '15%', '16%', '£70', '£140'],
+            ['51 to 54g/km', '16%', '17%', '£70', '£140'],
+            ['70 to 74g/km', '20%', '21%', '£70', '£140'],
+            ['75 to 79g/km', '21%', '21%', '£0', '£0'],
+          ],
+          note: 'Petrol and hybrid tables, WLTP, on a car costing £35,000.',
+        },
+      },
+      {
+        h2: 'A catch for new plug-in hybrids',
+        body: [
+          'Some plug-in hybrids registered from 1 January 2025 to 5 April 2028 are taxed as if they emit 1g/km. That applies when the registration certificate shows 51g/km or more, the car has at least 1 mile of electric range, and the certificate does not show Euro 6d-ISC-FCM or Euro 6e in its Euro status. Ask your employer for the electric range, since it decides the percentage.',
+        ],
+      },
+      {
+        h2: 'How the tax is collected and what to tell HMRC',
+        body: [
+          'HMRC normally collects company car tax through your tax code, so it comes off each payslip rather than as a bill. If you get a company car or hand one back, or your employer starts or stops paying for private fuel, you can update the details online and HMRC adjusts your code.',
+          'At the same price, the gap between an electric car and a petrol one is large: on a £35,000 car a higher rate taxpayer pays £46.67 a month for the electric version and £350 for a 120g/km petrol car. Salary sacrifice arrangements follow their own rules, set out in the article on electric car salary sacrifice.',
+        ],
+      },
+    ],
+    related: ['is-salary-sacrifice-for-an-electric-car-worth-it-uk', 'how-much-car-can-i-afford'],
+  },
+  {
     slug: 'is-universal-credit-taxable-and-means-tested-uk',
     title: 'Is Universal Credit Taxable? How Earnings and Savings Reduce It (2026/27) | JoinCalc',
     h1: 'Is Universal Credit Taxable or Means Tested?',

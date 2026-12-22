@@ -62,7 +62,12 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | how much tax will I pay on 30000 a year self-employed | Already answered by self-assessment-payments-on-account-explained-uk (bill by profit) |
 | done | how much is the state pension | Full new State Pension, amount by qualifying years, deferral |
 | done | is universal credit taxable / means tested | Tax-free status, how earnings and savings reduce it |
-| 30 | do I need to tell HMRC about savings interest | When banks report interest, when you must act, worked examples |
+| done | do I need to tell HMRC about savings interest | Already answered by do-i-pay-tax-on-savings-interest-uk (How HMRC collects it) |
+| done | is it worth paying off student loan early UK | Already answered by student-loan-repayments-explained (Should you overpay?) |
+| done | how much tax do I pay on a company car | Petrol, diesel and hybrid benefit-in-kind percentages, tax by list price and band |
+| 33 | how much tax do I pay on dividends from shares UK | £500 allowance, 10.75%, 35.75%, 39.35%, investor examples by salary |
+| 34 | do I need to file a self assessment tax return | Who must, the £1,000 and £2,500 thresholds, Child Benefit charge, deadlines |
+| 35 | how much tax do I pay on overtime | Overtime is taxed as pay, why one big month can look over-taxed, worked months |
 
 Every figure in a new article must come from GOV.UK (fetch and read the page)
 or from the tested calculation engine in src/lib.

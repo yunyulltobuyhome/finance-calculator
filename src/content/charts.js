@@ -5,6 +5,15 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-tax-do-i-pay-on-a-company-car-uk': {
+    after: 1, format: gbp, title: 'Yearly tax at 40% on a £35,000 company car, by type',
+    bars: [
+      { label: 'Electric', value: 560 }, { label: 'Hybrid 40-69 mi', value: 1400 },
+      { label: 'Hybrid under 30 mi', value: 2240 }, { label: 'Petrol 100g', value: 3640 },
+      { label: 'Petrol 120g', value: 4200 }, { label: 'Petrol 150g', value: 5040 },
+      { label: 'Petrol 170g+', value: 5180, highlight: true },
+    ],
+  },
   'is-universal-credit-taxable-and-means-tested-uk': {
     after: 1, format: gbp, title: 'Universal Credit a month for a single parent with one child, by earnings',
     bars: [

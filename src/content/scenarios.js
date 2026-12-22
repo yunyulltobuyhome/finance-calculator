@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-tax-do-i-pay-on-a-company-car-uk': {
+    h2: 'Three company car drivers, worked through',
+    cases: [
+      { title: 'A basic rate taxpayer offered an electric car or a 120g/km petrol car, both £35,000', body: 'The electric car is taxed on £1,400 a year, £280 of tax. The petrol car is taxed on £10,500, £2,100 of tax, £1,820 a year more for the same price.' },
+      { title: 'A higher rate taxpayer with a plug-in hybrid that manages 25 miles on electric', body: 'Under 30 miles of range puts it at 16%: £5,600 of benefit and £2,240 of tax a year at 40%, four times the £560 an electric car at the same price would cost them.' },
+      { title: 'Choosing a hybrid with 70 miles of range instead', body: 'A range of 70 to 129 miles is taxed at 7%, so on £35,000 the benefit falls to £2,450 and the tax at 40% to £980 a year.' },
+    ],
+  },
   'is-universal-credit-taxable-and-means-tested-uk': {
     h2: 'Three claims, worked through',
     cases: [
