@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-22",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/how-much-tax-on-dividends-from-shares-uk/": "2026-12-22",
   "/guides/how-much-tax-do-i-pay-on-a-company-car-uk/": "2026-12-22",
   "/guides/is-universal-credit-taxable-and-means-tested-uk/": "2026-12-21",
   "/guides/how-much-is-the-state-pension-uk/": "2026-12-21",

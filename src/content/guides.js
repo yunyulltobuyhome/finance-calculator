@@ -10,6 +10,59 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-tax-on-dividends-from-shares-uk',
+    title: 'How Much Tax Do I Pay on Dividends From Shares? By Salary (2026/27) | JoinCalc',
+    h1: 'How Much Tax Do I Pay on Dividends From Shares?',
+    description: 'The first £500 is tax-free, then 10.75%, 35.75% or 39.35% by band. £5,000 of dividends costs £483.75 on a £45,000 salary and £1,608.75 on £60,000. ISA dividends are tax-free.',
+    keywords: 'how much tax do i pay on dividends uk, dividend tax rates 2026/27, dividend allowance 500, tax on dividends from shares, do i need to tell hmrc about dividends, dividend tax calculator',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/dividend', label: 'Dividend Income Calculator', cta: 'Work out the tax on your own dividends' },
+    intro: 'Dividends from shares outside an ISA are tax-free up to the £500 dividend allowance, and any that fall within an unused personal allowance are also tax-free. Above that, the rate in 2026/27 is 10.75% in the basic rate band, 35.75% in the higher rate band and 39.35% in the additional rate band. Dividends are added on top of your other income to decide which band they land in, so the same payout can be taxed at two rates.',
+    sections: [
+      {
+        h2: 'How the bands are applied',
+        body: [
+          'Work out your other income first, then add dividends on top. The £500 allowance covers the first £500 of dividends but still uses up that much of the band it sits in. GOV.UK\'s own example: wages of £29,570 and £3,000 of dividends give total income of £32,570, all in the basic rate band. The wages are taxed at 20%, £500 of the dividends at nothing, and £2,500 at 10.75%, which is £268.75.',
+          'At the top end, income over £125,140 is in the additional rate band, so a director or investor already earning £150,000 pays 39.35% on every dividend pound after the allowance: £10,000 of dividends costs £3,738.25. Between £100,000 and £125,140 the personal allowance is also being withdrawn, which makes dividends in that range more expensive than the headline rate suggests.',
+          'Dividends from shares held in an ISA are not taxed at all and do not use the allowance.',
+        ],
+      },
+      {
+        h2: 'Tax on dividends at three salaries',
+        body: ['Dividends received outside an ISA in 2026/27, on top of a salary, England, Wales and Northern Ireland, no savings interest.'],
+        table: {
+          headers: ['Dividends in the year', 'Salary £30,000', 'Salary £45,000', 'Salary £60,000'],
+          rows: [
+            ['£1,000', '£53.75', '£53.75', '£178.75'],
+            ['£2,000', '£161.25', '£161.25', '£536.25'],
+            ['£5,000', '£483.75', '£483.75', '£1,608.75'],
+            ['£10,000', '£1,021.25', '£2,203.75', '£3,396.25'],
+          ],
+          note: 'At £45,000 only £5,270 of the basic rate band is left, so £10,000 of dividends crosses into the 35.75% rate. Income tax on the salary itself is not included.',
+        },
+      },
+      {
+        h2: 'When you need to tell HMRC',
+        list: [
+          'Dividends within the £500 allowance, or covered by an unused personal allowance, do not need reporting.',
+          'Taxable dividends up to £10,000, if you do not file a return, must be reported after 5 April and before 5 October, by asking HMRC to change your tax code or by calling the helpline.',
+          'Over £10,000 of dividends means a Self Assessment return. If you do not normally file one, register by 5 October after the tax year.',
+          'If you already file Self Assessment, dividends go on the return whatever the amount.',
+        ],
+      },
+      {
+        h2: 'Ways the bill gets smaller',
+        body: [
+          'Moving shares into an ISA takes future dividends out of tax entirely. Spouses and civil partners do not usually pay Capital Gains Tax on shares given to each other, which lets a couple hold shares in the name of whoever has more of the £500 allowance and the 10.75% band left.',
+          'A lower earner also benefits from any personal allowance left over. On a £10,000 salary, £2,570 of personal allowance is unused, so £6,000 of dividends is taxed only on £3,430: £500 at nothing and £2,930 at 10.75%, £314.98 in all. The same £6,000 on top of a £60,000 salary would cost £1,966.25, because every pound above the allowance is in the higher rate band.',
+        ],
+      },
+    ],
+    related: ['do-i-pay-tax-on-dividends-from-my-own-company', 'how-much-capital-gains-tax-on-shares-uk'],
+  },
+  {
     slug: 'how-much-tax-do-i-pay-on-a-company-car-uk',
     title: 'How Much Tax Do I Pay on a Company Car? Petrol, Hybrid and Electric (2026/27) | JoinCalc',
     h1: 'How Much Tax Do I Pay on a Company Car?',

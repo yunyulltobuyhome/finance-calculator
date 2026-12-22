@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-tax-on-dividends-from-shares-uk': {
+    h2: 'Three investors, worked through',
+    cases: [
+      { title: '£2,000 of dividends on a £40,000 salary', body: 'The first £500 is covered by the allowance and the other £1,500 is taxed at 10.75%: £161.25. With no tax return, this is reported between 6 April and 5 October and usually collected through the tax code.' },
+      { title: 'A couple deciding whose name the shares go in', body: 'Held by the partner on £60,000, £4,000 of dividends costs £1,251.25. Held by the partner on £20,000, it costs £376.25, all at 10.75%: £875 a year less, and the gift between them does not usually trigger Capital Gains Tax.' },
+      { title: '£12,000 of dividends on a £30,000 salary', body: 'All of it stays within the basic rate band, so £11,500 is taxed at 10.75%: £1,236.25. Being over £10,000, it has to go on a Self Assessment return, with registration by 5 October if this is the first one.' },
+    ],
+  },
   'how-much-tax-do-i-pay-on-a-company-car-uk': {
     h2: 'Three company car drivers, worked through',
     cases: [

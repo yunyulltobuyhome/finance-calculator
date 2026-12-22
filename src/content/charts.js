@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-tax-on-dividends-from-shares-uk': {
+    after: 1, format: gbp, title: 'Tax on £5,000 of dividends, by salary',
+    bars: [
+      { label: '£30,000 salary', value: 483.75 }, { label: '£45,000 salary', value: 483.75 },
+      { label: '£60,000 salary', value: 1608.75, highlight: true },
+    ],
+  },
   'how-much-tax-do-i-pay-on-a-company-car-uk': {
     after: 1, format: gbp, title: 'Yearly tax at 40% on a £35,000 company car, by type',
     bars: [
