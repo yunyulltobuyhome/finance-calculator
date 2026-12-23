@@ -10,6 +10,62 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-is-carers-allowance-uk',
+    title: 'How Much Is Carer\'s Allowance? £86.45 a Week and the £204 Earnings Limit (2026/27) | JoinCalc',
+    h1: 'How Much Is Carer\'s Allowance?',
+    description: 'Carer\'s Allowance is £86.45 a week, £4,495.40 a year, for 35+ hours of care. Earn over £204 a week after tax and expenses and it stops entirely. It is taxable.',
+    keywords: 'how much is carers allowance, carers allowance per week 2026, carers allowance earnings limit, is carers allowance taxable, carers allowance and state pension, carers allowance a month',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check your weekly pay after tax and NI' },
+    intro: 'Carer\'s Allowance is £86.45 a week, £345.80 every 4 weeks or £4,495.40 over a year. You can get it if you care for someone for at least 35 hours a week and they get a qualifying disability benefit, and you do not have to be related to them or live with them. It is taxable if your total income is over the personal allowance, and it stops altogether if your earnings go over £204 a week.',
+    sections: [
+      {
+        h2: 'Who can claim',
+        list: [
+          'You are 16 or over and care for someone at least 35 hours a week.',
+          'They get a qualifying benefit, such as the daily living part of Personal Independence Payment, the middle or highest care rate of Disability Living Allowance, or Attendance Allowance.',
+          'You are not in full-time education or studying 21 hours a week or more.',
+          'Your earnings are £204 or less a week after tax, National Insurance and expenses.',
+          'You normally live in England or Wales; in Scotland the equivalent is Carer Support Payment.',
+        ],
+        body: ['Only one person can claim for the same cared-for person, and caring for two people does not double it. A claim can be backdated up to 3 months.'],
+      },
+      {
+        h2: 'The earnings limit is a cliff',
+        body: [
+          'The £204 test is all or nothing: earnings even £1 over the limit mean no Carer\'s Allowance, not a smaller amount. But earnings are measured after tax, National Insurance and allowable expenses, and the expenses include half of your pension contributions, work equipment, travel between workplaces your employer does not pay for, and paid care for the disabled person or your children of up to half your earnings.',
+        ],
+        table: {
+          headers: ['Weekly earnings after tax and NI', 'Pension contributions', 'Earnings counted', 'Eligible', 'Carer\'s Allowance a year'],
+          rows: [
+            ['£180', '£0', '£180', 'Yes', '£4,495.40'],
+            ['£204', '£0', '£204', 'Yes', '£4,495.40'],
+            ['£214', '£0', '£214', 'No', '£0'],
+            ['£214', '£20', '£204', 'Yes', '£4,495.40'],
+          ],
+          note: 'Half of the £20 pension contribution, £10, counts as an expense. Pension income, and money from someone you live with towards living costs, do not count as earnings.',
+        },
+      },
+      {
+        h2: 'Tax and the State Pension',
+        body: [
+          'Carer\'s Allowance counts as taxable income. Someone earning £204 a week, £10,608 a year, plus £4,495.40 of Carer\'s Allowance has total income of £15,103.40, so £2,533.40 is over the £12,570 personal allowance and £506.68 of tax is due at 20%. On £150 a week of earnings the total is £12,295.40, under the allowance, and no tax is due.',
+          'You cannot get the full amount of both Carer\'s Allowance and the State Pension. If your State Pension is £86.45 a week or more, no Carer\'s Allowance is paid.',
+        ],
+      },
+      {
+        h2: 'What else comes with it',
+        body: [
+          'Each week of Carer\'s Allowance brings a Class 1 National Insurance credit, which protects the State Pension record and helps with some other benefits. On Universal Credit, the payment is deducted pound for pound, though a carer element may be added. The person being cared for may lose a severe disability premium or an extra amount in Pension Credit when someone claims Carer\'s Allowance for them, so it is worth checking first.',
+          'Payments can be weekly in advance or every 4 weeks. Carers may also be able to get help from their local council, a Council Tax Reduction, Universal Credit on a low income, or Pension Credit if over working age, alongside or instead of Carer\'s Allowance.',
+        ],
+      },
+    ],
+    related: ['is-universal-credit-taxable-and-means-tested-uk', 'how-much-is-the-state-pension-uk'],
+  },
+  {
     slug: 'do-i-need-to-file-a-self-assessment-tax-return-uk',
     title: 'Do I Need to File a Self Assessment Tax Return? Who Must, and What Late Costs | JoinCalc',
     h1: 'Do I Need to File a Self Assessment Tax Return?',

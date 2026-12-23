@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-is-carers-allowance-uk': {
+    h2: 'Three carers, worked through',
+    cases: [
+      { title: 'Caring full time with no paid work', body: 'Carer\'s Allowance of £4,495.40 a year is under the £12,570 personal allowance, so no tax is due, and every week brings a Class 1 National Insurance credit.' },
+      { title: 'A part-time job paying £214 a week after tax', body: 'On its own that is over the £204 limit, so nothing is paid. Paying £20 a week into a workplace pension lets £10 count as an expense, bringing counted earnings to £204 and the full £86.45 back.' },
+      { title: 'Paying for childcare while at work', body: 'GOV.UK\'s example: earnings of £100 a week and £60 a week of childcare. Care costs of up to half the earnings count, so £50 comes off, and only £50 of earnings is counted.' },
+    ],
+  },
   'do-i-need-to-file-a-self-assessment-tax-return-uk': {
     h2: 'Three people checking whether they need a return',
     cases: [
