@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-need-to-file-a-self-assessment-tax-return-uk': {
+    h2: 'Three people checking whether they need a return',
+    cases: [
+      { title: 'An employee who made £1,800 selling handmade goods online', body: 'That is self-employment income over the £1,000 trading allowance, so a return is needed. If it is the first one, they register by 5 October after the tax year and file online by 31 January.' },
+      { title: 'A homeowner renting out a parking space', body: 'At £900 a year the income is within the £1,000 property allowance and nothing needs doing. At £1,800 it falls between £1,000 and £2,500, where GOV.UK says to contact the Income Tax helpline rather than file automatically.' },
+      { title: 'A return with £2,000 of tax due, filed seven months late', body: 'The filing penalties come to £1,300: £100 at once, £900 of daily penalties after 3 months, and £300 at 6 months because 5% of £2,000 is only £100. Late payment penalties and interest come on top if the tax was also paid late.' },
+    ],
+  },
   'how-much-tax-on-dividends-from-shares-uk': {
     h2: 'Three investors, worked through',
     cases: [

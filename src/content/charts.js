@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-need-to-file-a-self-assessment-tax-return-uk': {
+    after: 2, format: gbp, title: 'Late filing penalties on a return with £10,000 of tax due',
+    bars: [
+      { label: 'Up to 3 months', value: 100 }, { label: '6 months, before charge', value: 1000 },
+      { label: 'Just over 6 months', value: 1500 }, { label: 'Just over 12 months', value: 2000, highlight: true },
+    ],
+  },
   'how-much-tax-on-dividends-from-shares-uk': {
     after: 1, format: gbp, title: 'Tax on £5,000 of dividends, by salary',
     bars: [

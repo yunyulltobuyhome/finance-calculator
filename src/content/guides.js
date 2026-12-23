@@ -10,6 +10,61 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-need-to-file-a-self-assessment-tax-return-uk',
+    title: 'Do I Need to File a Self Assessment Tax Return? Who Must, and What Late Costs | JoinCalc',
+    h1: 'Do I Need to File a Self Assessment Tax Return?',
+    description: 'Yes if you earned over £1,000 self-employed, had over £2,500 of other untaxed income, owed CGT or the Child Benefit charge. Six months late costs at least £1,300, even with no tax due.',
+    keywords: 'do i need to file a self assessment tax return, who needs to do a tax return uk, self assessment 1000 trading allowance, 2500 untaxed income tax return, register for self assessment 5 october, late tax return penalty',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/self-employed', label: 'Self-Employed Tax Calculator', cta: 'Estimate the tax a return would show' },
+    intro: 'Tax on wages and pensions is usually taken automatically, so many people never need a tax return. You must file one if, in the tax year, you earned more than £1,000 as a sole trader, received more than £2,500 of other untaxed income, had Capital Gains Tax to pay, or owe the High Income Child Benefit Charge and do not pay it through your tax code. If you have never filed before, you must tell HMRC by 5 October after the tax year ends.',
+    sections: [
+      {
+        h2: 'The situations that mean a return',
+        list: [
+          'Self-employed income over £1,000 before expenses, the trading allowance.',
+          'More than £2,500 of other untaxed income, such as rent or tips. Rental income between £1,000 and £2,500 means calling the Income Tax helpline instead.',
+          'A partner in a business partnership.',
+          'Capital Gains Tax to pay on something you sold or gave away.',
+          'The High Income Child Benefit Charge, unless you pay it through PAYE.',
+          'An off-payroll worker repaying a student or postgraduate loan.',
+          'HMRC has asked you to send one.',
+        ],
+        body: ['Untaxed savings interest, dividends and foreign income can also mean a return, depending on the amounts. Dividends over £10,000, for example, always need one, and taxable dividends under that can instead be reported to HMRC by 5 October so they are collected through your tax code. Non-UK residents with taxable UK income, and anyone claiming relief on community investments or some venture capital schemes, may also need to file.'],
+      },
+      {
+        h2: 'The dates for 2025/26 income',
+        body: [
+          'For the tax year that ended on 5 April 2026, first-time filers had to register by 5 October 2026. Paper returns were due by 31 October 2026. Online returns and the tax owed are due by 11:59pm on 31 January 2027, and filing online by 30 December 2026 lets a bill be collected through your tax code instead. Register after 5 October and HMRC gives you 3 months from its letter to file, but the payment date stays 31 January.',
+        ],
+      },
+      {
+        h2: 'What a late return costs',
+        body: ['Late filing penalties apply even when no tax is due. The daily penalty runs from 3 months late at £10 a day, up to £900. At 6 and 12 months a further 5% of the tax due or £300 is added each time, whichever is greater.'],
+        table: {
+          headers: ['Tax due on the return', 'Up to 3 months late', '6 months late, before the 6-month charge', 'Just over 6 months', 'Just over 12 months'],
+          rows: [
+            ['£0', '£100', '£1,000', '£1,300', '£1,600'],
+            ['£400', '£100', '£1,000', '£1,300', '£1,600'],
+            ['£2,000', '£100', '£1,000', '£1,300', '£1,600'],
+            ['£10,000', '£100', '£1,000', '£1,500', '£2,000'],
+          ],
+          note: 'Filing penalties only, assuming the full 90 days of daily penalties. Paying late adds separate penalties of 5% of the unpaid tax at 30 days, 6 months and 12 months, plus interest. An appeal is possible with a reasonable excuse.',
+        },
+      },
+      {
+        h2: 'Reasons to file when you do not have to',
+        body: [
+          'A return can still be useful. It can prove self-employment, for example for Tax-Free Childcare or Maternity Allowance, let you pay voluntary National Insurance, or claim relief on maintenance payments. If you stop needing to file, tell HMRC as soon as possible: it needs time to review the request before the 31 January deadline, and you may get a penalty if you do not tell it early enough.',
+          'Sole traders and landlords should also check Making Tax Digital for Income Tax: it applies where self-employment and property income before expenses may be over £20,000 for 2026/27, after thresholds of £50,000 and £30,000 in the two years before.',
+        ],
+      },
+    ],
+    related: ['self-assessment-payments-on-account-explained-uk', 'do-i-pay-tax-on-side-hustle-income-uk'],
+  },
+  {
     slug: 'how-much-tax-on-dividends-from-shares-uk',
     title: 'How Much Tax Do I Pay on Dividends From Shares? By Salary (2026/27) | JoinCalc',
     h1: 'How Much Tax Do I Pay on Dividends From Shares?',

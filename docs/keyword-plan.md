@@ -66,7 +66,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | is it worth paying off student loan early UK | Already answered by student-loan-repayments-explained (Should you overpay?) |
 | done | how much tax do I pay on a company car | Petrol, diesel and hybrid benefit-in-kind percentages, tax by list price and band |
 | done | how much tax do I pay on dividends from shares UK | £500 allowance, 10.75%, 35.75%, 39.35%, investor examples by salary |
-| 34 | do I need to file a self assessment tax return | Who must, the £1,000 and £2,500 thresholds, Child Benefit charge, deadlines |
+| done | do I need to file a self assessment tax return | Who must, the £1,000 and £2,500 thresholds, Child Benefit charge, deadlines |
 | 35 | how much tax do I pay on overtime | Overtime is taxed as pay, why one big month can look over-taxed, worked months |
 
 Every figure in a new article must come from GOV.UK (fetch and read the page)
