@@ -70,7 +70,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | how much tax do I pay on overtime | Already answered by do-i-pay-tax-on-a-bonus-uk (the bonus month section applies to overtime) |
 | done | how much is carers allowance per week | Weekly rate, the earnings limit, taxable status, overlap with the State Pension |
 | done | attendance allowance rates | Lower and higher weekly rates, tax-free and not means tested, what it unlocks |
-| 38 | is PIP taxable / means tested | Tax-free, not means tested, rates by component, worked totals |
+| done | is PIP taxable / means tested | Tax-free, not means tested, rates by component, worked totals |
 | 39 | do I pay tax on lottery or gambling winnings UK | Winnings tax-free, tax on interest and gifts made from them |
 | 40 | do I pay tax on premium bonds | Prizes tax-free; compared with taxable savings interest by tax band |
 

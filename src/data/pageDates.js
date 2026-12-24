@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-24",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/is-pip-taxable-and-means-tested-uk/": "2026-12-24",
   "/guides/attendance-allowance-rates-uk/": "2026-12-24",
   "/guides/how-much-is-carers-allowance-uk/": "2026-12-23",
   "/guides/do-i-need-to-file-a-self-assessment-tax-return-uk/": "2026-12-23",

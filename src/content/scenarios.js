@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'is-pip-taxable-and-means-tested-uk': {
+    h2: 'Three PIP awards, worked through',
+    cases: [
+      { title: 'A full-time worker on £45,000 with a long-term condition', body: 'Awarded the lower daily living rate only, they get £76.70 a week, £3,988.40 a year. Their salary has no effect on it, and none of it is added to their taxable income.' },
+      { title: 'Lower daily living and higher mobility', body: '£76.70 plus £80 is £156.70 a week, paid as £626.80 every 4 weeks, £8,148.40 a year. The higher mobility rate can also open the Motability Scheme.' },
+      { title: 'Both parts at the higher rate, with £30,000 in savings', body: 'The award is £194.60 a week, £10,119.20 a year, and the savings make no difference to it.' },
+    ],
+  },
   'attendance-allowance-rates-uk': {
     h2: 'Three claims, worked through',
     cases: [

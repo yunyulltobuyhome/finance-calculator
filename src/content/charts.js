@@ -5,6 +5,15 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'is-pip-taxable-and-means-tested-uk': {
+    after: 0, format: gbp, title: 'PIP a year by combination of rates, 2026/27',
+    bars: [
+      { label: 'Mobility lower only', value: 1575.6 }, { label: 'Daily living lower only', value: 3988.4 },
+      { label: 'Mobility higher only', value: 4160 }, { label: 'Both lower', value: 5564 },
+      { label: 'Daily higher only', value: 5959.2 }, { label: 'Daily higher, mobility lower', value: 7534.8 },
+      { label: 'Daily lower, mobility higher', value: 8148.4 }, { label: 'Both higher', value: 10119.2, highlight: true },
+    ],
+  },
   'attendance-allowance-rates-uk': {
     after: 2, format: gbp, title: 'Yearly gain from lower-rate Attendance Allowance with Pension Credit, single pensioner, by other weekly income',
     bars: [

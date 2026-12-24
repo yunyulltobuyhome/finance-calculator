@@ -10,6 +10,62 @@
 
 export const GUIDES = [
   {
+    slug: 'is-pip-taxable-and-means-tested-uk',
+    title: 'Is PIP Taxable or Means Tested? 2026/27 Rates and Every Combination | JoinCalc',
+    h1: 'Is PIP Taxable or Means Tested?',
+    description: 'Neither. PIP is tax-free and not affected by income or savings, and you can work while getting it. In 2026/27 it pays £30.30 to £194.60 a week, up to £10,119.20 a year.',
+    keywords: 'is pip taxable, is pip means tested, pip rates 2026/27, pip daily living rate, pip mobility rate, can you work and get pip',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Work out your pay alongside PIP' },
+    intro: 'No on both counts. Personal Independence Payment is tax-free, and the amount is not affected by your income or savings, so you can get it while working and with money in the bank. What decides it is how difficult you find everyday tasks and getting around because of a long-term condition, which sets the rate of each of its two parts.',
+    sections: [
+      {
+        h2: 'The two parts and their rates',
+        body: ['PIP has a daily living part, for help with things like preparing food, washing, dressing, managing medicines or money, and a mobility part, for planning and following a route or physically moving around. Each has a lower and a higher weekly rate in 2026/27, and you can get one part or both.'],
+        table: {
+          headers: ['Daily living', 'Mobility', 'A week', 'Every 4 weeks', 'A year'],
+          rows: [
+            ['None', 'Lower', '£30.30', '£121.20', '£1,575.60'],
+            ['None', 'Higher', '£80.00', '£320.00', '£4,160.00'],
+            ['Lower', 'None', '£76.70', '£306.80', '£3,988.40'],
+            ['Lower', 'Lower', '£107.00', '£428.00', '£5,564.00'],
+            ['Lower', 'Higher', '£156.70', '£626.80', '£8,148.40'],
+            ['Higher', 'None', '£114.60', '£458.40', '£5,959.20'],
+            ['Higher', 'Lower', '£144.90', '£579.60', '£7,534.80'],
+            ['Higher', 'Higher', '£194.60', '£778.40', '£10,119.20'],
+          ],
+          note: 'PIP is usually paid every 4 weeks. The daily living rates are £76.70 and £114.60; the mobility rates are £30.30 and £80.',
+        },
+      },
+      {
+        h2: 'Why it is neither taxed nor means tested',
+        body: [
+          'GOV.UK lists Personal Independence Payment among the state benefits that are not subject to Income Tax, and states that the amount you get is not affected by your income or savings. PIP can be paid alongside every other benefit except Armed Forces Independence Payment, although Constant Attendance Allowance reduces the daily living part and War Pensioners\' Mobility Supplement replaces the mobility part.',
+          'Because income and savings are ignored, a pay rise or a large savings balance does not reduce it. Changes in how your condition affects you do have to be reported straight away.',
+        ],
+      },
+      {
+        h2: 'Who can claim',
+        list: [
+          'You are 16 or over with a long-term physical or mental health condition or disability.',
+          'You have difficulty with everyday tasks or getting around, and expect that to last at least 12 months from when it started.',
+          'You are usually under State Pension age for a new claim; older people claim Attendance Allowance instead, unless they had PIP in the last 12 months.',
+          'You live in England or Wales; in Scotland the equivalent is Adult Disability Payment.',
+        ],
+        body: ['A physical disability is not needed for the mobility part: difficulty getting around because of a cognitive or mental health condition can qualify.', 'A claim starts with a call to the PIP new claims line, followed by a form about how the condition affects you, online or by post. If more information is needed there is an assessment with a health professional, at a centre, at home, by phone or by video, which usually takes about an hour and is recorded unless you ask otherwise. You can bring someone with you, and a decision letter then sets out the rate, the first payment date and when the claim will be reviewed.'],
+      },
+      {
+        h2: 'What PIP can lead to',
+        body: [
+          'The mobility part can bring a Blue Badge and a vehicle tax discount or exemption, and the higher mobility rate can give access to the Motability Scheme. Either part qualifies for a Disabled Persons Railcard, and councils may offer Council Tax and bus discounts. Someone who cares for you may be able to claim Carer\'s Allowance or Carer\'s Credit. First awards last between 9 months and 10 years, depending on whether your needs are likely to change.',
+        ],
+      },
+    ],
+    related: ['attendance-allowance-rates-uk', 'how-much-is-carers-allowance-uk'],
+  },
+  {
     slug: 'attendance-allowance-rates-uk',
     title: 'Attendance Allowance Rates 2026/27: £76.70 or £114.60 a Week, and What It Unlocks | JoinCalc',
     h1: 'How Much Is Attendance Allowance?',
