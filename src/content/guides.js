@@ -10,6 +10,66 @@
 
 export const GUIDES = [
   {
+    slug: 'attendance-allowance-rates-uk',
+    title: 'Attendance Allowance Rates 2026/27: £76.70 or £114.60 a Week, and What It Unlocks | JoinCalc',
+    h1: 'How Much Is Attendance Allowance?',
+    description: 'Attendance Allowance is £76.70 or £114.60 a week, tax-free and not means tested. It can also add £86.05 a week to Pension Credit, worth up to £8,463 a year combined for a single pensioner.',
+    keywords: 'attendance allowance rates 2026, how much is attendance allowance, is attendance allowance means tested, attendance allowance pension credit, attendance allowance higher rate, attendance allowance taxable',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/pension-credit', label: 'Pension Credit Calculator', cta: 'Check whether Attendance Allowance brings Pension Credit' },
+    intro: 'Attendance Allowance is £76.70 a week at the lower rate and £114.60 at the higher rate in 2026/27. It is for people over State Pension age whose disability or health condition means they need help with personal care or supervision, and it is not means tested: earnings and savings make no difference. It is also tax-free, and for many pensioners its biggest value is what it unlocks, including an extra £86.05 a week in Pension Credit.',
+    sections: [
+      {
+        h2: 'The two rates',
+        table: {
+          headers: ['Rate', 'Level of help needed', 'A week', 'Every 4 weeks', 'A year'],
+          rows: [
+            ['Lower', 'Frequent help or constant supervision during the day, or supervision at night', '£76.70', '£306.80', '£3,988.40'],
+            ['Higher', 'Help or supervision both day and night, or nearing the end of life', '£114.60', '£458.40', '£5,959.20'],
+          ],
+          note: 'It does not cover mobility needs, and you do not need a carer to claim. If you also get Constant Attendance Allowance, Attendance Allowance is reduced by that amount.',
+        },
+      },
+      {
+        h2: 'Who qualifies',
+        list: [
+          'You have reached State Pension age.',
+          'You have a physical disability, including sensory disability such as blindness, a mental disability including learning difficulties, or a health condition.',
+          'It is severe enough that you need help caring for yourself, or supervision for your own or someone else\'s safety.',
+          'You have needed that help for at least 6 months, unless you are nearing the end of life, where claims are faster and paid at the higher rate.',
+          'You do not already get Disability Living Allowance, Personal Independence Payment or a similar benefit, and you live in England or Wales; Scotland has Pension Age Disability Payment instead.',
+        ],
+      },
+      {
+        h2: 'The Pension Credit effect',
+        body: [
+          'Pension Credit tops up weekly income to £238 for a single person. Someone who gets Attendance Allowance could get an extra £86.05 a week added to that amount for severe disability, and Attendance Allowance itself does not count as income. For a single pensioner, the combined gain can be far larger than the allowance alone.',
+          'Take someone whose only income is the full new State Pension of £241.30 a week. That is just over the £238 Pension Credit level, so on its own it brings no Pension Credit. With Attendance Allowance at the lower rate, the threshold rises to £324.05, giving £82.75 a week of Pension Credit on top of the £76.70 allowance. At the higher rate the combined gain is £197.35 a week, £10,262.20 a year.',
+        ],
+        table: {
+          headers: ['Other weekly income', 'Pension Credit before', 'Pension Credit after', 'Gain a week with lower-rate Attendance Allowance', 'Gain a year'],
+          rows: [
+            ['£180.00', '£58.00', '£144.05', '£162.75', '£8,463.00'],
+            ['£241.30 (full new State Pension)', '£0', '£82.75', '£159.45', '£8,291.40'],
+            ['£280.00', '£0', '£44.05', '£120.75', '£6,279.00'],
+            ['£324.05', '£0', '£0', '£76.70', '£3,988.40'],
+          ],
+          note: 'Guarantee Credit only, single person, assuming the £86.05 severe disability amount applies. GOV.UK says it could be paid; other conditions can apply, and savings and housing costs change the figures.',
+        },
+      },
+      {
+        h2: 'Other help it can bring',
+        body: [
+          'Getting Attendance Allowance can also mean more Housing Benefit or Council Tax Reduction, and a carer who looks after you for at least 35 hours a week may be able to claim Carer\'s Allowance. Your circumstances must be reported if the help you need changes, if you go into hospital or a care home, or if a doctor says you may have 12 months or less to live.',
+          'You can apply online or by post, with your National Insurance number, details of your condition and your GP surgery. Because the allowance is not means tested, having savings, a private pension or a working partner is no reason not to claim, and it is not taxed.',
+        ],
+      },
+    ],
+    related: ['how-much-is-carers-allowance-uk', 'do-pensioners-pay-council-tax-uk'],
+  },
+  {
     slug: 'how-much-is-carers-allowance-uk',
     title: 'How Much Is Carer\'s Allowance? £86.45 a Week and the £204 Earnings Limit (2026/27) | JoinCalc',
     h1: 'How Much Is Carer\'s Allowance?',

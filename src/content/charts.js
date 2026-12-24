@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'attendance-allowance-rates-uk': {
+    after: 2, format: gbp, title: 'Yearly gain from lower-rate Attendance Allowance with Pension Credit, single pensioner, by other weekly income',
+    bars: [
+      { label: '£180.00', value: 8463 }, { label: '£241.30', value: 8291.4, highlight: true },
+      { label: '£280.00', value: 6279 }, { label: '£324.05', value: 3988.4 },
+    ],
+  },
   'do-i-need-to-file-a-self-assessment-tax-return-uk': {
     after: 2, format: gbp, title: 'Late filing penalties on a return with £10,000 of tax due',
     bars: [

@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'attendance-allowance-rates-uk': {
+    h2: 'Three claims, worked through',
+    cases: [
+      { title: 'A pensioner on the full State Pension who needs help washing and dressing', body: 'The lower rate adds £76.70 a week. If the £86.05 severe disability amount applies, Pension Credit of £82.75 a week follows as well: £159.45 a week, £8,291.40 a year, all of it tax-free.' },
+      { title: 'A pensioner with £40,000 of savings and a good private pension', body: 'Savings and income make no difference to Attendance Allowance, so the lower rate is still £3,988.40 a year. Pension Credit is a separate, means-tested question.' },
+      { title: 'Help needed both day and night', body: 'The higher rate is £114.60 a week, £5,959.20 a year. A partner or relative caring at least 35 hours a week may then be able to claim Carer\'s Allowance.' },
+    ],
+  },
   'how-much-is-carers-allowance-uk': {
     h2: 'Three carers, worked through',
     cases: [
