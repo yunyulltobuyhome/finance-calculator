@@ -10,6 +10,72 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-tax-on-premium-bonds-uk',
+    title: 'Do I Pay Tax on Premium Bonds? Prizes Compared With Taxable Savings (2026/27) | JoinCalc',
+    h1: 'Do I Pay Tax on Premium Bond Prizes?',
+    description: 'No. Premium Bond prizes are free of Income Tax and Capital Gains Tax. A tax-free 4% is worth the same as 5% taxable at 20%, 6.67% at 40% and 7.27% at 45%, once savings allowances are used.',
+    keywords: 'do i pay tax on premium bonds, are premium bond prizes taxable, premium bonds vs savings account tax, premium bonds higher rate taxpayer, personal savings allowance premium bonds, premium bond winnings tax',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/compound', label: 'Compound Interest Calculator', cta: 'Compare savings growth at different rates' },
+    intro: 'No. GOV.UK lists Premium Bond wins among the income you do not pay Income Tax on, and Premium Bonds are outside Capital Gains Tax. Because prizes are not savings interest, they do not use up your Personal Savings Allowance. Whether that makes them better than a savings account depends on your tax band and on how much interest you already earn, because ordinary interest is also tax-free up to your allowances.',
+    sections: [
+      {
+        h2: 'When the tax-free status matters',
+        body: [
+          'Ordinary savings interest is taxed only above your allowances: a £1,000 Personal Savings Allowance for basic rate taxpayers, £500 for higher rate taxpayers and nothing for additional rate taxpayers, plus up to £5,000 under the starting rate for savings if your other income is low. Until your interest passes those amounts, a savings account is effectively tax-free too.',
+          'The table shows how much you could hold in a taxable account before the Personal Savings Allowance runs out, at three interest rates.',
+        ],
+        table: {
+          headers: ['Interest rate', 'Basic rate taxpayer (£1,000)', 'Higher rate taxpayer (£500)', 'Additional rate taxpayer (£0)'],
+          rows: [
+            ['3%', '£33,333', '£16,667', '£0'],
+            ['4%', '£25,000', '£12,500', '£0'],
+            ['5%', '£20,000', '£10,000', '£0'],
+          ],
+          note: 'Savings that earn exactly the allowance in a year, ignoring the starting rate for savings. Interest from all accounts is added together.',
+        },
+      },
+      {
+        h2: 'What a tax-free return is worth',
+        body: ['Once interest is over your allowance, every extra pound is taxed at your top rate. To match a tax-free return, a taxable account has to pay more.'],
+        table: {
+          headers: ['Tax-free return', 'Taxable rate needed at 20%', 'At 40%', 'At 45%'],
+          rows: [
+            ['3.0%', '3.75%', '5.00%', '5.45%'],
+            ['3.5%', '4.38%', '5.83%', '6.36%'],
+            ['4.0%', '5.00%', '6.67%', '7.27%'],
+          ],
+          note: 'Applies only to savings whose interest is already above the allowances. Premium Bond returns are prizes, not interest, so what any one holder receives varies.',
+        },
+      },
+      {
+        h2: 'Who benefits most',
+        list: [
+          'Additional rate taxpayers, who have no Personal Savings Allowance, so every pound of ordinary interest is taxed at 45%.',
+          'Higher rate taxpayers with more than a few thousand pounds already earning interest above the £500 allowance.',
+          'Basic rate taxpayers only once their interest passes £1,000 a year; under that, a savings account paying more is simply better.',
+        ],
+        body: ['ISAs offer another route to tax-free interest, and interest in some National Savings and Investments products is also not taxed.'],
+      },
+      {
+        h2: '£40,000 in a 4% account, by tax band',
+        body: ['To see the effect in pounds, take £40,000 in an ordinary account paying 4%, £1,600 of interest a year, with no other savings income. The net figure is the tax-free return a Premium Bond holding would need to deliver to match it.'],
+        table: {
+          headers: ['Tax band', 'Personal Savings Allowance', 'Tax on £1,600 of interest', 'Interest kept', 'Net return'],
+          rows: [
+            ['Basic rate', '£1,000', '£120', '£1,480', '3.70%'],
+            ['Higher rate', '£500', '£440', '£1,160', '2.90%'],
+            ['Additional rate', '£0', '£720', '£880', '2.20%'],
+          ],
+          note: '2026/27 allowances and rates. Interest also counts towards total income, so a basic rate taxpayer near £50,270 could be pushed into the higher rate band by it.',
+        },
+      },
+    ],
+    related: ['do-i-pay-tax-on-savings-interest-uk', 'do-i-pay-tax-on-lottery-or-gambling-winnings-uk'],
+  },
+  {
     slug: 'do-i-pay-tax-on-lottery-or-gambling-winnings-uk',
     title: 'Do I Pay Tax on Lottery or Gambling Winnings in the UK? The Win, the Interest and Gifts | JoinCalc',
     h1: 'Do I Pay Tax on Lottery or Gambling Winnings?',

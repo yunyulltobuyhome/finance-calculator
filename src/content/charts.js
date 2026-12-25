@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-pay-tax-on-premium-bonds-uk': {
+    after: 3, format: v => v.toFixed(2) + '%', title: 'Net return on £40,000 in a 4% account, by tax band',
+    bars: [
+      { label: 'Basic rate', value: 3.7 }, { label: 'Higher rate', value: 2.9 },
+      { label: 'Additional rate', value: 2.2, highlight: true },
+    ],
+  },
   'do-i-pay-tax-on-lottery-or-gambling-winnings-uk': {
     after: 1, format: gbp, title: 'Yearly tax on interest from a win at 4%, with a £30,000 salary',
     bars: [

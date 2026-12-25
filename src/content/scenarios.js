@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-tax-on-premium-bonds-uk': {
+    h2: 'Three savers weighing it up',
+    cases: [
+      { title: 'A basic rate taxpayer with £15,000 saved at 4%', body: 'The £600 of interest is inside the £1,000 allowance, so the account is effectively tax-free already. Tax-free prizes add nothing here unless they beat 4%.' },
+      { title: 'A higher rate taxpayer with £40,000 at 4%', body: '£1,600 of interest, £440 of tax, £1,160 kept: a net 2.90%. A tax-free return above 2.90% on the same money would come out ahead.' },
+      { title: 'An additional rate taxpayer comparing a 4% tax-free return', body: 'With no allowance, a taxable account would need to pay 7.27% to leave the same amount after 45% tax.' },
+    ],
+  },
   'do-i-pay-tax-on-lottery-or-gambling-winnings-uk': {
     h2: 'Three winners, worked through',
     cases: [

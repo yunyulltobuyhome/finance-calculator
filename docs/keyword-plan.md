@@ -72,7 +72,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | attendance allowance rates | Lower and higher weekly rates, tax-free and not means tested, what it unlocks |
 | done | is PIP taxable / means tested | Tax-free, not means tested, rates by component, worked totals |
 | done | do I pay tax on lottery or gambling winnings UK | Winnings tax-free, tax on interest and gifts made from them |
-| 40 | do I pay tax on premium bonds | Prizes tax-free; compared with taxable savings interest by tax band |
+| done | do I pay tax on premium bonds | Prizes tax-free; compared with taxable savings interest by tax band |
 
 Every figure in a new article must come from GOV.UK (fetch and read the page)
 or from the tested calculation engine in src/lib.

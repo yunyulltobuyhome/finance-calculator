@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-25",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/do-i-pay-tax-on-premium-bonds-uk/": "2026-12-25",
   "/guides/do-i-pay-tax-on-lottery-or-gambling-winnings-uk/": "2026-12-25",
   "/guides/is-pip-taxable-and-means-tested-uk/": "2026-12-24",
   "/guides/attendance-allowance-rates-uk/": "2026-12-24",
