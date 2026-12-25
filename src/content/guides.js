@@ -10,6 +10,63 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-tax-on-lottery-or-gambling-winnings-uk',
+    title: 'Do I Pay Tax on Lottery or Gambling Winnings in the UK? The Win, the Interest and Gifts | JoinCalc',
+    h1: 'Do I Pay Tax on Lottery or Gambling Winnings?',
+    description: 'No tax on the win itself: National Lottery wins are not taxed and betting gains are outside CGT. The interest it then earns is taxed: on £500,000 at 4% with a £30,000 salary, £3,800 a year.',
+    keywords: 'do i pay tax on lottery winnings uk, tax on gambling winnings uk, are betting winnings taxable uk, tax on interest from lottery win, gifting lottery winnings inheritance tax, premium bond winnings tax',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/compound', label: 'Compound Interest Calculator', cta: 'See what a win could earn in savings' },
+    intro: 'No. GOV.UK lists National Lottery wins among the income you do not pay Income Tax on, and betting, lottery or pools winnings are outside Capital Gains Tax. The tax arrives afterwards: interest the money earns in a bank account is taxable once it passes your allowances, and gifts made from it can count for Inheritance Tax if you die within 7 years.',
+    sections: [
+      {
+        h2: 'What is and is not taxed',
+        list: [
+          'The win itself, whether a National Lottery prize, a bet or a pools win, is not taxed.',
+          'Premium Bond prizes are also tax-free, and so is interest in ISAs.',
+          'Interest from bank and building society accounts holding the money is taxable above the starting rate for savings and the Personal Savings Allowance.',
+          'Shares or property bought with the money are taxed in the normal way when they produce income or are sold at a gain.',
+          'Money given away can be a gift for Inheritance Tax purposes.',
+        ],
+      },
+      {
+        h2: 'Tax on the interest a win earns',
+        body: [
+          'Interest is added to your other income for the year. A basic rate taxpayer gets a £1,000 Personal Savings Allowance, a higher rate taxpayer £500 and an additional rate taxpayer nothing, and interest itself can push you into a higher band. The table assumes the whole win sits in an ordinary savings account paying 4%, an illustrative rate, alongside a £30,000 salary.',
+          'People with little other income keep more. If your other taxable income is under £17,570, the starting rate for savings lets up to £5,000 of interest go untaxed, reduced £1 for every £1 of other income over the personal allowance, with the Personal Savings Allowance on top. A pensioner with £12,000 of pension income and a £100,000 win earning £4,000 of interest would pay no tax on it at all.',
+        ],
+        table: {
+          headers: ['Win', 'Interest a year at 4%', 'Savings allowance', 'Tax on the interest', 'Interest kept'],
+          rows: [
+            ['£50,000', '£2,000', '£1,000', '£200', '£1,800'],
+            ['£100,000', '£4,000', '£1,000', '£600', '£3,400'],
+            ['£250,000', '£10,000', '£1,000', '£1,800', '£8,200'],
+            ['£500,000', '£20,000', '£1,000', '£3,800', '£16,200'],
+            ['£1,000,000', '£40,000', '£500', '£11,846', '£28,154'],
+          ],
+          note: '2026/27 rates for England, Wales and Northern Ireland. At £1,000,000 the interest takes total income to £70,000, so the allowance falls to £500 and £19,730 of interest is taxed at 40%.',
+        },
+      },
+      {
+        h2: 'Reporting the interest',
+        body: [
+          'Banks tell HMRC after 5 April how much interest they paid you. If the interest is £10,000 or less and you are employed or get a pension, HMRC sends a tax calculation, usually between June and the end of November, and collects the tax through your tax code. Interest over £10,000 means a Self Assessment return.',
+          'Money held in ISAs and some National Savings and Investments products earns interest that is not taxed, which matters more the larger the sum.',
+        ],
+      },
+      {
+        h2: 'Sharing a win with family',
+        body: [
+          'Giving part of a win away is not taxed when the gift is made. But if you die within 7 years, gifts above your exemptions count against the £325,000 Inheritance Tax threshold, and gifts made 3 to 7 years before death are taxed on a sliding scale if the total in those 7 years is over the threshold. Each year you can give £3,000 under the annual exemption, any number of gifts up to £250 per person, and wedding gifts of up to £5,000 to a child.',
+          'Gifts to a husband, wife or civil partner, or to a charity, are free of Inheritance Tax whatever the amount.',
+        ],
+      },
+    ],
+    related: ['do-i-pay-tax-on-savings-interest-uk', 'do-i-pay-tax-on-a-gift-of-money-from-parents-uk'],
+  },
+  {
     slug: 'is-pip-taxable-and-means-tested-uk',
     title: 'Is PIP Taxable or Means Tested? 2026/27 Rates and Every Combination | JoinCalc',
     h1: 'Is PIP Taxable or Means Tested?',

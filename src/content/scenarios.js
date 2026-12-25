@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-tax-on-lottery-or-gambling-winnings-uk': {
+    h2: 'Three winners, worked through',
+    cases: [
+      { title: 'A £100,000 win for someone on a £30,000 salary', body: 'Nothing is due on the prize. In a 4% savings account it earns £4,000 a year; after the £1,000 allowance, £3,000 is taxed at 20%, £600 a year, collected through the tax code.' },
+      { title: 'A pensioner with £12,000 of pension income and the same win', body: 'The £4,000 of interest is covered by the £570 of unused personal allowance and the starting rate for savings, so no tax is due.' },
+      { title: 'Giving £50,000 of a win to an adult child', body: 'No tax is due when it is given. £3,000 is covered by the annual exemption; the rest only counts for Inheritance Tax if the giver dies within 7 years, when it uses part of their £325,000 threshold.' },
+    ],
+  },
   'is-pip-taxable-and-means-tested-uk': {
     h2: 'Three PIP awards, worked through',
     cases: [

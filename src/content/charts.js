@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-pay-tax-on-lottery-or-gambling-winnings-uk': {
+    after: 1, format: gbp, title: 'Yearly tax on interest from a win at 4%, with a £30,000 salary',
+    bars: [
+      { label: '£50,000 win', value: 200 }, { label: '£100,000 win', value: 600 },
+      { label: '£250,000 win', value: 1800 }, { label: '£500,000 win', value: 3800 },
+      { label: '£1,000,000 win', value: 11846, highlight: true },
+    ],
+  },
   'is-pip-taxable-and-means-tested-uk': {
     after: 0, format: gbp, title: 'PIP a year by combination of rates, 2026/27',
     bars: [
