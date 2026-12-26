@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-is-winter-fuel-payment-uk': {
+    h2: 'Three households, worked through',
+    cases: [
+      { title: 'A widow born in 1944 living alone on the State Pension', body: 'Born before 28 September 1946, she gets £300. With income well under £35,000, nothing is taken back, and it arrives automatically because she gets the State Pension.' },
+      { title: 'A couple born in 1955 and 1958, one with £40,000 of income', body: 'With no qualifying benefits they get £100 each. The partner over £35,000 has their £100 taken back through their tax code; the other keeps theirs.' },
+      { title: 'A pensioner on the full State Pension with a £22,500 private pension', body: 'Total income is £35,047.60, £47.60 over the limit, so the whole £200 payment is taken back. With £22,452.40 or less of private pension it would have been kept.' },
+    ],
+  },
   'do-i-pay-tax-on-premium-bonds-uk': {
     h2: 'Three savers weighing it up',
     cases: [

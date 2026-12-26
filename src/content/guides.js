@@ -10,6 +10,59 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-is-winter-fuel-payment-uk',
+    title: 'How Much Is the Winter Fuel Payment for 2026/27? £100 to £300 and the £35,000 Limit | JoinCalc',
+    h1: 'How Much Is the Winter Fuel Payment?',
+    description: 'Winter Fuel Payment for 2026/27 is £100 to £300 if born on or before 27 June 1960. Over £35,000 of income and HMRC takes it all back. Each partner\'s income is tested separately.',
+    keywords: 'how much is winter fuel payment 2026, winter fuel payment amount, winter fuel payment 35000, winter fuel payment couples, winter fuel payment tax code, do i need to claim winter fuel payment',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/pension-credit', label: 'Pension Credit Calculator', cta: 'Check whether you could get Pension Credit too' },
+    intro: 'The Winter Fuel Payment for winter 2026/27 is between £100 and £300, for people born on or before 27 June 1960 who live in England, Wales or Northern Ireland. Most people get it automatically in November or December. If your own total income is over £35,000, HMRC takes the whole payment back through your tax code or tax return; a partner\'s income does not count towards yours.',
+    sections: [
+      {
+        h2: 'How much each household gets',
+        body: ['The amount depends on your date of birth and who you lived with in the qualifying week, 21 to 27 September 2026.'],
+        table: {
+          headers: ['Household', 'Payment for you', 'Household total'],
+          rows: [
+            ['Living alone, born 28 Sep 1946 to 27 Jun 1960', '£200', '£200'],
+            ['Living alone, born before 28 Sep 1946', '£300', '£300'],
+            ['Couple, both born 28 Sep 1946 to 27 Jun 1960, no qualifying benefits', '£100 each', '£200'],
+            ['Couple, one born before 28 Sep 1946 and one after, no qualifying benefits', '£200 for the older, £100 for the younger', '£300'],
+            ['Couple, both born before 28 Sep 1946, no qualifying benefits', '£150 each', '£300'],
+            ['Couple on a joint Pension Credit, Universal Credit or income-related ESA claim', 'Paid to one of you', '£200, or £300 if either was born before 28 Sep 1946'],
+          ],
+          note: 'Winter 2026/27, England, Wales and Northern Ireland. In Scotland the equivalent is Pension Age Winter Heating Payment. The payment does not affect other benefits.',
+        },
+      },
+      {
+        h2: 'The £35,000 limit is a cliff',
+        body: [
+          'If your total income is over £35,000, HMRC takes back the whole payment, not part of it. Each person is tested on their own income, so in a couple one partner can keep their payment while the other repays.',
+          'For someone receiving the full new State Pension of £241.30 a week, £12,547.60 a year, the limit is reached with £22,452.40 of other income, such as a private pension or savings interest. One pound more and a £200 or £300 payment is taken back in full.',
+          'HMRC usually collects it through your tax code, raising the tax on your pension or wages, or adds it to your Self Assessment bill as the Winter Fuel Payment charge. If it is collecting two years\' payments at once, GOV.UK gives an example of roughly £30 to £33 more tax a month on two £200 payments. You can opt out of receiving it instead.',
+        ],
+      },
+      {
+        h2: 'Do you need to claim?',
+        body: [
+          'No, if you get the State Pension, Pension Credit, Universal Credit, Attendance Allowance, Personal Independence Payment, Carer\'s Allowance, Disability Living Allowance or one of several other listed benefits. You get a letter in October or November and the money follows.',
+          'You do need to claim if you get none of those and either have never had the payment or have deferred your State Pension since your last one. Claims open by post from 21 September 2026 and by phone from 19 October 2026, and the deadline is 31 March 2027. If nothing has arrived by 27 January 2027, contact the Winter Fuel Payment Centre.',
+        ],
+      },
+      {
+        h2: 'Who is left out',
+        body: [
+          'People who usually live outside England, Wales or Northern Ireland, people in hospital for free treatment for the whole qualifying week and the year before, and people in prison for the whole qualifying week are not eligible. Care home residents usually can get it, unless they get Pension Credit, Universal Credit or income-related ESA and have lived in the care home since 29 June 2026 or earlier.',
+          'Other help with heating includes Cold Weather Payments for people on certain benefits and the £150 Warm Home Discount for those on Pension Credit or in low-income households.',
+        ],
+      },
+    ],
+    related: ['how-much-is-the-state-pension-uk', 'attendance-allowance-rates-uk'],
+  },
+  {
     slug: 'do-i-pay-tax-on-premium-bonds-uk',
     title: 'Do I Pay Tax on Premium Bonds? Prizes Compared With Taxable Savings (2026/27) | JoinCalc',
     h1: 'Do I Pay Tax on Premium Bond Prizes?',
