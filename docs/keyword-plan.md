@@ -75,7 +75,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | do I pay tax on premium bonds | Prizes tax-free; compared with taxable savings interest by tax band |
 | done | how much is winter fuel payment 2026 | Rates by age and household, the income limit and how it is taken back |
 | done | how much is child benefit for 1 / 2 / 3 children | Already answered by high-income-child-benefit-charge-explained-uk (rates and yearly totals) |
-| 43 | how much is jobseekers allowance per week | New Style JSA rates by age, how long it lasts, what reduces it |
+| done | how much is jobseekers allowance per week | New Style JSA rates by age, how long it lasts, what reduces it |
 | 44 | do I pay tax on a car allowance | Taxed as pay with NI, mileage relief on business miles, worked examples |
 | 45 | can I transfer my ISA to another provider | Transfer rules, why not to withdraw, current and previous years' money |
 | 46 | do I pay tax on my UK pension if I live abroad | UK tax on UK pensions, double taxation agreements, State Pension abroad |

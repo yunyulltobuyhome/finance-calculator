@@ -10,6 +10,56 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-is-jobseekers-allowance-uk',
+    title: 'How Much Is Jobseeker\'s Allowance? New Style JSA Rates and How Long It Lasts | JoinCalc',
+    h1: 'How Much Is Jobseeker\'s Allowance?',
+    description: 'New Style JSA pays up to £75.65 a week under 25 and £95.55 from 25, for up to 182 days: at most £2,484.30. Savings do not matter, but it is taxable and reduces Universal Credit.',
+    keywords: 'how much is jobseekers allowance, new style jsa rates, jsa per week 2026, how long can you get jsa, is jsa taxable, jsa and universal credit',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Compare it with take-home pay from a new job' },
+    intro: 'New Style Jobseeker\'s Allowance pays up to £75.65 a week if you are 24 or under and up to £95.55 if you are 25 or over. It lasts for up to 182 days, about 6 months, and is paid every 2 weeks. It depends on the National Insurance you paid as an employee in the last two tax years rather than on savings, but it counts as taxable income and is deducted in full from any Universal Credit.',
+    sections: [
+      {
+        h2: 'The rates over a claim',
+        table: {
+          headers: ['Age', 'A week', 'Every 2 weeks', 'Over 26 weeks (182 days)'],
+          rows: [
+            ['24 or under', '£75.65', '£151.30', '£1,966.90'],
+            ['25 or over', '£95.55', '£191.10', '£2,484.30'],
+          ],
+          note: 'Maximum amounts. Earnings from work of under 16 hours a week can reduce the amount, and the first payment may not be for the full amount.',
+        },
+      },
+      {
+        h2: 'Who can claim',
+        list: [
+          'You worked as an employee and paid Class 1 National Insurance, usually in the last 2 to 3 years. Self-employment with only Class 2 contributions does not count, with narrow exceptions.',
+          'For a claim made on or after 3 January 2027, contributions or credits are needed in the 2025/26 and 2024/25 tax years; claims up to 2 January 2027 look at 2024/25 and 2023/24.',
+          'You are 18 or over, under State Pension age, in Great Britain and working fewer than 16 hours a week.',
+          'You are not prevented from working by illness or disability; Employment and Support Allowance covers that.',
+        ],
+        body: ['Your savings and your partner\'s savings do not affect the claim. Income-based JSA has closed to new claims; Universal Credit has replaced it.', 'Part-time students may be eligible. Full-time students can be too, if the course is at Level 4 or below, there is no maintenance loan, grant or bursary for it, and the work-related requirements agreed with a work coach can still be met. A new claim within 12 weeks of an earlier one, in the same benefit year, can be treated differently, so it is worth asking.'],
+      },
+      {
+        h2: 'Tax and Universal Credit',
+        body: [
+          'GOV.UK lists Jobseeker\'s Allowance among the taxable state benefits. It is added to earnings from the same tax year. Someone who earned £12,000 before losing their job and then received the full £2,484.30 has total income of £14,484.30, so £1,914.30 is over the personal allowance and £382.86 of tax is due on the year. Someone who had earned £15,000 owes £982.86 on the same basis.',
+          'Bring your P45 to the Jobcentre interview and say if you have already claimed a tax refund for the year. If you also get Universal Credit, it is reduced by the full amount of your New Style JSA, so the two together are not more than Universal Credit alone would be at that level.',
+        ],
+      },
+      {
+        h2: 'Keeping the payments',
+        body: [
+          'At the first interview you agree a Claimant Commitment setting out how you will look for work, and you then see a work coach every 1 to 2 weeks to show what you have done. Missing appointments, turning down a suitable job, not applying for jobs you are told about, or choosing to take a pay cut without good reason can lead to a sanction, which reduces or stops payments for a period.',
+          'Expect up to 7 days before the claim starts and up to 2 more weeks before the first payment. Claims can be backdated up to 3 months in certain circumstances, and after 182 days your work coach will discuss what comes next.',
+        ],
+      },
+    ],
+    related: ['is-universal-credit-taxable-and-means-tested-uk', 'how-much-can-i-earn-before-paying-national-insurance-uk'],
+  },
+  {
     slug: 'how-much-is-winter-fuel-payment-uk',
     title: 'How Much Is the Winter Fuel Payment for 2026/27? £100 to £300 and the £35,000 Limit | JoinCalc',
     h1: 'How Much Is the Winter Fuel Payment?',

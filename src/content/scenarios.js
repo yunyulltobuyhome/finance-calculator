@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-is-jobseekers-allowance-uk': {
+    h2: 'Three claimants, worked through',
+    cases: [
+      { title: 'A 23-year-old made redundant after two years in work', body: 'With Class 1 contributions in both tax years, they can get up to £75.65 a week, £151.30 a fortnight, for up to 182 days: £1,966.90 at most.' },
+      { title: 'A 40-year-old with £20,000 in savings', body: 'Savings make no difference to New Style JSA, so the full £95.55 a week is available. Universal Credit, which is means tested, would be a separate question.' },
+      { title: 'Someone who earned £12,000 before losing their job in October', body: 'Six months of JSA at the higher rate adds £2,484.30, taking income for the year to £14,484.30 and leaving £382.86 of income tax due on the year.' },
+    ],
+  },
   'how-much-is-winter-fuel-payment-uk': {
     h2: 'Three households, worked through',
     cases: [
