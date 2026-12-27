@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-pay-tax-on-a-car-allowance-uk': {
+    after: 1, format: gbp, title: 'Income tax at 20% on a £6,000 car allowance, by business miles',
+    bars: [
+      { label: '0 miles', value: 1200, highlight: true }, { label: '4,000 miles', value: 760 },
+      { label: '8,000 miles', value: 320 }, { label: '12,000 miles', value: 0 },
+    ],
+  },
   'do-i-pay-tax-on-premium-bonds-uk': {
     after: 3, format: v => v.toFixed(2) + '%', title: 'Net return on £40,000 in a 4% account, by tax band',
     bars: [

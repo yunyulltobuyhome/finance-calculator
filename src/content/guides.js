@@ -10,6 +10,56 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-tax-on-a-car-allowance-uk',
+    title: 'Do I Pay Tax on a Car Allowance? How Business Miles Cut the Bill (2026/27) | JoinCalc',
+    h1: 'Do I Pay Tax on a Car Allowance?',
+    description: 'Yes, on the part above what your business miles justify. At 55p a mile for the first 10,000, a £6,000 car allowance is fully covered by 12,000 business miles, and fully taxed with none.',
+    keywords: 'do i pay tax on a car allowance, car allowance tax uk, mileage allowance relief, car allowance national insurance, 55p per mile 2026, car allowance vs company car',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'See your take-home pay with the allowance' },
+    intro: 'Yes, unless you drive enough business miles in your own car to cover it. HMRC sets an approved amount for business travel in your own vehicle, 55p a mile for the first 10,000 miles in 2026/27 and 25p after that, and only payments above that amount are taxed. A flat car allowance paid whatever you drive is therefore taxed on whatever your business mileage does not account for, and National Insurance follows a similar rule.',
+    sections: [
+      {
+        h2: 'The approved amount',
+        body: [
+          'Multiply your business miles for the tax year by the rate for your vehicle: 55p a mile for the first 10,000 in a car or van from 6 April 2026, up from 45p, and 25p for every mile after that. Motorcycles are 24p and bicycles 20p. GOV.UK\'s example is 12,000 business miles, giving an approved amount of £6,000: 10,000 at 55p plus 2,000 at 25p.',
+          'Anything an employer pays up to that amount is tax-free and is not reported. If you are paid more, the excess is taxed, through payroll or on form P11D. If you are paid less, or your whole allowance is taxed as pay, you can claim Mileage Allowance Relief on the shortfall, which gives the same overall result.',
+        ],
+      },
+      {
+        h2: 'Tax on a £500 a month car allowance',
+        body: ['A £6,000 yearly allowance, no separate pence-per-mile payment, by business miles driven in your own car.'],
+        table: {
+          headers: ['Business miles', 'Approved amount', 'Taxable part', 'Tax at 20%', 'Tax at 40%', 'NI at 8% on the excess'],
+          rows: [
+            ['0', '£0', '£6,000', '£1,200', '£2,400', '£480'],
+            ['4,000', '£2,200', '£3,800', '£760', '£1,520', '£304'],
+            ['8,000', '£4,400', '£1,600', '£320', '£640', '£128'],
+            ['12,000', '£6,000', '£0', '£0', '£0', '£0'],
+          ],
+          note: 'NI assumes the allowance and miles are spread evenly over the year and that pay is in the 8% band; above £967 a week the rate is 2%. Commuting miles do not count as business miles.',
+        },
+      },
+      {
+        h2: 'Why NI works slightly differently',
+        body: [
+          'For National Insurance, HMRC treats mileage payments and other cash towards the use of your vehicle as relevant motoring expenditure. It is free of NI up to a qualifying amount of 55p for every business mile, with no lower rate after 10,000 miles, worked out for each pay period. The excess is added to earnings for Class 1 NI that period.',
+          'Unlike income tax, there is no relief to claim back afterwards, and an unused qualifying amount cannot be carried into a later pay period. Someone who drives most of their business miles in a few months of the year can therefore pay NI in quiet months even if the yearly miles would cover the allowance.',
+        ],
+      },
+      {
+        h2: 'Claiming the relief and keeping records',
+        body: [
+          'Mileage Allowance Relief is claimed through HMRC\'s online service for job expenses, or on a Self Assessment return if you file one. You need a log of business journeys with the reason for each and the start and end postcodes, and you can claim for the current tax year and the 4 before it.',
+          'The approved rate covers fuel, electricity, servicing, tyres, vehicle tax, insurance and depreciation, so none of these can be claimed separately. Parking, tolls and hotels on business trips are separate and can be claimed under the normal rules. If an employer also pays you up to 5p a mile for carrying a work colleague as a passenger, that is tax-free too.',
+        ],
+      },
+    ],
+    related: ['can-i-claim-tax-back-for-travelling-to-work-uk', 'how-much-tax-do-i-pay-on-a-company-car-uk'],
+  },
+  {
     slug: 'how-much-is-jobseekers-allowance-uk',
     title: 'How Much Is Jobseeker\'s Allowance? New Style JSA Rates and How Long It Lasts | JoinCalc',
     h1: 'How Much Is Jobseeker\'s Allowance?',

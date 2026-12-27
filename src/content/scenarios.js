@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-tax-on-a-car-allowance-uk': {
+    h2: 'Three drivers on a £6,000 car allowance',
+    cases: [
+      { title: 'An office-based manager who rarely drives for work', body: 'With almost no business miles, nearly all £6,000 is taxable: £1,200 at 20% or £2,400 at 40%, plus NI on the excess, so the allowance is worth much less than its headline.' },
+      { title: 'A sales role covering 8,000 business miles a year', body: 'The approved amount is £4,400, so only £1,600 is taxable: £320 at 20%. If payroll taxes the whole allowance, a Mileage Allowance Relief claim on £4,400 brings tax back to the same figure.' },
+      { title: 'An engineer driving 12,000 business miles', body: 'The approved amount is exactly £6,000, so the allowance is tax-free. For NI the qualifying amount is 12,000 × 55p, £6,600, which also covers it if the miles are spread through the year.' },
+    ],
+  },
   'how-much-is-jobseekers-allowance-uk': {
     h2: 'Three claimants, worked through',
     cases: [
