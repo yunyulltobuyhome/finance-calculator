@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'can-i-transfer-my-isa-to-another-provider-uk': {
+    h2: 'Three savers moving an ISA',
+    cases: [
+      { title: 'Moving £50,000 of cash ISA savings to a better rate', body: 'Through the new provider\'s transfer form, all £50,000 stays tax-free and the move should take no more than 15 working days. Withdrawn and re-deposited, only £20,000 could go back in this year.' },
+      { title: 'A higher rate taxpayer who withdrew £50,000 by mistake', body: 'After putting £20,000 back, £30,000 earning 4% produces £1,200 of interest. Above the £500 allowance, £700 is taxed at 40%: £280 a year that a transfer would have avoided.' },
+      { title: 'Switching part of a cash ISA into a stocks and shares ISA', body: 'Moving £10,000 of a £25,000 cash ISA is allowed and does not touch this year\'s £20,000 allowance; transfers between different types should take no more than 30 calendar days.' },
+    ],
+  },
   'do-i-pay-tax-on-a-car-allowance-uk': {
     h2: 'Three drivers on a £6,000 car allowance',
     cases: [

@@ -10,6 +10,61 @@
 
 export const GUIDES = [
   {
+    slug: 'can-i-transfer-my-isa-to-another-provider-uk',
+    title: 'Can I Transfer My ISA to Another Provider? How to Move It Without Losing the Allowance | JoinCalc',
+    h1: 'Can I Transfer My ISA to Another Provider?',
+    description: 'Yes, any time, all or part of it, including money from earlier years. Use a transfer form: withdraw £50,000 instead and only £20,000 can go back in this year.',
+    keywords: 'can i transfer my isa to another bank, isa transfer rules, how long does an isa transfer take, transfer previous years isa, cash isa to stocks and shares isa transfer, isa transfer form',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/compound', label: 'Compound Interest Calculator', cta: 'Compare growth at a better rate' },
+    intro: 'Yes. You can move all or part of your ISA savings to another provider at any time, into the same type of ISA or a different one, and that includes money paid in during earlier tax years. The one thing not to do is take the money out yourself: an ISA transfer has to be arranged through the new provider\'s transfer form, or the tax-free status of savings beyond this year\'s allowance is lost.',
+    sections: [
+      {
+        h2: 'How a transfer works',
+        list: [
+          'Contact the provider you want to move to and fill in its ISA transfer form. It deals with the old provider.',
+          'Cash ISA to cash ISA transfers should take no more than 15 working days; other types should take no more than 30 calendar days.',
+          'You can move between types, for example from a cash ISA to a stocks and shares ISA, or the other way.',
+          'The old provider may charge, and innovative finance ISAs may only be able to transfer cash, so check both providers\' terms.',
+          'Lifetime ISAs and Junior ISAs have their own restrictions.',
+        ],
+        body: ['If a transfer takes longer than it should, complain to the provider first, then to the Financial Ombudsman Service.'],
+      },
+      {
+        h2: 'What withdrawing instead would cost',
+        body: [
+          'Money you withdraw can only go back in against this year\'s £20,000 allowance, unless the ISA is flexible and you replace it in the same tax year. Anything over that stays outside ISAs and its interest becomes taxable once your Personal Savings Allowance is used: £1,000 for basic rate taxpayers and £500 for higher rate taxpayers.',
+          'The table assumes a non-flexible ISA, this year\'s allowance unused, the rest held in an ordinary account at an illustrative 4%, and no other savings interest.',
+        ],
+        table: {
+          headers: ['ISA withdrawn', 'Back into an ISA this year', 'Left outside', 'Interest a year at 4%', 'Tax, basic rate', 'Tax, higher rate'],
+          rows: [
+            ['£30,000', '£20,000', '£10,000', '£400', '£0', '£0'],
+            ['£50,000', '£20,000', '£30,000', '£1,200', '£40', '£280'],
+            ['£100,000', '£20,000', '£80,000', '£3,200', '£440', '£1,080'],
+          ],
+          note: 'Tax for one year at 2026/27 savings allowances. The loss repeats every year the money stays outside, and investments outside an ISA can also face Capital Gains Tax and dividend tax.',
+        },
+      },
+      {
+        h2: 'The rules around it',
+        body: [
+          'The £20,000 allowance for 2026/27 can be split across several ISAs, with no more than £4,000 into a Lifetime ISA. Transferring existing money does not use any of it. Interest, income and gains inside an ISA are tax-free, and you do not need to declare them on a tax return.',
+          'If you move abroad and stop being UK resident you cannot pay in any more, but you can keep the ISA, keep its tax-free status and still transfer it between providers. You cannot move shares you already hold outside an ISA into one, except from an employee share scheme.',
+        ],
+      },
+      {
+        h2: 'When an ISA holder dies',
+        body: [
+          'A husband, wife or civil partner can inherit an extra ISA allowance equal to the value of the ISA when its holder died, or when it closes, on top of their own. For deaths on or after 6 April 2018 the account becomes a continuing account of a deceased investor and stays tax-free until it is closed, for up to 3 years, though it still counts for Inheritance Tax.',
+        ],
+      },
+    ],
+    related: ['is-a-lifetime-isa-worth-it-uk', 'do-i-pay-tax-on-savings-interest-uk'],
+  },
+  {
     slug: 'do-i-pay-tax-on-a-car-allowance-uk',
     title: 'Do I Pay Tax on a Car Allowance? How Business Miles Cut the Bill (2026/27) | JoinCalc',
     h1: 'Do I Pay Tax on a Car Allowance?',

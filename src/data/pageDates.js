@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-27",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/can-i-transfer-my-isa-to-another-provider-uk/": "2026-12-27",
   "/guides/do-i-pay-tax-on-a-car-allowance-uk/": "2026-12-27",
   "/guides/how-much-is-jobseekers-allowance-uk/": "2026-12-26",
   "/guides/how-much-is-winter-fuel-payment-uk/": "2026-12-26",

@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'can-i-transfer-my-isa-to-another-provider-uk': {
+    after: 1, format: gbp, title: 'Yearly tax at 40% after withdrawing an ISA instead of transferring it',
+    bars: [
+      { label: '£30,000 withdrawn', value: 0 }, { label: '£50,000 withdrawn', value: 280 },
+      { label: '£100,000 withdrawn', value: 1080, highlight: true },
+    ],
+  },
   'do-i-pay-tax-on-a-car-allowance-uk': {
     after: 1, format: gbp, title: 'Income tax at 20% on a £6,000 car allowance, by business miles',
     bars: [
