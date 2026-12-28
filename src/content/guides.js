@@ -10,6 +10,61 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-tax-on-my-uk-pension-if-i-live-abroad',
+    title: 'Do I Pay Tax on My UK Pension If I Live Abroad? Tax, Treaties and the Frozen State Pension | JoinCalc',
+    h1: 'Do I Pay Tax on My UK Pension If I Live Abroad?',
+    description: 'Often yes: a pension from a UK provider can be taxed in the UK and where you live, though a double taxation agreement means you pay once. Outside treaty countries the State Pension is frozen.',
+    keywords: 'do i pay tax on my uk pension if i live abroad, uk pension tax non resident, double taxation agreement pension, state pension abroad frozen, state pension living in spain tax, claim state pension abroad',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check UK income tax on a given income' },
+    intro: 'Possibly in both countries. GOV.UK says you pay UK tax on a pension if it comes from a UK provider or if you are still UK resident for tax, and the country you live in may tax it too. Where that country has a double taxation agreement with the UK you pay tax on the pension only once, in whichever country the agreement says. Moving abroad can also stop the State Pension rising each year, depending on where you go.',
+    sections: [
+      {
+        h2: 'Which country taxes it',
+        list: [
+          'If you are still UK resident for tax purposes, you may pay UK tax on your pension and State Pension, based on your income.',
+          'If you are resident abroad, you may be taxed by the UK and by your new country.',
+          'With a double taxation agreement, you pay tax on the pension only once. The agreement decides whether that is the UK or the country where you live.',
+          'Without one, if you are taxed twice you can usually claim relief to get all or some of it back.',
+        ],
+        body: ['You need to tell HMRC when you move abroad, and HMRC when you return.'],
+      },
+      {
+        h2: 'Where the State Pension keeps rising',
+        body: [
+          'In the UK the new State Pension rises every year by the highest of earnings growth, prices or 2.5%. Abroad it only rises if you live in the European Economic Area, Gibraltar, Switzerland, or a country with a social security agreement with the UK, though not Canada or New Zealand even though they have one. Anywhere else it stays at the amount you first got abroad, and goes up to the current rate only if you return to live in the UK.',
+          'The table shows the gap between a frozen full new State Pension of £241.30 a week and one rising by the 2.5% minimum each year. Actual increases have often been higher, which would widen it.',
+        ],
+        table: {
+          headers: ['Years abroad', 'Rising pension a week', 'Frozen pension a week', 'Gap a week', 'Gap that year', 'Total lost so far'],
+          rows: [
+            ['5', '£273.01', '£241.30', '£31.71', '£1,648.86', '£4,865.17'],
+            ['10', '£308.88', '£241.30', '£67.58', '£3,514.39', '£18,613.94'],
+            ['15', '£349.47', '£241.30', '£108.17', '£5,625.07', '£42,413.71'],
+          ],
+          note: 'Illustrative: 2.5% a year compounded from the 2026/27 rate, with no rounding of each year\'s increase.',
+        },
+      },
+      {
+        h2: 'Claiming and being paid abroad',
+        body: [
+          'You claim through the International Pension Centre, by contacting it or sending the international claim form, within 4 months of State Pension age. It can be paid into a bank in your new country or a UK account, but if you split the year between countries you must choose one to be paid in.',
+          'Expect a life certificate from the Department for Work and Pensions from time to time: it has to be signed by a witness and returned, or payments may be suspended. Changes of address or bank details go to the International Pension Centre by phone or in writing, not by email.',
+        ],
+      },
+      {
+        h2: 'Private and workplace pensions',
+        body: [
+          'A pension paid by a UK provider can still be taxed in the UK, so look up the agreement between the UK and your new country before you move, since it decides where the tax is paid.',
+          'Residence for tax is what counts, not just where you live. GOV.UK points out that someone living abroad who is still classed as UK resident for tax may pay UK tax on their State Pension, so check your residence status as well as the treaty.',
+        ],
+      },
+    ],
+    related: ['do-i-pay-tax-on-my-state-pension-uk', 'how-much-is-the-state-pension-uk'],
+  },
+  {
     slug: 'can-i-transfer-my-isa-to-another-provider-uk',
     title: 'Can I Transfer My ISA to Another Provider? How to Move It Without Losing the Allowance | JoinCalc',
     h1: 'Can I Transfer My ISA to Another Provider?',

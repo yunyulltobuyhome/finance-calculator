@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-tax-on-my-uk-pension-if-i-live-abroad': {
+    h2: 'Three retirements abroad',
+    cases: [
+      { title: 'Retiring to an EEA country on the full State Pension', body: 'The pension keeps rising each year as it would in the UK. If that country has a double taxation agreement with the UK, the pension is taxed once, in whichever country the agreement names.' },
+      { title: 'Retiring to Canada', body: 'Canada has a social security agreement with the UK but is one of the exceptions, so the £241.30 a week stays frozen. If increases ran at the 2.5% minimum, the gap would be £31.71 a week after 5 years and £108.17 after 15.' },
+      { title: 'Returning to the UK after 10 years in a frozen-pension country', body: 'The pension goes up to the current UK rate on return. The roughly £18,614 not received over those 10 years, at a 2.5% rate of increase, is not paid back.' },
+    ],
+  },
   'can-i-transfer-my-isa-to-another-provider-uk': {
     h2: 'Three savers moving an ISA',
     cases: [

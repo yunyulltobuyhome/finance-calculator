@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-pay-tax-on-my-uk-pension-if-i-live-abroad': {
+    after: 1, format: gbp, title: 'Yearly gap between a frozen and a 2.5%-rising full new State Pension',
+    bars: [
+      { label: 'After 5 years', value: 1648.86 }, { label: 'After 10 years', value: 3514.39 },
+      { label: 'After 15 years', value: 5625.07, highlight: true },
+    ],
+  },
   'can-i-transfer-my-isa-to-another-provider-uk': {
     after: 1, format: gbp, title: 'Yearly tax at 40% after withdrawing an ISA instead of transferring it',
     bars: [
