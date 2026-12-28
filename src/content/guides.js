@@ -10,6 +10,57 @@
 
 export const GUIDES = [
   {
+    slug: 'can-i-get-pension-credit-with-full-state-pension-uk',
+    title: 'Can I Get Pension Credit If I Get the Full State Pension or Have Savings? (2026/27) | JoinCalc',
+    h1: 'Can I Get Pension Credit If I Get the Full State Pension?',
+    description: 'Not on its own: the full State Pension of £241.30 a week is above the £238 single limit. Disability, caring, children or housing costs raise the limit, and £10,000 of savings is ignored.',
+    keywords: 'can i get pension credit if i get full state pension, pension credit savings limit, pension credit 238 a week, pension credit with attendance allowance, pension credit private pension, pension credit couple 363.25',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/pension-credit', label: 'Pension Credit Calculator', cta: 'Check your own Pension Credit' },
+    intro: 'Often not, on the State Pension alone. Pension Credit tops weekly income up to £238 for a single person and £363.25 for a couple, and the full new State Pension is £241.30 a week, just above the single amount. But the limit rises if you are severely disabled, care for someone, are responsible for children or have certain housing costs, and savings up to £10,000 are ignored, so plenty of people on a full State Pension still qualify.',
+    sections: [
+      {
+        h2: 'How the top-up is worked out',
+        body: [
+          'Pension Credit compares your weekly income with a set amount and pays the difference as Guarantee Credit. Income includes the State Pension, other pensions, earnings and most benefits; Attendance Allowance, Personal Independence Payment, Disability Living Allowance, Child Benefit, Housing Benefit and Council Tax Reduction do not count. A partner\'s income is added to yours.',
+          'Extra amounts raise the limit: £86.05 a week for severe disability if you get a qualifying disability benefit such as Attendance Allowance, £48.15 for a carer getting Carer\'s Allowance, and £69.98 for each child, or £81.07 for a first child born before 6 April 2017. Housing costs such as ground rent or some service charges can add a further amount.',
+          'For couples the set amount is £363.25 a week between them. Two full new State Pensions come to £482.60, well over it, but a couple where one partner has a smaller pension, or who qualify for extra amounts, can still be eligible.',
+        ],
+      },
+      {
+        h2: 'What a single pensioner could get',
+        body: ['Guarantee Credit for a single person by other weekly income, with no housing costs.'],
+        table: {
+          headers: ['Weekly income', 'Pension Credit a week', 'With £15,000 savings', 'With the severe disability amount', 'A year, severe disability'],
+          rows: [
+            ['£200.00', '£38.00', '£28.00', '£124.05', '£6,450.60'],
+            ['£220.00', '£18.00', '£8.00', '£104.05', '£5,410.60'],
+            ['£238.00', '£0', '£0', '£86.05', '£4,474.60'],
+            ['£241.30 (full new State Pension)', '£0', '£0', '£82.75', '£4,303.00'],
+          ],
+          note: '£15,000 of savings is £5,000 over £10,000, counted as £10 a week of income. The severe disability column assumes the £86.05 extra amount applies, as GOV.UK says it could with Attendance Allowance or similar.',
+        },
+      },
+      {
+        h2: 'Savings and private pensions',
+        body: [
+          'Savings and investments of £10,000 or less do not affect Pension Credit at all. Above that, every £500 counts as £1 a week of income: GOV.UK\'s example is £11,000 counting as £2 a week. Owning your home does not stop a claim either.',
+          'A private or workplace pension counts as income in full, and one you have not yet claimed still counts at the amount you would expect to get. If you have deferred your State Pension, the amount you would get is counted too, and you cannot build up extra deferred State Pension while getting Pension Credit.',
+        ],
+      },
+      {
+        h2: 'Why even a few pounds matter',
+        body: [
+          'A small award brings much more with it: Housing Benefit for renters, Council Tax Reduction, Cold Weather Payments, help through the Warm Home Discount Scheme, and a free TV licence from age 75. Guarantee Credit also opens help with NHS dental treatment, glasses and travel to hospital appointments.',
+          'You can apply up to 4 months before State Pension age, and a claim can be backdated by 3 months, online if you have already claimed your State Pension, by phone or by post. Couples claim together, and both partners normally need to be over State Pension age.',
+        ],
+      },
+    ],
+    related: ['attendance-allowance-rates-uk', 'how-much-is-the-state-pension-uk'],
+  },
+  {
     slug: 'do-i-pay-tax-on-my-uk-pension-if-i-live-abroad',
     title: 'Do I Pay Tax on My UK Pension If I Live Abroad? Tax, Treaties and the Frozen State Pension | JoinCalc',
     h1: 'Do I Pay Tax on My UK Pension If I Live Abroad?',

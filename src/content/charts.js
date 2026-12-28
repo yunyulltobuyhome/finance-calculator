@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'can-i-get-pension-credit-with-full-state-pension-uk': {
+    after: 1, format: gbp, title: 'Pension Credit a week with the severe disability amount, single pensioner, by other weekly income',
+    bars: [
+      { label: '£200.00', value: 124.05 }, { label: '£220.00', value: 104.05 },
+      { label: '£238.00', value: 86.05 }, { label: '£241.30', value: 82.75, highlight: true },
+    ],
+  },
   'do-i-pay-tax-on-my-uk-pension-if-i-live-abroad': {
     after: 1, format: gbp, title: 'Yearly gap between a frozen and a 2.5%-rising full new State Pension',
     bars: [

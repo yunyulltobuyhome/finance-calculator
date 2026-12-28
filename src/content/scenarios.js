@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'can-i-get-pension-credit-with-full-state-pension-uk': {
+    h2: 'Three pensioners checking a claim',
+    cases: [
+      { title: 'A single pensioner with £200 a week and £15,000 saved', body: 'The savings count as £10 a week, so income is treated as £210 and Pension Credit is £28 a week, £1,456 a year, along with the extra help it unlocks.' },
+      { title: 'A single pensioner on the full State Pension who gets Attendance Allowance', body: 'Attendance Allowance is not counted as income and can add £86.05 to the limit, taking it to £324.05. Pension Credit of £82.75 a week follows, £4,303 a year.' },
+      { title: 'A single pensioner on the full State Pension caring for a neighbour', body: 'If they claimed Carer\'s Allowance but it is not paid because the State Pension is higher, the £48.15 carer amount can still apply: the limit becomes £286.15 and Pension Credit £44.85 a week.' },
+    ],
+  },
   'do-i-pay-tax-on-my-uk-pension-if-i-live-abroad': {
     h2: 'Three retirements abroad',
     cases: [

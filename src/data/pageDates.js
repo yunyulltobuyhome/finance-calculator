@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-28",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/can-i-get-pension-credit-with-full-state-pension-uk/": "2026-12-28",
   "/guides/do-i-pay-tax-on-my-uk-pension-if-i-live-abroad/": "2026-12-28",
   "/guides/can-i-transfer-my-isa-to-another-provider-uk/": "2026-12-27",
   "/guides/do-i-pay-tax-on-a-car-allowance-uk/": "2026-12-27",
