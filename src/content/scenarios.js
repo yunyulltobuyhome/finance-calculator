@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'can-i-get-tax-free-childcare-uk': {
+    h2: 'Three families, worked through',
+    cases: [
+      { title: 'Two working parents with a £500 a month nursery bill', body: 'Over 3 months the bill is £1,500. Paying £1,200 into the account brings a £300 top-up, £1,200 a year off the cost of one child.' },
+      { title: 'Two children at an after-school club costing £400 a month each', body: 'Each child has its own £500 quarterly limit. A £1,200 quarterly bill per child brings a £240 top-up each, so the parents pay £960 per child: £480 of top-ups a quarter and £1,920 a year for the family.' },
+      { title: 'A self-employed parent with uneven income', body: 'With £12,000 of expected profit for the year, the average of £3,000 a quarter is over the £2,643.68 minimum, so a quiet quarter does not stop the claim.' },
+    ],
+  },
   'can-i-get-pension-credit-with-full-state-pension-uk': {
     h2: 'Three pensioners checking a claim',
     cases: [

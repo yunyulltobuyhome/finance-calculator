@@ -80,7 +80,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | can I transfer my ISA to another provider | Transfer rules, why not to withdraw, current and previous years' money |
 | done | do I pay tax on my UK pension if I live abroad | UK tax on UK pensions, double taxation agreements, State Pension abroad |
 | done | can I get pension credit if I get full state pension / have savings | Guarantee Credit levels against the full State Pension, the £10,000 savings rule, what it unlocks |
-| 48 | can I get tax-free childcare (with Universal Credit / self-employed) | 20% top-up, limits, earnings test, cannot combine with UC childcare |
+| done | can I get tax-free childcare (with Universal Credit / self-employed) | 20% top-up, limits, earnings test, cannot combine with UC childcare |
 | 49 | how much is the cold weather payment | £25 per 7-day cold spell, who qualifies, how many payments a winter could bring |
 | done | how much is maternity pay per week / month | Already answered by is-statutory-sick-pay-and-maternity-pay-taxed-uk (SMP by salary) |
 | done | how much is statutory redundancy pay | Already answered by how-much-redundancy-pay-uk |

@@ -10,6 +10,59 @@
 
 export const GUIDES = [
   {
+    slug: 'can-i-get-tax-free-childcare-uk',
+    title: 'Can I Get Tax-Free Childcare? Who Qualifies and What the 20% Top-Up Is Worth | JoinCalc',
+    h1: 'Can I Get Tax-Free Childcare?',
+    description: 'Yes if you work and earn at least £2,643.68 every 3 months, each under £100,000, with a child of 11 or under. The government adds £2 for every £8, up to £2,000 a year per child.',
+    keywords: 'can i get tax free childcare, tax free childcare eligibility, tax free childcare universal credit, tax free childcare self employed, tax free childcare 2000 limit, tax free childcare 100000',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Check your income against the limits' },
+    intro: 'You can if you, and any partner you live with, are working and each expect to earn at least £2,643.68 before tax over the next 3 months, neither of you has adjusted net income over £100,000, and your child is 11 or under. For every £8 you pay into a childcare account the government adds £2, up to £500 every 3 months per child, or £1,000 if the child is disabled. It cannot be claimed at the same time as Universal Credit or childcare vouchers.',
+    sections: [
+      {
+        h2: 'The earnings test and the upper limit',
+        list: [
+          'Each parent must expect to earn at least £2,643.68 before tax over the next 3 months if aged 21 or over, which is £203.36 a week; £2,256.80 for those aged 18 to 20, and £1,664 for under-18s and apprentices.',
+          'Neither parent can expect adjusted net income over £100,000 in the current tax year.',
+          'A parent who is not working may still qualify if the other works and they are eligible for Carer\'s Allowance, Incapacity Benefit, Severe Disablement Allowance, contribution-based Employment and Support Allowance or National Insurance credits.',
+          'Sick leave, annual leave and maternity, paternity, shared parental and adoption leave all count as working.',
+        ],
+        body: ['Self-employed parents and those with irregular pay can use their expected earnings averaged over the tax year: GOV.UK\'s example is £10,574.72 a year, the same as £2,643.68 every 3 months.'],
+      },
+      {
+        h2: 'What the top-up is worth',
+        body: ['The government pays 20% of whatever goes to the provider through the account, so £2 for every £8 you pay in, until the £500 quarterly limit for that child is reached. That limit is hit at £2,500 of childcare in 3 months, about £833 a month.'],
+        table: {
+          headers: ['Childcare bill a month', 'Bill every 3 months', 'Government top-up', 'You pay', 'Top-up a year'],
+          rows: [
+            ['£300', '£900', '£180', '£720', '£720'],
+            ['£500', '£1,500', '£300', '£1,200', '£1,200'],
+            ['£800', '£2,400', '£480', '£1,920', '£1,920'],
+            ['£833.33', '£2,500', '£500', '£2,000', '£2,000'],
+            ['£1,200', '£3,600', '£500', '£3,100', '£2,000'],
+          ],
+          note: 'Per child. For a disabled child the limit doubles to £1,000 every 3 months, £4,000 a year, and the child qualifies until the September after turning 16.',
+        },
+      },
+      {
+        h2: 'Universal Credit or Tax-Free Childcare',
+        body: [
+          'You cannot have both. Universal Credit can pay back up to 85% of childcare costs for working parents on a low income, while Tax-Free Childcare adds 20% with no means test under £100,000. Which is better depends on income and the size of the bill, so GOV.UK says to wait for a decision on a Tax-Free Childcare application before cancelling Universal Credit.',
+          'If you have childcare vouchers through work, you must ask your employer to stop them within 90 days of applying for Tax-Free Childcare, and a partner with vouchers must do the same.',
+        ],
+      },
+      {
+        h2: 'Running the account',
+        body: [
+          'The provider has to be registered and signed up to the scheme: nurseries, registered childminders and nannies, after-school, breakfast and holiday clubs, and extras such as meals and trips that the provider supplies. You must sign in every 3 months to confirm your details or the top-ups stop. In England, applying also checks whether you qualify for free childcare hours for working parents. Children who do not usually live with you, and foster children, are not covered.',
+        ],
+      },
+    ],
+    related: ['high-income-child-benefit-charge-explained-uk', 'is-universal-credit-taxable-and-means-tested-uk'],
+  },
+  {
     slug: 'can-i-get-pension-credit-with-full-state-pension-uk',
     title: 'Can I Get Pension Credit If I Get the Full State Pension or Have Savings? (2026/27) | JoinCalc',
     h1: 'Can I Get Pension Credit If I Get the Full State Pension?',

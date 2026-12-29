@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'can-i-get-tax-free-childcare-uk': {
+    after: 1, format: gbp, title: 'Tax-Free Childcare top-up a year, one child, by monthly childcare bill',
+    bars: [
+      { label: '£300 a month', value: 720 }, { label: '£500 a month', value: 1200 },
+      { label: '£800 a month', value: 1920 }, { label: '£833 a month', value: 2000, highlight: true },
+      { label: '£1,200 a month', value: 2000 },
+    ],
+  },
   'can-i-get-pension-credit-with-full-state-pension-uk': {
     after: 1, format: gbp, title: 'Pension Credit a week with the severe disability amount, single pensioner, by other weekly income',
     bars: [
