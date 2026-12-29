@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-is-the-cold-weather-payment-uk': {
+    after: 1, format: gbp, title: 'Cold Weather Payments in a winter, by number of cold spells',
+    bars: [
+      { label: '1 spell', value: 25 }, { label: '2 spells', value: 50 },
+      { label: '4 spells', value: 100 }, { label: '6 spells', value: 150 },
+      { label: '8 spells', value: 200, highlight: true },
+    ],
+  },
   'can-i-get-tax-free-childcare-uk': {
     after: 1, format: gbp, title: 'Tax-Free Childcare top-up a year, one child, by monthly childcare bill',
     bars: [

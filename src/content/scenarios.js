@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-is-the-cold-weather-payment-uk': {
+    h2: 'Three households over one winter',
+    cases: [
+      { title: 'A pensioner on Pension Credit in an area with three cold spells', body: 'Three Cold Weather Payments of £25 make £75, each arriving within 14 working days of the spell. With a £300 Winter Fuel Payment and the £150 Warm Home Discount, winter help totals £525.' },
+      { title: 'A parent on Universal Credit who is not working, with a 3-year-old', body: 'The child under 5 makes them eligible. Four spells bring £100, provided the child is on the Universal Credit claim.' },
+      { title: 'A working family on Universal Credit with a disabled child', body: 'A disabled child amount in the claim qualifies them whatever their work. In a mild winter with no cold spells they get nothing; with two they get £50.' },
+    ],
+  },
   'can-i-get-tax-free-childcare-uk': {
     h2: 'Three families, worked through',
     cases: [

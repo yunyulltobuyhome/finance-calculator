@@ -10,6 +10,61 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-is-the-cold-weather-payment-uk',
+    title: 'How Much Is the Cold Weather Payment? £25 a Cold Spell, and Who Gets It (2026/27) | JoinCalc',
+    h1: 'How Much Is the Cold Weather Payment?',
+    description: '£25 for each 7-day spell averaging 0°C or colder in your area, 1 November 2026 to 31 March 2027, paid automatically on Pension Credit and some other benefits. Four spells make £100.',
+    keywords: 'how much is the cold weather payment, cold weather payment 2026, cold weather payment pensioners, cold weather payment universal credit, cold weather payment postcode, cold weather payment eligibility',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/pension-credit', label: 'Pension Credit Calculator', cta: 'Check whether you qualify for Pension Credit' },
+    intro: 'The Cold Weather Payment is £25 for each 7-day period when the average temperature in your area is recorded or forecast at zero degrees or lower, between 1 November 2026 and 31 March 2027. It is paid automatically, within 14 working days of each cold spell, to people on Pension Credit and to some people on Universal Credit, income-related Employment and Support Allowance or Support for Mortgage Interest. It does not affect other benefits.',
+    sections: [
+      {
+        h2: 'Who qualifies',
+        list: [
+          'People getting Pension Credit will usually get it.',
+          'On income-related ESA you usually get it if you are in the work-related activity group or the support group, or otherwise if you have a severe or enhanced disability premium, a pensioner premium, a disabled child or a child under 5 living with you.',
+          'On Universal Credit you get it if neither you nor a partner is employed or gainfully self-employed, and either one of you has limited capability for work or you have a child under 5; or, whatever your work, if your claim includes a disabled child amount.',
+          'With Support for Mortgage Interest you get it if you are treated as getting a qualifying benefit with one of the premiums or children above.',
+        ],
+        body: ['It is not paid in Scotland, where an annual Winter Heating Payment is made regardless of the weather instead.'],
+      },
+      {
+        h2: 'What a winter could bring',
+        body: [
+          'Each qualifying 7-day spell is worth £25. Whether a spell counts is checked area by area, and GOV.UK has a postcode checker for England and Wales and another for Northern Ireland, so two places not far apart can get different numbers of payments in the same winter. For an older person on Pension Credit, the payment sits alongside the Winter Fuel Payment and the £150 Warm Home Discount that Pension Credit also unlocks.',
+        ],
+        table: {
+          headers: ['Cold spells in your area', 'Cold Weather Payments', 'With £200 Winter Fuel and £150 Warm Home Discount', 'With £300 Winter Fuel and £150 Warm Home Discount'],
+          rows: [
+            ['1', '£25', '£375', '£475'],
+            ['2', '£50', '£400', '£500'],
+            ['4', '£100', '£450', '£550'],
+            ['6', '£150', '£500', '£600'],
+            ['8', '£200', '£550', '£650'],
+          ],
+          note: 'The £200 Winter Fuel Payment is for someone born between 28 September 1946 and 27 June 1960 living alone, and £300 for someone born earlier. Eligibility for each payment is separate.',
+        },
+      },
+      {
+        h2: 'When you need to act',
+        body: [
+          'You do not need to apply. But if you get Universal Credit or income-related ESA and have a baby, or a child under 5 comes to live with you, you must report it, through your Universal Credit online account or to Jobcentre Plus, or the payments will not start automatically.',
+          'If a cold spell has been recorded in your area and nothing arrives within 14 working days, contact the Pension Service or Jobcentre Plus; Universal Credit claimants add a note to their online journal. A hospital stay should also be reported, because it can affect payment.',
+        ],
+      },
+      {
+        h2: 'How it differs from the Winter Fuel Payment',
+        body: [
+          'The Winter Fuel Payment goes to most people born on or before 27 June 1960, whatever the weather, and is taken back from anyone with income over £35,000. The Cold Weather Payment depends on both the weather and being on a qualifying benefit, so it can be nothing in a mild winter and several payments in a hard one. Both are paid into the account your benefits already go to.',
+        ],
+      },
+    ],
+    related: ['how-much-is-winter-fuel-payment-uk', 'can-i-get-pension-credit-with-full-state-pension-uk'],
+  },
+  {
     slug: 'can-i-get-tax-free-childcare-uk',
     title: 'Can I Get Tax-Free Childcare? Who Qualifies and What the 20% Top-Up Is Worth | JoinCalc',
     h1: 'Can I Get Tax-Free Childcare?',
@@ -304,7 +359,7 @@ export const GUIDES = [
           'You are 18 or over, under State Pension age, in Great Britain and working fewer than 16 hours a week.',
           'You are not prevented from working by illness or disability; Employment and Support Allowance covers that.',
         ],
-        body: ['Your savings and your partner\'s savings do not affect the claim. Income-based JSA has closed to new claims; Universal Credit has replaced it.', 'Part-time students may be eligible. Full-time students can be too, if the course is at Level 4 or below, there is no maintenance loan, grant or bursary for it, and the work-related requirements agreed with a work coach can still be met. A new claim within 12 weeks of an earlier one, in the same benefit year, can be treated differently, so it is worth asking.'],
+        body: ['Your savings and your partner\'s savings do not affect the claim. Income-based JSA has closed to new claims; Universal Credit has replaced it.', 'Part-time students may be eligible. Full-time students can be too, if the course is at Level 4 or lower, there is no maintenance loan, grant or bursary for it, and the work-related requirements agreed with a work coach can still be met. A new claim within 12 weeks of an earlier one, in the same benefit year, can be treated differently, so it is worth asking.'],
       },
       {
         h2: 'Tax and Universal Credit',
