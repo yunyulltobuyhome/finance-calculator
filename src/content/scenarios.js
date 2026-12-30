@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-is-shared-parental-pay-uk': {
+    h2: 'Three couples planning the year',
+    cases: [
+      { title: 'A mother on £600 a week who switches after 22 weeks', body: 'She gets £3,240 for the first 6 weeks and £3,109.12 for the next 16, £6,349.12 in all. Her partner takes the remaining 17 weeks of ShPP at £194.32, which is £3,303.44.' },
+      { title: 'The same couple splitting the last 17 weeks between them', body: 'If she takes 9 of the weeks and the partner 8, the ShPP is £1,748.88 and £1,554.56. The household total stays at £9,652.56; only who is at home changes.' },
+      { title: 'A partner on £200 a week taking the 17 weeks', body: 'Their ShPP is 90% of £200, £180 a week, so the 17 weeks bring £3,060, £243.44 less than a partner earning more than £215.91 a week would get.' },
+    ],
+  },
   'how-much-is-the-cold-weather-payment-uk': {
     h2: 'Three households over one winter',
     cases: [

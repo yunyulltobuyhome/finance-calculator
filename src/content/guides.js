@@ -10,6 +10,77 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-is-shared-parental-pay-uk',
+    title: 'How Much Is Shared Parental Pay? £194.32 a Week and How to Split It (2026/27) | JoinCalc',
+    h1: 'How Much Is Shared Parental Pay?',
+    description: 'Statutory Shared Parental Pay is £194.32 a week or 90% of average earnings if lower, for up to 37 weeks shared between two parents, with up to 50 weeks of leave.',
+    keywords: 'how much is shared parental pay, shared parental pay 2026, statutory shared parental pay rate, shared parental leave explained, how does shared parental leave work, shared parental pay calculator',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'See what your normal pay comes to after tax' },
+    intro: 'Statutory Shared Parental Pay (ShPP) is £194.32 a week, or 90% of your average weekly earnings if that is lower. Parents can share up to 37 weeks of it and up to 50 weeks of Shared Parental Leave in the first year after a birth or adoption. The weeks come out of the mother\'s or adopter\'s own allowance, so the pay is a way of moving weeks to the other parent, not a top-up on top of maternity pay.',
+    sections: [
+      {
+        h2: 'Where the 37 weeks come from',
+        body: [
+          'Statutory Maternity Pay and Statutory Adoption Pay run for 39 weeks, and maternity or adoption leave for 52. The mother or adopter ends their own pay and leave early, and what is left becomes ShPP and Shared Parental Leave. The first 2 weeks after a birth are compulsory maternity leave (4 if the mother works in a factory), which is why the shared amounts top out at 37 weeks of pay and 50 of leave.',
+          'GOV.UK gives the example of a mother who takes 22 weeks of maternity leave and pay. That leaves 30 weeks of leave and 17 weeks of pay to share with her partner.',
+        ],
+        table: {
+          headers: ['Weeks of maternity pay taken', 'Weeks of ShPP left to share', 'Weeks of maternity leave taken', 'Weeks of Shared Parental Leave left'],
+          rows: [
+            ['2', '37', '2', '50'],
+            ['6', '33', '6', '46'],
+            ['12', '27', '12', '40'],
+            ['22', '17', '22', '30'],
+            ['39', '0', '39', '13'],
+          ],
+          note: 'Pay and leave are reduced separately, so a mother can, for example, stop maternity pay after 22 weeks but keep more of the leave. Any leave left after week 39 is unpaid unless an employer pays more.',
+        },
+      },
+      {
+        h2: 'Why the split rarely changes the total',
+        body: [
+          'ShPP is paid at the same flat rate as the later weeks of maternity pay, so for most couples moving weeks from one parent to the other does not change how much statutory pay the family gets. The exception is the first 6 weeks of maternity pay, which are 90% of the mother\'s average earnings with no cap. ShPP never has that higher rate, so ending maternity pay inside the first 6 weeks costs money.',
+          'Take a mother on £600 a week. Her first 6 weeks are worth £540 a week. If she stops after 2 weeks and her partner takes the other 37 as ShPP, the household gets £8,269.84 in statutory pay. If she takes at least 6 weeks before switching, it gets £9,652.56 however the rest is split, £1,382.72 more.',
+        ],
+        table: {
+          headers: ['Maternity pay weeks before switching', 'Statutory Maternity Pay', 'Shared Parental Pay', 'Household total'],
+          rows: [
+            ['2', '£1,080.00', '£7,189.84', '£8,269.84'],
+            ['6', '£3,240.00', '£6,412.56', '£9,652.56'],
+            ['22', '£6,349.12', '£3,303.44', '£9,652.56'],
+            ['39', '£9,652.56', '£0.00', '£9,652.56'],
+          ],
+          note: 'Mother earning £600 a week, partner earning more than £215.91 a week, so both are paid the full £194.32 rate after week 6. Statutory figures only, before tax and National Insurance.',
+        },
+      },
+      {
+        h2: 'When a lower earner gets less',
+        body: [
+          'The 90% rule bites for anyone earning under £215.91 a week, because 90% of that is £194.32. A partner on £200 a week gets £180 a week of ShPP, so 17 weeks bring £3,060 instead of £3,303.44 at the full rate. To get any ShPP at all, the parent taking it must earn at least £129 a week on average.',
+          'Enhanced pay from an employer can change the picture more than anything statutory. Some employers top up maternity pay but not shared parental pay, or the other way round, so the employer\'s policy is worth reading before giving notice.',
+        ],
+      },
+      {
+        h2: 'Who qualifies',
+        body: [
+          'If both parents want to share, each must have worked for the same employer continuously for at least 26 weeks by the end of the 15th week before the due date, stay with that employer until the week before their leave starts, and earn at least £129 a week on average. Leave is only for employees; a worker might be able to get the pay but not the leave.',
+          'If only the partner wants to take it, the mother does not need to be employed by the same firm, but she must have worked for at least 26 of the 66 weeks before the due week and earned at least £390 in total across any 13 of them. Adopters and parents using a surrogate have similar rules counted from the match or due date.',
+        ],
+      },
+      {
+        h2: 'Booking the weeks and giving notice',
+        body: [
+          'Each parent can book up to 3 separate blocks of leave, and more if the employer agrees. Parents can be off at the same time or take turns. At least 8 weeks of written notice is needed before each block, and the mother or adopter gives binding notice of when their own leave and pay will end. Once maternity pay, adoption pay or Maternity Allowance has stopped, it cannot be restarted.',
+          'Each parent can also work up to 20 Shared Parental Leave in touch days during their leave without losing it, if the employer agrees. ShPP goes through payroll like wages, so Income Tax and National Insurance come off it in the usual way.',
+        ],
+      },
+    ],
+    related: ['is-statutory-sick-pay-and-maternity-pay-taxed-uk', 'can-i-get-tax-free-childcare-uk'],
+  },
+  {
     slug: 'how-much-is-the-cold-weather-payment-uk',
     title: 'How Much Is the Cold Weather Payment? £25 a Cold Spell, and Who Gets It (2026/27) | JoinCalc',
     h1: 'How Much Is the Cold Weather Payment?',

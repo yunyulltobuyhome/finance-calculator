@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-is-shared-parental-pay-uk': {
+    after: 1, format: gbp, title: 'Household statutory pay, mother on £600 a week, by weeks of maternity pay before switching to ShPP',
+    bars: [
+      { label: '2 weeks', value: 8269.84 }, { label: '6 weeks', value: 9652.56, highlight: true },
+      { label: '22 weeks', value: 9652.56 }, { label: '39 weeks', value: 9652.56 },
+    ],
+  },
   'how-much-is-the-cold-weather-payment-uk': {
     after: 1, format: gbp, title: 'Cold Weather Payments in a winter, by number of cold spells',
     bars: [
