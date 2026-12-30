@@ -10,6 +10,70 @@
 
 export const GUIDES = [
   {
+    slug: 'is-it-worth-deferring-the-state-pension-uk',
+    title: 'Is It Worth Deferring the State Pension? The 17-Year Break-Even, Worked Out (2026/27) | JoinCalc',
+    h1: 'Is It Worth Deferring the State Pension?',
+    description: 'Deferring the new State Pension adds 1% for every 9 weeks, so a year\'s delay adds £13.94 a week to the full £241.30. It takes about 17 years of claiming to win back what you gave up.',
+    keywords: 'is it worth deferring uk state pension, deferring state pension, state pension deferral calculator, extra state pension deferral, deferring state pension tax, state pension arrears payment',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/retirement', label: 'Retirement Calculator', cta: 'See how your retirement income adds up' },
+    intro: 'Deferring is worth it only if you expect to keep claiming for a long time, or if you would pay a lot of tax on the State Pension now and much less later. For anyone reaching State Pension age on or after 6 April 2016, every 9 weeks of delay adds 1% to the weekly pension for life, and on the full £241.30 a week a year\'s delay adds £13.94 a week but costs £12,547.60 of payments you never get.',
+    sections: [
+      {
+        h2: 'What a delay buys',
+        body: [
+          'The extra builds up at one ninth of 1% for each week you defer, and you must defer for at least 9 weeks before any of it counts. GOV.UK rounds a year\'s worth to 5.8% and quotes £13.99 a week; the exact one ninth of a percent per week gives £13.94. The extra then rises each year with the Consumer Price Index.',
+          'Because the extra is always the weekly pension times the weeks deferred divided by 900, the payments you gave up take 900 weeks of claiming to come back, however long you deferred. That is about 17.3 years, before tax and before any difference between how the pension and the extra go up. GOV.UK describes it as over 15 years for a year\'s delay.',
+        ],
+        table: {
+          headers: ['Weeks deferred', 'Increase', 'Extra a week', 'Extra a year', 'Payments given up', 'Years of claiming to break even'],
+          rows: [
+            ['9', '1.00%', '£2.41', '£125.48', '£2,171.70', '17.3'],
+            ['26', '2.89%', '£6.97', '£362.49', '£6,273.80', '17.3'],
+            ['52', '5.78%', '£13.94', '£724.97', '£12,547.60', '17.3'],
+            ['104', '11.56%', '£27.88', '£1,449.94', '£25,095.20', '17.3'],
+            ['156', '17.33%', '£41.83', '£2,174.92', '£37,642.80', '17.3'],
+            ['260', '28.89%', '£69.71', '£3,624.86', '£62,738.00', '17.3'],
+          ],
+          note: 'Full new State Pension of £241.30 a week, no backdating, figures before tax and ignoring annual increases.',
+        },
+      },
+      {
+        h2: 'Taking it as a lump instead',
+        body: [
+          'You do not have to turn the delay into a bigger pension. You can claim up to 52 weeks of what you deferred as a one-off arrears payment, which for the full new State Pension is £12,547.60 for 52 weeks or £6,515.10 for 27. No interest is added. If you deferred for longer than 52 weeks, the extra weeks can only come as a higher weekly pension, and you can mix the two.',
+          'This makes a short delay close to free if you are unsure. Someone who has not claimed for a few months can backdate and lose nothing except the wait.',
+        ],
+      },
+      {
+        h2: 'Where tax changes the answer',
+        body: [
+          'The State Pension is taxable income, paid without tax taken off, and the extra from deferring is taxed too. If you are still working when you reach State Pension age, the pension is added on top of your pay and taxed at your highest rate.',
+          'On a salary of £60,000, a year of the full State Pension would cost about £5,019 in Income Tax, leaving about £7,529. On £30,000 the tax would be about £2,510. Deferring until you stop work moves the pension into years when it is taxed at 20% or not at all, so the trade looks better for higher earners than the 17-year figure suggests.',
+        ],
+        table: {
+          headers: ['Other taxable income while you defer', 'Tax on a year of State Pension', 'What you actually give up', 'Extra a year after tax, once retired on the State Pension alone', 'Years to break even after tax'],
+          rows: [
+            ['£0', '£0', '£12,547.60', '£584.46', '21.5'],
+            ['£30,000', '£2,509.52', '£10,038.08', '£584.46', '17.2'],
+            ['£60,000', '£5,019.04', '£7,528.56', '£584.46', '12.9'],
+          ],
+          note: 'A year\'s deferral of £241.30 a week, 2026/27 Income Tax rates for England, Wales and Northern Ireland. Once retired, the full State Pension uses all but £22.40 of the £12,570 Personal Allowance, so most of the £724.97 extra is taxed at 20%.',
+        },
+      },
+      {
+        h2: 'When deferring gains nothing',
+        body: [
+          'You cannot build up extra State Pension in any week you get Pension Credit, income-related Employment and Support Allowance, Universal Credit, Carer\'s Allowance or Carer Support Payment, among others, or in any week your partner gets Pension Credit, Universal Credit or income-related ESA. Those weeks do not count towards the 9-week minimum either.',
+          'Taking the extra as a higher weekly amount can also reduce Pension Credit, Universal Credit, Housing Benefit and Council Tax Reduction. If you defer, you need to claim the Winter Fuel Payment yourself, once. And if you move to a country outside the EEA, Switzerland and most social security agreement countries, the extra is frozen at the amount it reached.',
+        ],
+      },
+    ],
+    related: ['how-much-is-the-state-pension-uk', 'do-i-pay-tax-on-my-state-pension-uk'],
+  },
+  {
     slug: 'how-much-is-shared-parental-pay-uk',
     title: 'How Much Is Shared Parental Pay? £194.32 a Week and How to Split It (2026/27) | JoinCalc',
     h1: 'How Much Is Shared Parental Pay?',

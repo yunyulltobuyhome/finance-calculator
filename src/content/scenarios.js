@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'is-it-worth-deferring-the-state-pension-uk': {
+    h2: 'Three people at State Pension age',
+    cases: [
+      { title: 'Still working on £60,000 and deferring for a year', body: 'Claiming now would leave about £7,528.56 after 40% tax. Deferring 52 weeks adds £13.94 a week, £724.97 a year, which is about £584.46 after tax once retired on the State Pension alone. That wins back the £7,528.56 in about 12.9 years.' },
+      { title: 'Retired, no other income, unsure whether to claim', body: 'Deferring 27 weeks and then backdating brings a one-off £6,515.10, with no interest. Turning those 27 weeks into a bigger pension would instead add 3% of £241.30, about £7.24 a week.' },
+      { title: 'On Pension Credit with a partner', body: 'No extra State Pension builds up in any week the household gets Pension Credit, so deferring only delays income. Claiming straight away loses nothing.' },
+    ],
+  },
   'how-much-is-shared-parental-pay-uk': {
     h2: 'Three couples planning the year',
     cases: [

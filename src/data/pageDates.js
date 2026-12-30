@@ -43,6 +43,7 @@ export const PAGE_DATES = {
   "/topics/debt-and-borrowing/": "2026-12-30",
   "/corrections/": "2026-12-10",
   "/guides/": "2026-12-06",
+  "/guides/is-it-worth-deferring-the-state-pension-uk/": "2026-12-30",
   "/guides/how-much-is-shared-parental-pay-uk/": "2026-12-30",
   "/guides/how-much-is-the-cold-weather-payment-uk/": "2026-12-29",
   "/guides/can-i-get-tax-free-childcare-uk/": "2026-12-29",

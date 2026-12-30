@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'is-it-worth-deferring-the-state-pension-uk': {
+    after: 0, format: v => '£' + v.toFixed(2), title: 'Extra State Pension a week, full new State Pension, by weeks deferred',
+    bars: [
+      { label: '9 weeks', value: 2.41 }, { label: '26 weeks', value: 6.97 },
+      { label: '52 weeks', value: 13.94, highlight: true }, { label: '104 weeks', value: 27.88 },
+      { label: '156 weeks', value: 41.83 }, { label: '260 weeks', value: 69.71 },
+    ],
+  },
   'how-much-is-shared-parental-pay-uk': {
     after: 1, format: gbp, title: 'Household statutory pay, mother on £600 a week, by weeks of maternity pay before switching to ShPP',
     bars: [
