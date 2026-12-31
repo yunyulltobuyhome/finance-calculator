@@ -86,7 +86,7 @@ Publish two a week at most. A burst of new pages reads as scaled content.
 | done | how much is statutory redundancy pay | Already answered by how-much-redundancy-pay-uk |
 | done | how much is shared parental pay | ShPP weekly rate, how leave and pay are split between parents, worked splits |
 | done | is it worth deferring the state pension | 1% per 9 weeks, 900-week break-even, how tax at work changes it |
-| 53 | how much is the national minimum wage | 2026/27 hourly rates by age, what they come to a week and a year |
+| done | how much is the national minimum wage | 2026/27 hourly rates by age, what they come to a week and a year |
 | 54 | do I pay tax on UK savings if I live abroad | UK tax on interest for non-residents, double taxation agreements |
 | 55 | how much is a TV licence | Annual fee, over-75s on Pension Credit, monthly payment options |
 | 56 | do I pay tax on UK gilts | Interest taxed, gains on gilts exempt from CGT, worked comparison |

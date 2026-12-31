@@ -10,6 +10,74 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-is-the-national-minimum-wage-uk',
+    title: 'How Much Is the Minimum Wage? £12.71 an Hour and What It Pays a Year (2026/27) | JoinCalc',
+    h1: 'How Much Is the National Minimum Wage?',
+    description: 'The National Living Wage is £12.71 an hour from April 2026 for 21 and over, £10.85 for 18 to 20 and £8 for under 18s. Full time at 37.5 hours is £24,784.50 a year, £21,364.50 after tax.',
+    keywords: 'how much is uk minimum wage, national minimum wage 2026, national living wage 2026, minimum wage per year uk, minimum wage after tax uk, minimum wage april 2027, apprentice minimum wage',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/salary', label: 'Salary & Take-Home Pay Calculator', cta: 'Work out take-home pay for your hours' },
+    intro: 'From 1 April 2026 the National Living Wage for workers aged 21 and over is £12.71 an hour. The National Minimum Wage is £10.85 for 18 to 20 year olds and £8 for under 18s and apprentices, and the rates are already set to rise to £13.21, £11.27 and £8.31 in April 2027.',
+    sections: [
+      {
+        h2: 'The hourly rates',
+        body: [
+          'Rates change every 1 April. Apprentices get the apprentice rate if they are under 19, or 19 or over and in the first year of the apprenticeship. After that first year, an apprentice aged 19 or over gets the rate for their age, so a 21-year-old moves from £8 to £12.71.',
+        ],
+        table: {
+          headers: ['Age or status', 'April 2025 to March 2026', 'From April 2026', 'From April 2027'],
+          rows: [
+            ['21 and over (National Living Wage)', '£12.21', '£12.71', '£13.21'],
+            ['18 to 20', '£10.00', '£10.85', '£11.27'],
+            ['Under 18', '£7.55', '£8.00', '£8.31'],
+            ['Apprentice', '£7.55', '£8.00', '£8.31'],
+          ],
+        },
+      },
+      {
+        h2: 'What it comes to in a week and a year',
+        body: [
+          'At the National Living Wage, a 37.5-hour week pays £476.63 and a year £24,784.50 before tax. After Income Tax and National Insurance at 2026/27 rates, that leaves £21,364.50, about £1,780 a month. Part-time pay of 16 hours a week stays inside the £12,570 Personal Allowance and the National Insurance threshold, so nothing is taken off.',
+          'With two jobs, the second is usually given tax code BR, which taxes all of its pay at the basic rate of 20%, so a small second minimum wage job can lose tax from the first pound even when total pay is under £12,570. A code that looks wrong is worth raising with HMRC. A workplace pension or student loan will also come out of pay once earnings pass their own thresholds, which the take-home figures leave out.',
+        ],
+        table: {
+          headers: ['Hours a week', 'Rate', 'Weekly pay', 'Yearly pay', 'Income Tax', 'National Insurance', 'Take-home a year'],
+          rows: [
+            ['16', '£12.71', '£203.36', '£10,574.72', '£0', '£0', '£10,574.72'],
+            ['30', '£12.71', '£381.30', '£19,827.60', '£1,452', '£581', '£17,794.60'],
+            ['37.5', '£12.71', '£476.63', '£24,784.50', '£2,443', '£977', '£21,364.50'],
+            ['40', '£12.71', '£508.40', '£26,436.80', '£2,773', '£1,109', '£22,554.80'],
+            ['37.5', '£10.85', '£406.88', '£21,157.50', '£1,718', '£687', '£18,752.50'],
+            ['37.5', '£8.00', '£300.00', '£15,600.00', '£606', '£242', '£14,752.00'],
+          ],
+          note: 'Paid for 52 weeks, tax code 1257L, England, Wales and Northern Ireland, employee Class 1 National Insurance, before any pension or student loan deductions. Tax and National Insurance rounded to the pound.',
+        },
+      },
+      {
+        h2: 'The April 2027 rise in pounds',
+        body: [
+          'The 50p rise to £13.21 is worth £975 a year before tax on 37.5 hours a week and £1,040 on 40 hours. Most of it is taxed at 20% plus 8% National Insurance, so a full-time worker on 37.5 hours keeps about £702 of the £975 if 2026/27 tax thresholds still applied. For an 18 to 20 year old the 42p rise adds £819 a year on 37.5 hours.',
+        ],
+      },
+      {
+        h2: 'Who is entitled and what counts',
+        body: [
+          'Anyone classed as a worker and over school leaving age is entitled, however small the employer, including part-time, casual, agency and probationary workers, apprentices and au pairs. The self-employed running their own business, company directors and volunteers are not. A contract that pays less is not legally binding.',
+          'Tips, service charges, extra pay for unsocial hours and money the worker spends on things needed for the job, such as a uniform, do not count towards the minimum. Accommodation from the employer can be counted only up to £11.10 a day or £77.70 a week.',
+        ],
+      },
+      {
+        h2: 'If the pay looks short',
+        body: [
+          'Talk to the employer first, then ask in writing to see your pay records. Acas runs a confidential helpline, and HMRC takes complaints, can order arrears plus a fine and can take an employer to court. A worker can also go to an employment tribunal.',
+        ],
+      },
+    ],
+    related: ['take-home-pay-on-30k-40k-50k-60k-uk-2026', 'how-much-can-i-earn-before-paying-national-insurance-uk'],
+  },
+  {
     slug: 'is-it-worth-deferring-the-state-pension-uk',
     title: 'Is It Worth Deferring the State Pension? The 17-Year Break-Even, Worked Out (2026/27) | JoinCalc',
     h1: 'Is It Worth Deferring the State Pension?',

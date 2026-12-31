@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-is-the-national-minimum-wage-uk': {
+    after: 1, format: gbp, title: 'Take-home pay a year at £12.71 an hour, by hours a week',
+    bars: [
+      { label: '16 hours', value: 10574.72 }, { label: '30 hours', value: 17794.60 },
+      { label: '37.5 hours', value: 21364.50, highlight: true }, { label: '40 hours', value: 22554.80 },
+    ],
+  },
   'is-it-worth-deferring-the-state-pension-uk': {
     after: 0, format: v => '£' + v.toFixed(2), title: 'Extra State Pension a week, full new State Pension, by weeks deferred',
     bars: [

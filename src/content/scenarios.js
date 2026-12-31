@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-is-the-national-minimum-wage-uk': {
+    h2: 'Three workers checking their pay',
+    cases: [
+      { title: 'A 22-year-old on 40 hours who rents a uniform for £15 a week', body: 'At £12.71 an hour the week should pay at least £508.40. The £15 uniform charge does not count, so pay of £508.40 with the charge taken off works out at £12.34 an hour, £15 a week short of the minimum.' },
+      { title: 'A 21-year-old apprentice finishing the first year', body: 'On 37.5 hours, the apprentice rate of £8 pays £300 a week. Once the first year is done the rate becomes £12.71, so the week rises to £476.63, £176.63 more.' },
+      { title: 'A 19-year-old on 30 hours at £10.85', body: 'That is £16,926 a year. Income Tax of £871 and National Insurance of £348 leave £15,707. Turning 21 moves the same hours to £19,827.60 before tax.' },
+    ],
+  },
   'is-it-worth-deferring-the-state-pension-uk': {
     h2: 'Three people at State Pension age',
     cases: [
