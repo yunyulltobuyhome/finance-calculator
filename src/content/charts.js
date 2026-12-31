@@ -5,6 +5,13 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'do-i-pay-tax-on-uk-savings-if-i-live-abroad': {
+    after: 2, format: gbp, title: 'UK tax on £6,000 of savings interest for someone abroad, by other UK income',
+    bars: [
+      { label: 'No other UK income', value: 0 }, { label: '£15,000 other income', value: 486 },
+      { label: '£30,000 other income', value: 1000, highlight: true },
+    ],
+  },
   'how-much-is-the-national-minimum-wage-uk': {
     after: 1, format: gbp, title: 'Take-home pay a year at £12.71 an hour, by hours a week',
     bars: [

@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'do-i-pay-tax-on-uk-savings-if-i-live-abroad': {
+    h2: 'Three savers living outside the UK',
+    cases: [
+      { title: 'A British retiree in Spain with £8,000 of UK bank interest and no other UK income', body: 'With the Personal Allowance claimed, the first £12,570 of UK income is covered, so the £8,000 carries no UK tax. Whether Spain taxes it is a matter for the double taxation agreement.' },
+      { title: 'A British citizen abroad letting a UK flat for £15,000 profit, with £6,000 of interest', body: 'The rent uses the Personal Allowance and £2,430 of the starting rate, leaving £2,570 of it plus the £1,000 Personal Savings Allowance. That covers £3,570 of the interest; the other £2,430 is taxed at 20%, £486.' },
+      { title: 'A British expat with a £30,000 UK workplace pension and £2,000 of UK interest', body: 'The pension uses the Personal Allowance and all of the starting rate, so only the £1,000 Personal Savings Allowance is left. The other £1,000 of interest is taxed at 20%, £200, unless a double taxation agreement says otherwise.' },
+    ],
+  },
   'how-much-is-the-national-minimum-wage-uk': {
     h2: 'Three workers checking their pay',
     cases: [

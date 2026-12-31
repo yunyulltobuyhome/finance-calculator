@@ -10,6 +10,69 @@
 
 export const GUIDES = [
   {
+    slug: 'do-i-pay-tax-on-uk-savings-if-i-live-abroad',
+    title: 'Do I Pay UK Tax on Savings Interest If I Live Abroad? Worked Figures (2026/27) | JoinCalc',
+    h1: 'Do I Pay Tax on UK Savings If I Live Abroad?',
+    description: 'Usually yes: UK bank interest stays taxable in the UK after you move abroad. A British expat with no other UK income can have up to £18,570 of interest tax-free.',
+    keywords: 'do i pay tax on uk savings if i live abroad, uk savings interest non resident, expat uk bank interest tax, non resident personal allowance, form r43, uk savings tax living abroad',
+    updated: 'December 2026',
+    source: 'GOV.UK',
+    readMins: 6,
+    tool: { path: '/compound', label: 'Compound Interest Calculator', cta: 'See how much interest your savings could earn' },
+    intro: 'Usually yes. Interest from UK banks and building societies is UK income, and GOV.UK says you usually pay UK tax on it even when you are not UK resident. How much depends on whether you can claim the Personal Allowance and on your other UK income, and for a British citizen abroad with no other UK income the first £18,570 of interest a year is normally tax-free.',
+    sections: [
+      {
+        h2: 'What stays taxable after you leave',
+        body: [
+          'Non-residents usually pay UK tax on UK income such as savings interest, rent, wages and pensions. Two things are normally left out for non-residents: the State Pension and interest from UK government securities, or gilts. Banks no longer take tax off interest automatically, so any tax due is settled with HMRC afterwards.',
+          'The country you now live in may also tax the same interest. If it has a double taxation agreement with the UK, you can claim relief so you are not taxed twice, either before tax is taken or as a refund afterwards, depending on the agreement.',
+        ],
+      },
+      {
+        h2: 'Whether you get the Personal Allowance',
+        body: [
+          'A non-resident gets the £12,570 Personal Allowance if they are a British citizen, a citizen of a European Economic Area country, or have worked for the UK government at any time in the tax year. It can also come from the double taxation agreement with the country you live in. Otherwise GOV.UK says you pay tax on all your UK income.',
+          'The allowance is not given automatically. A non-resident claims it at the end of each tax year in which they have UK income, on form R43.',
+        ],
+      },
+      {
+        h2: 'How much interest stays tax-free',
+        body: [
+          'With the Personal Allowance, savings interest gets three layers before tax. Any unused Personal Allowance comes first. Then the £5,000 starting rate for savings, which shrinks by £1 for every £1 of other income above £12,570. Then the Personal Savings Allowance of £1,000 for a basic rate taxpayer or £500 for a higher rate one.',
+          'For someone abroad whose only UK income is interest, that adds up to £18,570. UK rent or a UK private pension uses up the Personal Allowance and the starting rate first, which is why the same interest can cost hundreds of pounds more.',
+        ],
+        table: {
+          headers: ['Other UK income', 'UK savings interest', 'Tax-free part', 'Taxed part', 'UK tax'],
+          rows: [
+            ['£0', '£6,000', '£6,000', '£0', '£0'],
+            ['£0', '£12,000', '£12,000', '£0', '£0'],
+            ['£0', '£20,000', '£18,570', '£1,430', '£286'],
+            ['£15,000', '£2,000', '£2,000', '£0', '£0'],
+            ['£15,000', '£6,000', '£3,570', '£2,430', '£486'],
+            ['£15,000', '£12,000', '£3,570', '£8,430', '£1,686'],
+            ['£30,000', '£2,000', '£1,000', '£1,000', '£200'],
+            ['£30,000', '£6,000', '£1,000', '£5,000', '£1,000'],
+          ],
+          note: 'Assumes the Personal Allowance is claimed, all income is within the basic rate band, 2026/27 rates for England, Wales and Northern Ireland on non-savings income, and no relief under a double taxation agreement. Other UK income means rent, a UK private pension or similar.',
+        },
+      },
+      {
+        h2: 'Telling HMRC',
+        body: [
+          'You usually have to send a Self Assessment tax return if you live abroad and have taxable savings interest from UK banks or building societies. Non-residents cannot use HMRC\'s online service for this. The return goes by post with the SA109 residence form, through commercial software that supports SA109, or through a tax professional, and the paper deadline is 31 October.',
+          'You do not need to report the income if you have already claimed relief under a double taxation agreement. If tax has been taken and your UK income is under the Personal Allowance, form R43 claims it back, and HMRC usually pays refunds by cheque unless bank details are on the return.',
+        ],
+      },
+      {
+        h2: 'When the UK still treats you as resident',
+        body: [
+          'Living abroad does not always make you non-resident. Spending more than 183 days in the UK in a tax year, for example, keeps you UK resident, and then you pay tax on your income in the normal way, usually including income from outside the UK.',
+        ],
+      },
+    ],
+    related: ['do-i-pay-tax-on-savings-interest-uk', 'do-i-pay-tax-on-my-uk-pension-if-i-live-abroad'],
+  },
+  {
     slug: 'how-much-is-the-national-minimum-wage-uk',
     title: 'How Much Is the Minimum Wage? £12.71 an Hour and What It Pays a Year (2026/27) | JoinCalc',
     h1: 'How Much Is the National Minimum Wage?',
