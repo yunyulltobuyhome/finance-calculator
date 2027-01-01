@@ -10,6 +10,73 @@
 
 export const GUIDES = [
   {
+    slug: 'how-much-is-a-tv-licence-uk',
+    title: 'How Much Is a TV Licence? £180 a Year, and Who Pays Less (2026/27) | JoinCalc',
+    h1: 'How Much Is a TV Licence?',
+    description: 'A colour TV Licence costs £180 a year from April 2026, £15 a month or about £3.46 a week. Over-75s on Pension Credit get it free, and a joint tenancy shares one licence.',
+    keywords: 'how much is uk tv licence, tv licence cost 2026, tv licence price, do i need a tv licence, tv licence over 75 pension credit, tv licence shared house, tv licence students',
+    updated: 'January 2027',
+    source: 'GOV.UK',
+    readMins: 5,
+    tool: { path: '/pension-credit', label: 'Pension Credit Calculator', cta: 'Check whether Pension Credit could make your licence free' },
+    intro: 'A TV Licence costs £180 a year for a colour set in 2026/27, and £60.50 for black and white, for homes and businesses alike. That is £5.50 more than the year before, a 3.14% rise in line with inflation, and it works out at £15 a month. The government puts the rise at the equivalent of an extra 46p a month.',
+    sections: [
+      {
+        h2: 'The fee in smaller pieces',
+        body: [
+          'The government set the 2026/27 fee by raising it with the Consumer Price Index, and says it will rise with CPI again in April 2027, the last year of the current BBC Charter, which ends on 31 December 2027. The April 2027 figure has not been published on GOV.UK yet.',
+        ],
+        table: {
+          headers: ['Licence', 'A year', 'A month', 'A week', 'A day'],
+          rows: [
+            ['Colour, 2026/27', '£180.00', '£15.00', '£3.46', '£0.49'],
+            ['Colour, 2025/26', '£174.50', '£14.54', '£3.36', '£0.48'],
+            ['Black and white, 2026/27', '£60.50', '£5.04', '£1.16', '£0.17'],
+          ],
+          note: 'Straight division of the annual fee for comparison. The 2025/26 colour fee is the 2026/27 fee less the £5.50 rise. Paying in instalments has its own schedule set by TV Licensing.',
+        },
+      },
+      {
+        h2: 'What needs a licence and what does not',
+        body: [
+          'You need one to watch or record live TV on any channel or service, or to use BBC iPlayer. You do not need one for streaming services like Netflix and Disney Plus, on-demand TV on services like All 4 and Amazon Prime Video, YouTube videos, or DVDs. Watching or recording live TV without a licence can bring a fine of up to £1,000.',
+        ],
+      },
+      {
+        h2: 'Shared houses and students',
+        body: [
+          'Sharers need their own licence each if they have separate tenancy agreements and watch TV in their own rooms. One licence covers the whole household if everyone watches in a single shared area or the tenancy is joint, so the way the tenancy is written can multiply the cost.',
+          'Students in university accommodation need a licence to watch in their own room. Shared areas in halls may already be covered by a licence. If they live at another address outside term time, they can use that address\'s licence while at university on a device that is battery powered, not plugged in and not connected to an aerial.',
+        ],
+        table: {
+          headers: ['People in the house', 'Joint tenancy, one licence, each pays', 'Separate tenancies, all watching in own rooms, household total'],
+          rows: [
+            ['2', '£90', '£360'],
+            ['3', '£60', '£540'],
+            ['4', '£45', '£720'],
+            ['5', '£36', '£900'],
+            ['6', '£30', '£1,080'],
+          ],
+          note: 'Colour licence at £180, split equally under a joint tenancy.',
+        },
+      },
+      {
+        h2: 'Who can pay less or nothing',
+        body: [
+          'People aged 75 or over who get Pension Credit can get a free licence, worth £180 a year. Reduced fees exist for people who are blind and for care home residents. At today\'s fee the free licence is worth £900 over 5 years and £1,800 over 10, before any future rises, so for someone over 75 who might qualify, checking a Pension Credit claim can pay off on the licence alone.',
+          'For households in financial difficulty, the government points to the Simple Payment Plan, which spreads the fee across smaller instalments. A hotel or other business offering overnight stays needs a licence for guests to watch in their rooms, and one licence covers up to 15 rooms or units.',
+        ],
+      },
+      {
+        h2: 'Moving, cancelling and refunds',
+        body: [
+          'When you move home, update the address on the TV Licensing website. The same site handles cancelling a licence you no longer need and applying for a refund, or you can call TV Licensing on 0300 790 6071.',
+        ],
+      },
+    ],
+    related: ['can-i-get-pension-credit-with-full-state-pension-uk', 'do-pensioners-pay-council-tax-uk'],
+  },
+  {
     slug: 'do-i-pay-tax-on-uk-savings-if-i-live-abroad',
     title: 'Do I Pay UK Tax on Savings Interest If I Live Abroad? Worked Figures (2026/27) | JoinCalc',
     h1: 'Do I Pay Tax on UK Savings If I Live Abroad?',

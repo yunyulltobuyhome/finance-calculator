@@ -3,6 +3,14 @@
 // to a real reader. Every figure is worked out with the engines in src/lib
 // (or the plain arithmetic shown) at 2026/27 rates.
 export const SCENARIOS = {
+  'how-much-is-a-tv-licence-uk': {
+    h2: 'Three households and the licence fee',
+    cases: [
+      { title: 'A 78-year-old who starts getting Pension Credit', body: 'They can apply for a free licence instead of paying £180 a year, £900 over 5 years at the current fee.' },
+      { title: 'Four friends renting a house on one joint tenancy', body: 'One licence covers the household, so at £180 each pays £45. On four separate tenancies with a TV in each room, the same house would need four licences, £720 in all.' },
+      { title: 'A student in halls who only watches live TV on a battery-powered laptop, unplugged', body: 'If their family home outside term time has a licence, that licence covers this use, saving the £180 a separate licence would cost.' },
+    ],
+  },
   'do-i-pay-tax-on-uk-savings-if-i-live-abroad': {
     h2: 'Three savers living outside the UK',
     cases: [

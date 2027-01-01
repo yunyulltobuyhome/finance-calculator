@@ -5,6 +5,14 @@ const gbp = v => '£' + Math.round(v).toLocaleString('en-GB')
 const pct = v => v + '%'
 
 export const CHARTS = {
+  'how-much-is-a-tv-licence-uk': {
+    after: 2, format: gbp, title: 'TV Licence cost for a shared house on separate tenancies, by number of people',
+    bars: [
+      { label: '2 people', value: 360 }, { label: '3 people', value: 540 },
+      { label: '4 people', value: 720, highlight: true }, { label: '5 people', value: 900 },
+      { label: '6 people', value: 1080 },
+    ],
+  },
   'do-i-pay-tax-on-uk-savings-if-i-live-abroad': {
     after: 2, format: gbp, title: 'UK tax on £6,000 of savings interest for someone abroad, by other UK income',
     bars: [
